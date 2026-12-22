@@ -21,5 +21,5 @@ pr.GEMINI_KEY=''; ok('sem chave avisa',R().semIa); ok('NOMES só livres',ab.NOME
 let tc=post({acao:'entrar',nick:'TÉCNICA',senha:'tecnica123'}); ok('TÉCNICA entra como SUPREME',tc.perfil==='SUPREME'); ok('SUPREME apaga conta',(()=>{post({...m,nick:'temp'});return post({acao:'gerir',op:'apagar',nick:'TÉCNICA',token:tc.token,alvo:'temp'}).ok})());
 for(let i=0;i<6;i++)post({acao:'entrar',nick:'joao',senha:'x'}); ok('trava após 6 erros',/10 minutos/.test(post({acao:'entrar',nick:'joao',senha:'Estudar2027'}).erro)); for(const k in ca)delete ca[k];
 ok('apaga a conta',post({acao:'apagar',nick:'marcia',senha:'resetada9'}).ok&&!JSON.stringify(ab).includes('marcia')); ok('admin não se apaga',!post({acao:'apagar',nick:'shino',senha:'x'}).ok);
-ok('ação estranha',!post({acao:'constructor'}).ok); ok('LOG sem repetir',ab.LOG.d.length===30); ok('só executar visível',(require('fs').readFileSync(__dirname+'/Codigo.gs','utf8').match(/^function (\w*[^_\W])\(/gm)||[]).join()==='function executar(,function doGet(,function doPost(');
+ok('ação estranha',!post({acao:'constructor'}).ok); ok('LOG sem repetir',ab.LOG.d.length===32); ok('só executar visível',(require('fs').readFileSync(__dirname+'/Codigo.gs','utf8').match(/^function (\w*[^_\W])\(/gm)||[]).join()==='function executar(,function doGet(,function doPost(');
 console.log('falhas:',f)

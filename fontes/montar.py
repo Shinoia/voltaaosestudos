@@ -14,10 +14,13 @@ for l in L:
                 n += 1; a = re.sub(NUM, lambda k: val(k[0]), m[1]).replace('×', '*').replace('÷', '/')
                 if abs(eval(a) - float(val(m[2]))) > 1e-9: raise SystemExit('ERRO: '+m[0])
 print('contas conferidas:', n)
-VS, VP = '0007', '0005'
+VS, VP = '0008', '0005'
 agora = datetime.datetime.now(zoneinfo.ZoneInfo('America/Sao_Paulo'))
 def bloco(d, h, v, xs): return [(d, h, v, t, x) for t, x in xs]
 LOG = bloco(agora.strftime('%d/%m/%Y'), agora.strftime('%H:%M'), VS+'-'+VP, [
+    ('Pedido', 'Pedido: página inicial com informações e motivos para estudar'),
+    ('Site', 'Página de apresentação com conteúdo, motivos, dúvidas e fontes')])
+LOG += bloco('22/12/2026', '17:37', '0007-0005', [
     ('Site', 'Login do site ligado à planilha')])
 LOG += bloco('22/12/2026', '17:34', '0006-0005', [
     ('Pedido', 'Pedido: boas-vindas com o nome da pessoa'),

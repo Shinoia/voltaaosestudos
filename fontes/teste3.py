@@ -9,7 +9,7 @@ try:
     er=[]
     def nova():
         g=b.new_context(viewport={'width':360,'height':740}).new_page(); g.on('pageerror',lambda e:er.append(str(e))); g.goto(U); return g
-    g=nova(); print('sem login:',g.locator('h1').inner_text()); g.evaluate('licao(LICOES[0])'); g.wait_for_timeout(80); print('tentou abrir aula:',g.locator('h1').inner_text(), g.locator('.q').count())
+    g=nova(); print('sem login:',g.locator('h1').inner_text()); g.screenshot(path='/home/claude/7.png',full_page=True); w=b.new_page(viewport={'width':1100,'height':900}); w.goto(U); w.screenshot(path='/home/claude/8.png',full_page=True); w.close(); g.evaluate('licao(LICOES[0])'); g.wait_for_timeout(80); print('tentou abrir aula:',g.locator('h1').inner_text(), g.locator('.q').count())
     g.click('#bconta'); g.click('button:has-text("Criar conta")')
     g.fill('#nome','Márcia'); g.fill('#nick','marcia'); g.fill('#cel','11987654321'); g.fill('#senha','estudar2027'); g.fill('#senha2','estudar2027'); g.check('text=Li e aceito'); g.locator('button.p',has_text='Criar conta').click()
     g.wait_for_selector('.capa'); print(g.locator('.etq').inner_text().replace('\n',' | ')); g.screenshot(path='/home/claude/1.png',full_page=True)
@@ -17,7 +17,7 @@ try:
     for i in range(4):
         c=g.evaluate('i=>lista(5,"por")[0].q[i][1]',i); [x for x in g.locator('.q').nth(i).locator('button').all() if x.inner_text()==c][0].click()
     g.wait_for_timeout(4600); print('rodapé:',g.locator('#salvo').inner_text())
-    h=nova(); h.fill('#nick','marcia'); h.fill('#senha','estudar2027'); h.locator('button.p').click(); h.wait_for_selector('.capa'); print('outro aparelho:',h.locator('.etq').inner_text().split('\n')[-1])
+    h=nova(); h.click('text=Já tenho conta'); h.fill('#nick','marcia'); h.fill('#senha','estudar2027'); h.locator('button.p').click(); h.wait_for_selector('.capa'); print('outro aparelho:',h.locator('.etq').inner_text().split('\n')[-1])
     h.click('#bconta'); h.fill('#sa','estudar2027'); h.fill('#senha','outrasenha1'); h.fill('#senha2','outrasenha1'); h.click('button:has-text("Trocar a senha")'); h.wait_for_selector('text=Senha trocada'); print('trocou a senha')
     g.reload(); g.wait_for_selector('text=Entre de novo'); print('primeiro aparelho pediu para entrar de novo')
     # errou tudo: extras
@@ -47,7 +47,7 @@ try:
     for i in range(7): h.fill('#txt',f'Este é o trecho {i}. A cidade precisa de mais ônibus e isso ajuda quem trabalha longe de casa todos os dias.'); h.locator('button.p').last.click()
     print('texto juntado:',h.input_value('#txt').count('trecho'),'partes'); h.click('text=Receber minha nota'); h.wait_for_selector('text=Sua nota'); print(h.locator('h2',has_text='Sua nota').inner_text()); h.screenshot(path='/home/claude/4b.png',full_page=True)
     h.evaluate('parcial("A cidade precisa de ônibus. "+"palavra ".repeat(160),el("div"))'); print(h.locator('h2',has_text='Nota da estrutura').inner_text())
-    T=['redacao()','passo(3)','temas(true)','guia(1,3)','inicio()','entrar()','criar()','minha()','acessivel()','progresso()','serie(5)','licao(LICOES[0])','simulados()','simulado(0)','simulado(1)','serie(10)','tema(0)','prova(1)','privacidade()','vestibular()','umVest(VEST[0])']
+    T=['apresenta()','redacao()','passo(3)','temas(true)','guia(1,3)','inicio()','entrar()','criar()','minha()','acessivel()','progresso()','serie(5)','licao(LICOES[0])','simulados()','simulado(0)','simulado(1)','serie(10)','tema(0)','prova(1)','privacidade()','vestibular()','umVest(VEST[0])']
     h.evaluate(AXE+';0'); bad={}
     for modo in ['','noite','contraste','dalt']:
         h.evaluate('m=>{["noite","contraste","dalt"].forEach(function(k){liga(k,false)});if(m)liga(m,true)}',modo)
@@ -63,7 +63,7 @@ try:
             h.evaluate(t); w=h.evaluate('document.documentElement.scrollWidth-innerWidth')
             if w>0: print('sobra lateral',f,t,w)
     adm=json.load(urllib.request.urlopen(U+'abas'))['KEY'][2]
-    a=nova(); a.fill('#nick','shino'); a.fill('#senha',adm[1]); a.locator('button.p').click(); a.wait_for_selector('.capa'); a.click('text=Progresso de todas'); a.click('text=(marcia)'); a.fill('#senha','novissima1'); a.click('text=Gravar senha nova'); a.wait_for_selector('text=(marcia)'); print('painel:',a.locator('button.l').first.inner_text()); a.click('text=(marcia)'); a.screenshot(path='/home/claude/6.png',full_page=True)
+    a=nova(); a.click('text=Já tenho conta'); a.fill('#nick','shino'); a.fill('#senha',adm[1]); a.locator('button.p').click(); a.wait_for_selector('.capa'); a.click('text=Progresso de todas'); a.click('text=(marcia)'); a.fill('#senha','novissima1'); a.click('text=Gravar senha nova'); a.wait_for_selector('text=(marcia)'); print('painel:',a.locator('button.l').first.inner_text()); a.click('text=(marcia)'); a.screenshot(path='/home/claude/6.png',full_page=True)
     d=b.new_page(viewport={'width':1100,'height':760}); d.goto('file:///home/claude/site/demonstracao.html'); d.wait_for_selector('.capa'); d.screenshot(path='/home/claude/5.png')
     print('erros js:',er); b.close()
 finally: sv.kill()

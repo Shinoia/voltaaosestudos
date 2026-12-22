@@ -23,6 +23,7 @@ header .w{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-b
 header b{font-size:1.15rem;color:var(--azul)}
 header button{margin:4px 0 4px 8px}
 main.w{padding-top:6px;padding-bottom:48px}
+h3{font-size:1.05rem;line-height:1.3;margin:0 0 8px}.folha p+h3{margin-top:22px}.folha.passos{padding-left:46px;padding-bottom:12px}.passos li{margin-bottom:10px}
 h1{font-size:1.65rem;line-height:1.2;margin:18px 0 10px;outline:0}h2{font-size:1.2rem;line-height:1.3;margin:34px 0 12px}
 p{margin:0 0 14px;max-width:62ch}
 a{color:var(--azul)}
@@ -43,7 +44,7 @@ button.ok:after{content:" ✔"}button.no:after{content:" ✖"}
 .etq{background:var(--papel);border-radius:6px;padding:16px 18px 18px;max-width:440px}
 .etq h1{margin:0 0 10px}
 .etq div{border-bottom:1px solid var(--linha);padding:5px 0;overflow-wrap:break-word}.etq div span{color:var(--fraca)}
-.capa button{margin:16px 0 0}
+.capa button{margin:16px 10px 0 0}
 html[data-noite] .capa button.p{background:#f3bf73;color:#13202c;border-color:#f3bf73}
 .capa button.p{background:var(--mel);color:#22313f;border-color:var(--mel)}
 html[data-contraste] .capa{border:2px solid #fff}
@@ -56,7 +57,7 @@ html[data-contraste] .ex,html[data-contraste] .aviso{border:2px solid #fff}
 .bar{height:16px;background:var(--claro);border:1px solid var(--linha);border-radius:8px;overflow:hidden;margin:0 0 14px}.bar i{display:block;height:100%;background:var(--mel)}
 .ic button.l{display:flex;align-items:center}.ic svg{flex:none;width:44px;height:44px;margin-right:14px;color:var(--azul)}
 .ic span{flex:1}
-@media(min-width:620px){.ic{display:grid;grid-template-columns:1fr 1fr;grid-gap:12px}.ic button.l{margin:0}}
+@media(min-width:620px){.duas{display:grid;grid-template-columns:1fr 1fr;grid-gap:16px}.duas .folha{margin:0}.duas{margin-bottom:18px}.ic{display:grid;grid-template-columns:1fr 1fr;grid-gap:12px}.ic button.l{margin:0}}
 label{display:block;margin:14px 0 4px;font-weight:700}
 input[type=text],input[type=tel],input[type=password],textarea{width:100%;font:inherit;color:inherit;background:var(--papel);padding:12px;border:2px solid var(--azul);border-radius:10px}
 .cx{font-weight:400;display:flex;align-items:flex-start;min-height:44px}.cx input{width:26px;height:26px;margin:2px 12px 0 0;flex:none}
@@ -75,7 +76,7 @@ html[data-ler] .lendo{outline:4px solid var(--foco);outline-offset:4px}
 <a class="pular" href="#tela">Pular para o conteúdo</a>
 <header><div class="w"><b>Volta aos Estudos</b><div><button id="bacess" type="button">Acessibilidade</button><button id="bconta" type="button">Entrar</button></div></div></header>
 <main class="w" id="tela" tabindex="-1" style="outline:0"></main>
-<footer><div class="w"><span id="salvo" role="status"></span><br>Si v/*VS3*/ - Pla v<span id="vp">/*VP3*/</span><br><button id="priv" type="button">Privacidade</button></div></footer>
+<footer><div class="w"><span id="salvo" role="status"></span><br>Si v/*VS3*/ - Pla v<span id="vp">/*VP3*/</span><br><button id="sobre" type="button">Sobre o curso</button><button id="priv" type="button">Privacidade</button></div></footer>
 <script>
 /*LICOES*/
 </script>
@@ -146,7 +147,7 @@ function el(tag,txt,cls,pai){var e=document.createElement(tag);if(txt)e.appendCh
 function bt(txt,cls,f,pai){var b=el("button",txt,cls,pai);b.type="button";b.onclick=f;return b}
 function menu(t,sub,f,pai){var b=bt(t,"l",f,pai);el("small",sub,"",b);return b}
 var pilha=[],voltando=false;
-var LIVRE={"Entrar":1,"Criar conta":1,"Privacidade":1,"Acessibilidade":1};
+var LIVRE={"Apresentação":1,"Entrar":1,"Criar conta":1,"Privacidade":1,"Acessibilidade":1};
 function limpa(titulo,refaz){
   if(!conta&&!DEMO&&!LIVRE[titulo]){titulo="Entrar";setTimeout(entrar,0)}
   if(voz)voz.cancel();tela.innerHTML="";window.scrollTo(0,0);
@@ -398,6 +399,42 @@ function parcial(t,s){
   el("p","A correção completa está desligada agora. Esta nota olha só a forma do texto, não o conteúdo.","",f);for(i=0;i<c.length;i++)el("p",(c[i][1]?"✔ ":"Rever: ")+c[i][0],"",f);h.focus()
 }
 
+/* ---- apresentação: o que a pessoa vê antes de entrar ---- */
+var MOTIVOS=[
+["É um direito seu","O Estatuto da Pessoa Idosa garante o direito à educação depois dos 60 anos. A escola pública para adultos é gratuita e não tem idade máxima."],
+["Mais autonomia no dia a dia","Entender a bula, o contrato e a conta de luz. Conferir juros e troco. Desconfiar de golpe no celular. Tudo isso passa por ler bem e fazer contas."],
+["A mente em atividade","Pesquisadores reunidos pela revista médica The Lancet recomendam manter a mente, o corpo e o convívio ativos na meia-idade e na velhice. Estudar é um jeito de fazer isso. Não é remédio nem garantia contra doenças, mas faz parte de uma vida ativa."],
+["Mais convívio","Estudar dá assunto com filhos, netos e amigos. Na escola para adultos, você ainda conhece gente com uma história parecida."],
+["Portas abertas","Com o certificado, dá para fazer curso técnico, concurso ou faculdade. O ENEM também não tem idade máxima."],
+["Um sonho que ficou para trás","Muita gente parou para trabalhar ou cuidar da família. Concluir agora é por você."]];
+function link(t,u,pai){var a=el("a",t,"",pai);a.href=u;a.target="_blank";a.rel="noopener";return a}
+function apresenta(){
+  limpa("Apresentação",apresenta);var c=el("section","","capa"),e=el("div","","etq",c),i,f,g;
+  el("h1","Termine os estudos no seu tempo","",e);el("p","Curso gratuito para quem parou de estudar e quer voltar. Começa do básico, na 5ª série, e vai até o fim do ensino médio.","",e);
+  if(conta||DEMO)bt("Ir para minhas aulas","p",inicio,c);else{bt("Criar minha conta","p",criar,c);bt("Já tenho conta","",entrar,c)}
+  el("h2","Por que concluir os estudos depois dos 60");g=el("div","","duas");
+  for(i=0;i<MOTIVOS.length;i++){f=el("section","","folha",g);el("h3",MOTIVOS[i][0],"",f);el("p",MOTIVOS[i][1],"",f)}
+  f=el("section","","aviso");el("h2","Você não está só","",f);el("p","No Brasil, mais de 4 em cada 10 pessoas com 25 anos ou mais não concluíram o ensino médio, segundo o IBGE (2025). Voltar a estudar não é motivo de vergonha.","",f);
+  el("h2","O que você vai estudar");g=el("div","","duas");
+  f=el("section","","folha",g);el("h3","Ensino fundamental, 5ª à 8ª série","",f);el("p",nivel(0).length+" lições de português, matemática, ciências, história, geografia e inglês.","",f);
+  f=el("section","","folha",g);el("h3","Ensino médio, 1º ao 3º ano","",f);el("p",nivel(1).length+" lições de português, matemática, biologia, física, química, história, geografia, filosofia, sociologia e inglês.","",f);
+  f=el("section","","folha",g);el("h3","Redação com nota","",f);el("p","Oito passos com exemplos, ajuda para montar o texto e correção com nota até 1.000.","",f);
+  f=el("section","","folha",g);el("h3","Treino para a prova","",f);el("p","Contas novas toda vez, simulados e "+VEST.length+" questões reais do ENEM e da FUVEST, com a solução explicada.","",f);
+  el("h2","Como funciona");
+  var p=["Crie sua conta. Só pede nome, usuário, celular e senha.","Faça lições curtas: uma explicação simples, um exemplo e quatro perguntas, corrigidas na hora.","Errou? O site explica, guarda a pergunta para revisar e prepara exercícios extras.","Quando você chega a 90% de acertos, ele indica a hora de tentar a prova oficial."];
+  f=el("ol","","folha passos");for(i=0;i<4;i++)el("li",p[i],"",f);
+  el("p","A letra pode ficar maior, o site lê as lições em voz alta e tem tradução em Libras. Toque em Acessibilidade, no alto da página.");
+  el("h2","E o diploma?");el("p","Este site ajuda a estudar, mas não dá diploma. O certificado é gratuito e vem de dois caminhos:");
+  f=el("section","","folha");el("p","Escola para adultos (EJA): procure uma escola pública ou a secretaria de educação da sua cidade.","",f);el("p","Encceja: prova do governo federal, uma vez por ano. A idade mínima é 15 anos para o fundamental e 18 para o médio. Quem já tem 18 pode tentar direto o médio.","",f);
+  el("h2","Dúvidas comuns");f=el("section","","folha");
+  var d=[["Faz mais de 30 anos que parei. Consigo?","Sim, dá para recomeçar. As primeiras lições partem do básico, como sílabas, soma e subtração. Você avança quando se sentir bem."],["Não sei mexer direito no computador.","Funciona no celular, com botões grandes. Se precisar, peça ajuda só para criar a conta."],["Quanto custa?","Nada. O site é gratuito."],["Quanto tempo leva?","Depende de você. Com cerca de uma hora por dia, a maior parte das lições cabe em alguns meses."]];
+  for(i=0;i<4;i++){el("h3",d[i][0],"",f);el("p",d[i][1],"",f)}
+  if(!conta&&!DEMO)bt("Criar minha conta","p",criar);
+  el("h2","De onde vêm estas informações");f=el("p","","dica");
+  link("Estatuto da Pessoa Idosa, Lei 10.741","https://www.planalto.gov.br/ccivil_03/leis/2003/l10.741.htm",f);el("br","","",f);
+  link("IBGE, PNAD Educação 2025","https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2012-agencia-de-noticias/noticias/47221-analfabetismo-fica-abaixo-de-5-em-2025-mas-8-4-milhoes-ainda-nao-sabem-ler-e-escrever.html",f);el("br","","",f);
+  link("The Lancet, relatório de 2024 (em inglês)","https://doi.org/10.1016/S0140-6736(24)01296-0",f)
+}
 /* ---- entrar, criar conta, minha conta ---- */
 function campo(t,i,tipo,auto,dica){var l=el("label",t);l.htmlFor=i;if(dica){var d=el("p",dica,"dica");d.id=i+"d"}var c=el("input");c.type=tipo;c.id=i;c.setAttribute("autocomplete",auto);if(dica)c.setAttribute("aria-describedby",i+"d");c.setAttribute("autocapitalize",i==="nome"?"words":"none");return c}
 function caixa(t,f){var l=el("label","","cx"),c=el("input","","",l);c.type="checkbox";el("span",t,"",l);c.onchange=function(){if(f)f(c.checked)};return c}
@@ -408,8 +445,8 @@ function acao(txt,f){var e=el("p","","erro");e.setAttribute("role","alert");var 
 function dentro(r){conta={nick:r.nick,nome:r.nome,perfil:r.perfil,token:r.token};gravar("ve-conta",JSON.stringify(conta));carrega();
   D=junta(D,jason(r.dados)||novo());guarda();topo();inicio()}
 function entrar(msg){
-  if(typeof msg!=="string")msg="";limpa("Entrar",entrar);el("h1","Entrar");
-  el("p",msg||"Curso gratuito do ensino fundamental e do ensino médio. Entre ou crie sua conta para ver as aulas. Seu progresso fica guardado e abre em qualquer aparelho.");
+  if(typeof msg!=="string")msg="";limpa("Entrar",entrar);bt("Voltar","",apresenta);el("h1","Entrar");
+  el("p",msg||"Entre ou crie sua conta para ver as aulas. Seu progresso fica guardado e abre em qualquer aparelho.");
   var n=campo("Usuário","nick","text","username"),s=campo("Senha","senha","password","current-password");mostra([s]);
   acao("Entrar",function(){return n.value&&s.value?{p:{acao:"entrar",nick:n.value,senha:s.value},f:dentro}:"Preencha o usuário e a senha."});
   bt("Criar conta","",criar);
@@ -459,7 +496,7 @@ function privacidade(){
 /* ---- acessibilidade ---- */
 var OPC=[["noite","Modo noturno","Fundo escuro, mais suave à noite."],["contraste","Alto contraste","Preto, branco e amarelo, para baixa visão."],["dalt","Modo daltônico","Azul e laranja no lugar de verde e vermelho."],["disl","Leitura facilitada","Mais espaço entre letras, palavras e linhas."],["alvos","Botões maiores","Mais fáceis de tocar."],["ler","Ler em voz alta o que eu tocar","Toque num texto ou passe pelos botões com a tecla Tab."],["libras","Tradução em Libras","Abre o VLibras, do Governo Federal. Usa mais internet."]];
 function acessivel(){
-  limpa("Acessibilidade",acessivel);bt("Voltar","",conta||DEMO?inicio:entrar);el("h1","Acessibilidade");el("h2","Tamanho da letra");
+  limpa("Acessibilidade",acessivel);bt("Voltar","",conta||DEMO?inicio:apresenta);el("h1","Acessibilidade");el("h2","Tamanho da letra");
   var g=el("div"),n=["Normal","Grande","Muito grande"];for(var i=0;i<3;i++)(function(i){var b=bt(n[i],(raiz.getAttribute("data-fonte")||"0")===String(i)?"sel":"",function(){raiz.setAttribute("data-fonte",i);gravar("ve-a-fonte",i);var x=g.children;for(var k=0;k<3;k++){x[k].className=k===i?"sel":"";x[k].setAttribute("aria-pressed",k===i)}},g);b.setAttribute("aria-pressed",(raiz.getAttribute("data-fonte")||"0")===String(i))})(i);
   el("h2","Ligar ou desligar");
   for(i=0;i<OPC.length;i++)(function(o){function on(){return raiz.hasAttribute("data-"+o[0])}
@@ -474,10 +511,10 @@ function leitura(e){if(!raiz.hasAttribute("data-ler")||!voz)return;var a=e.targe
   voz.cancel();fala(a.textContent);a.classList.add("lendo");setTimeout(function(){a.classList.remove("lendo")},1500)}
 document.addEventListener("click",function(e){var t=e.target;setTimeout(function(){if(document.body.contains(t))leitura({target:t})},60)});document.addEventListener("focusin",function(e){if(e.target.tagName==="BUTTON"||e.target.tagName==="H1")leitura(e)});
 
-$("bacess").onclick=acessivel;$("bconta").onclick=minha;$("priv").onclick=privacidade;
+$("bacess").onclick=acessivel;$("bconta").onclick=minha;$("priv").onclick=privacidade;$("sobre").onclick=apresenta;
 raiz.setAttribute("data-fonte",ler("ve-a-fonte")||0);for(var z=0;z<OPC.length;z++)if(ler("ve-a-"+OPC[z][0])==="1")liga(OPC[z][0],true);
 carrega();topo();
-if(conta){inicio();sincroniza(function(ok){if(ok&&pilha[pilha.length-1]===inicio){voltando=true;pilha.pop();inicio();voltando=false}})}else if(DEMO)inicio();else entrar();
+if(conta){inicio();sincroniza(function(ok){if(ok&&pilha[pilha.length-1]===inicio){voltando=true;pilha.pop();inicio();voltando=false}})}else if(DEMO)inicio();else apresenta();
 </script>
 </body>
 </html>
