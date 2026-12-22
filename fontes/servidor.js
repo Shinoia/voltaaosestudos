@@ -29,5 +29,5 @@ module.exports = { post, ab, ca, g, pr, ultimo };
 if (require.main === module) http.createServer((q, r) => {
   if (q.url === '/api') { let b = ''; q.on('data', x => b += x).on('end', () => { r.setHeader('Content-Type', 'application/json'); r.end(g.doPost({ postData: { contents: b } }).t); }); return; }
   if (q.url === '/abas') { r.end(JSON.stringify(Object.fromEntries(Object.entries(ab).map(([k, v]) => [k, v.d])))); return; }
-  r.setHeader('Content-Type', 'text/html; charset=utf-8'); r.end(fs.readFileSync(__dirname + '/index.html', 'utf8').replace('var API=""', 'var API="/api"'));
+  r.setHeader('Content-Type', 'text/html; charset=utf-8'); r.end(fs.readFileSync(__dirname + '/index.html', 'utf8').replace(/var API="[^"]*"/, 'var API="/api"'));
 }).listen(8123);

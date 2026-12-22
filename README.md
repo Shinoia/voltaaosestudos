@@ -6,4 +6,4 @@ Curso gratuito do ensino fundamental (5ª à 8ª série) e do ensino médio (1º
 - `apps-script/Codigo.gs`: login, progresso e correção da redação, para colar no Apps Script da planilha.
 - `fontes/`: partes usadas para montar o site (`montar.py`) e os testes.
 
-Versão 0006-0005.
+Versão 0007-0005.
