@@ -9,7 +9,11 @@ try:
     er=[]
     def nova():
         g=b.new_context(viewport={'width':360,'height':740}).new_page(); g.on('pageerror',lambda e:er.append(str(e))); g.goto(U); return g
-    g=nova(); print('sem login:',g.locator('h1').inner_text()); g.screenshot(path='/home/claude/7.png',full_page=True); w=b.new_page(viewport={'width':1100,'height':900}); w.goto(U); w.screenshot(path='/home/claude/8.png',full_page=True); w.close(); g.evaluate('licao(LICOES[0])'); g.wait_for_timeout(80); print('tentou abrir aula:',g.locator('h1').inner_text(), g.locator('.q').count())
+    g=nova(); print('sem login:',g.locator('h1').inner_text()); g.screenshot(path='/home/claude/7.png',full_page=True); w=b.new_page(viewport={'width':1900,'height':950}); w.goto(U); w.evaluate('contato()'); w.screenshot(path='/home/claude/c1.png')
+    for t in ['apresenta()','entrar()','criar()','contato()','acessivel()','icone()','privacidade()']:
+        w.evaluate(t); f=w.evaluate('[].filter.call(tela.querySelectorAll("*"),function(e){var r=e.getBoundingClientRect();return r.width&&(r.left<0||r.right>innerWidth)}).length')
+        if f: print('elemento fora do lugar em',t,f)
+    w.evaluate('apresenta()'); w.screenshot(path='/home/claude/8.png',full_page=True); w.close(); g.evaluate('licao(LICOES[0])'); g.wait_for_timeout(80); print('tentou abrir aula:',g.locator('h1').inner_text(), g.locator('.q').count())
     g.click('#bconta'); g.click('button:has-text("Criar conta")')
     g.fill('#nome','Márcia'); g.fill('#nick','marcia'); g.fill('#cel','11987654321'); g.fill('#senha','estudar2027'); g.fill('#senha2','estudar2027'); g.check('text=Li e aceito'); g.locator('button.p',has_text='Criar conta').click()
     g.wait_for_selector('.capa'); print(g.locator('.etq').inner_text().replace('\n',' | ')); g.screenshot(path='/home/claude/1.png',full_page=True)

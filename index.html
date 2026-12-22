@@ -95,7 +95,7 @@ html[data-ler] .lendo{outline:4px solid var(--foco);outline-offset:4px}
 <a class="pular" href="#tela">Pular para o conteúdo</a>
 <header><div class="w"><b>Volta aos Estudos</b><div><button id="bacess" type="button">Acessibilidade</button><button id="bconta" type="button">Entrar</button></div></div></header>
 <main class="w" id="tela" tabindex="-1" style="outline:0"></main>
-<footer><div class="w"><span id="salvo" role="status"></span><br>Si v010 - Pla v<span id="vp">006</span><br><button id="sobre" type="button">Sobre o curso</button><button id="cont" type="button">Contato</button><button id="priv" type="button">Privacidade</button></div></footer>
+<footer><div class="w"><span id="salvo" role="status"></span><br>Si v011 - Pla v<span id="vp">006</span><br><button id="sobre" type="button">Sobre o curso</button><button id="cont" type="button">Contato</button><button id="priv" type="button">Privacidade</button></div></footer>
 <script>
 // Cada pergunta: [pergunta, resposta certa, errada, errada, explicação]. O site embaralha as respostas.
 var LICOES = [
@@ -1879,7 +1879,7 @@ function contato(ass){
   el("p","Assunto");var g=el("div"),as=["Dúvida","Esqueci a senha","Sugestão"],at=ass;for(var i=0;i<3;i++)(function(t){var b=bt(t,t===at?"sel":"",function(){at=t;for(var k=0;k<3;k++){g.children[k].className=g.children[k]===b?"sel":"";g.children[k].setAttribute("aria-pressed",g.children[k]===b)}},g);b.setAttribute("aria-pressed",t===at)})(as[i]);
   var n=campo("Seu nome","nome","text","name"),c=campo("Celular ou e-mail para resposta","resp","text","off"),l=el("label","Mensagem");l.htmlFor="msg";var t=el("textarea");t.id="msg";t.rows=6;t.maxLength=1500;if(conta)n.value=conta.nome;
   if(ass==="Esqueci a senha")t.value="Esqueci minha senha. Meu usuário é: ";
-  var h=el("input");h.type="text";h.tabIndex=-1;h.setAttribute("aria-hidden","true");h.setAttribute("autocomplete","off");h.className="pular";
+  var h=el("input");h.type="text";h.tabIndex=-1;h.setAttribute("aria-hidden","true");h.setAttribute("autocomplete","off");h.style.display="none";
   acao("Enviar mensagem",function(){
     if(n.value.trim().length<2)return"Escreva seu nome.";if(!/@.+\./.test(c.value)&&c.value.replace(/\D/g,"").length<10)return"Escreva um celular com DDD ou um e-mail.";if(t.value.trim().length<5)return"Escreva sua mensagem.";
     return{p:{acao:"contato",nome:n.value,resposta:c.value,assunto:at,mensagem:t.value,usuario:conta?conta.nick:"",site:h.value},f:function(){limpa("Contato",contato);el("h1","Mensagem enviada");el("p","Recebemos sua mensagem. A resposta vai para: "+c.value+".");bt("Página inicial","p",conta||DEMO?inicio:apresenta)}}})
