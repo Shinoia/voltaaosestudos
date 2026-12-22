@@ -77,7 +77,7 @@ html[data-ler] .lendo{outline:4px solid var(--foco);outline-offset:4px}
 <a class="pular" href="#tela">Pular para o conteúdo</a>
 <header><div class="w"><b>Volta aos Estudos</b><div><button id="bacess" type="button">Acessibilidade</button><button id="bconta" type="button">Entrar</button></div></div></header>
 <main class="w" id="tela" tabindex="-1" style="outline:0"></main>
-<footer><div class="w"><span id="salvo" role="status"></span><br>Si v005 - Pla v<span id="vp">005</span><br><button id="priv" type="button">Privacidade</button></div></footer>
+<footer><div class="w"><span id="salvo" role="status"></span><br>Si v006 - Pla v<span id="vp">005</span><br><button id="priv" type="button">Privacidade</button></div></footer>
 <script>
 // Cada pergunta: [pergunta, resposta certa, errada, errada, explicação]. O site embaralha as respostas.
 var LICOES = [
@@ -1258,7 +1258,7 @@ function topo(){$("bconta").firstChild.nodeValue=conta?"Minha conta":"Entrar"}
 
 function inicio(){
   limpa("",inicio);var n=quantas(LICOES),p=proxima(),m=meta(),c=el("section","","capa"),e=el("div","","etq",c);
-  el("h1",n?"Que bom ver você de novo":"Vamos começar do início","",e);
+  el("h1",conta?"Boas-vindas, "+conta.nome.split(" ")[0]+"!":"Boas-vindas!","",e);el("p",n?"Que bom ver você de novo.":"Vamos começar do início.","",e);
   linha("Nome",conta?conta.nome:"Visitante",e);linha("Série",p?ANO[p.s]:"Curso completo",e);linha("Lições feitas",n+" de "+LICOES.length,e);
   if(p)bt((n?"Continuar: ":"Começar: ")+p.t,"p",function(){licao(p)},c);
   recado();

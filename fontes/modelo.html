@@ -164,7 +164,7 @@ function topo(){$("bconta").firstChild.nodeValue=conta?"Minha conta":"Entrar"}
 
 function inicio(){
   limpa("",inicio);var n=quantas(LICOES),p=proxima(),m=meta(),c=el("section","","capa"),e=el("div","","etq",c);
-  el("h1",n?"Que bom ver você de novo":"Vamos começar do início","",e);
+  el("h1",conta?"Boas-vindas, "+conta.nome.split(" ")[0]+"!":"Boas-vindas!","",e);el("p",n?"Que bom ver você de novo.":"Vamos começar do início.","",e);
   linha("Nome",conta?conta.nome:"Visitante",e);linha("Série",p?ANO[p.s]:"Curso completo",e);linha("Lições feitas",n+" de "+LICOES.length,e);
   if(p)bt((n?"Continuar: ":"Começar: ")+p.t,"p",function(){licao(p)},c);
   recado();
