@@ -1,0 +1,25 @@
+const {post,ab,ca,g,pr,ultimo}=require('./servidor.js'); let f=0; const ok=(n,c)=>{ if(!c)f++; console.log(c?'ok  ':'FALHA',n)};
+const m={acao:'criar',nome:'=Márcia Teste',nick:'marcia',celular:'11987654321',senha:'Estudar2027',aceite:true,perfil:'ADMIN'};
+let a=post(m); ok('cria conta',a.ok); ok('perfil sempre USER',a.perfil==='USER'); ok('nome sem fórmula',a.nome==='Márcia Teste'); ok('linha 21',ab.KEY.d[20][0]==='marcia');
+ok('senha não fica legível',!JSON.stringify(ab).includes('Estudar2027')); ok('usuário repetido',!post(m).ok); ok('repetido maiúsculo',!post({...m,nick:'MARCIA'}).ok);
+let b=post({...m,nick:'joao',nome:'João'}); ok('segunda conta no topo',ab.KEY.d[20][0]==='joao'&&ab.KEY.d[21][0]==='marcia');
+ok('salva',post({acao:'salvar',nick:'marcia',token:a.token,dados:'{"t":1}',resumo:{licoes:3,exercicios:12,fund:92,medio:null,reforco:"História"}}).ok);
+ok('não abre conta alheia',post({acao:'abrir',nick:'marcia',token:b.token}).sair===true); ok('não salva em conta alheia',!post({acao:'salvar',nick:'marcia',token:b.token,dados:'{}'}).ok);
+ok('sem token não abre',!post({acao:'abrir',nick:'marcia'}).ok); ok('USER não lista alunos',!post({acao:'alunos',nick:'joao',token:b.token}).ok);
+ok('abre a própria',post({acao:'abrir',nick:'marcia',token:a.token}).dados==='{"t":1}');
+ok('troca exige senha atual',!post({acao:'senha',nick:'marcia',senha:'errada123',nova:'novasenha1'}).ok);
+let t=post({acao:'senha',nick:'marcia',senha:'estudar2027',nova:'novasenha1'}); ok('troca a senha',t.ok); ok('sessão antiga cai',post({acao:'abrir',nick:'marcia',token:a.token}).sair); ok('sessão nova vale',post({acao:'abrir',nick:'marcia',token:t.token}).ok);
+ok('senha velha não entra',!post({acao:'entrar',nick:'marcia',senha:'Estudar2027'}).ok); ok('senha nova entra',post({acao:'entrar',nick:'Marcia',senha:'novasenha1'}).ok);
+ab.KEY.d[21][1]='resetada9'; ok('senha posta na planilha funciona',post({acao:'entrar',nick:'marcia',senha:'resetada9'}).ok); ok('e fica embaralhada',ab.KEY.d[21][1].startsWith('cod:'));
+let adm=ab.KEY.d[2]; ok('shino é ADMIN',adm[0]==='shino'&&adm[2]==='ADMIN'); let s=post({acao:'entrar',nick:'shino',senha:adm[1]}); ok('shino entra',s.ok); let l=post({acao:'alunos',nick:'shino',token:s.token}); ok('lista alunos',l.lista.length===2); console.log(l.lista);
+const G=(t,o)=>post({acao:'gerir',nick:t.nick,token:t.token,alvo:'joao',...o});
+ok('USER não gerencia',!G({nick:'joao',token:b.token},{op:'senha',nova:'12345678'}).ok); ok('ADMIN bloqueia',G(s,{op:'situacao',valor:'BLOQUEADO'}).ok); ok('bloqueado cai',post({acao:'abrir',nick:'joao',token:b.token}).sair); ok('bloqueado não entra',/bloqueada/.test(post({acao:'entrar',nick:'joao',senha:'Estudar2027'}).erro)); ok('ADMIN libera',G(s,{op:'situacao',valor:'ATIVO'}).ok);
+ok('ADMIN não apaga',!G(s,{op:'apagar'}).ok); ok('ADMIN não muda perfil',!G(s,{op:'perfil',valor:'ADMIN'}).ok); ok('ADMIN não mexe na TÉCNICA',!G(s,{op:'senha',alvo:'TÉCNICA',nova:'12345678'}).ok); ok('ADMIN edita dados',G(s,{op:'dados',nome:'João Silva',celular:'(11)999.999.999'}).ok&&ab.KEY.d.some(l=>l[3]==='João Silva'));
+const tx='A cidade precisa de mais ônibus porque a espera é longa. '.repeat(8), R=o=>post({acao:'redacao',nick:'joao',token:b.token,tema:'Transporte',texto:tx,...o});
+let n=R(); ok('nota da redação',n.ok&&n.nota.total===120+160+200+120+80&&n.nota.restam===2); ok('texto curto recusado',!R({texto:'oi'}).ok); ok('texto não fica na planilha',!JSON.stringify(ab).includes('a espera é longa')); ok('redação sem login não passa',R({token:'x'}).sair); R();R(); ok('limite de 3 por dia',/3 correções/.test(R().erro)); ok('aba REDAÇÕES',ab['REDAÇÕES'].d.length===4);
+pr.GEMINI_KEY=''; ok('sem chave avisa',R().semIa); ok('NOMES só livres',ab.NOMES.d.length>100&&!JSON.stringify(ab.NOMES.d.slice(1)).includes('livre.com')); console.log('nomes',ab.NOMES.d.length-1);
+let tc=post({acao:'entrar',nick:'TÉCNICA',senha:'tecnica123'}); ok('TÉCNICA entra como SUPREME',tc.perfil==='SUPREME'); ok('SUPREME apaga conta',(()=>{post({...m,nick:'temp'});return post({acao:'gerir',op:'apagar',nick:'TÉCNICA',token:tc.token,alvo:'temp'}).ok})());
+for(let i=0;i<6;i++)post({acao:'entrar',nick:'joao',senha:'x'}); ok('trava após 6 erros',/10 minutos/.test(post({acao:'entrar',nick:'joao',senha:'Estudar2027'}).erro)); for(const k in ca)delete ca[k];
+ok('apaga a conta',post({acao:'apagar',nick:'marcia',senha:'resetada9'}).ok&&!JSON.stringify(ab).includes('marcia')); ok('admin não se apaga',!post({acao:'apagar',nick:'shino',senha:'x'}).ok);
+ok('ação estranha',!post({acao:'constructor'}).ok); ok('LOG sem repetir',ab.LOG.d.length===27); ok('só executar visível',(require('fs').readFileSync(__dirname+'/Codigo.gs','utf8').match(/^function (\w*[^_\W])\(/gm)||[]).join()==='function executar(,function doGet(,function doPost(');
+console.log('falhas:',f)

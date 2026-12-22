@@ -1,0 +1,89 @@
+import json, re, subprocess, datetime, zoneinfo, base64, glob
+B = '/home/claude/site/'
+js = ''.join(open(B+f, encoding='utf8').read() for f in ['licoes.js', 'licoes2.js', 'licoes3.js', 'licoes4.js', 'licoes5.js', 'vest.js'])
+L = json.loads(subprocess.run(['node', '-'], input=js+';console.log(JSON.stringify(LICOES))', capture_output=True, text=True, check=True).stdout)
+assert len(L) == 201
+NUM = r'-?\d+(?:[.,]\d+)?'; n = 0
+val = lambda s: s.replace('.', '').replace(',', '.')
+for l in L:
+    assert len(l['q']) == 4, l['t']
+    for q in l['q']: assert len(q) == 5 and len(set(q[1:4])) == 3, q
+    if l['m'] in ('mat', 'fis', 'qui'):
+        for t in l['x'] + [l['e']] + [q[4] for q in l['q']]:
+            for m in re.finditer(rf'({NUM}(?: [-+×÷] {NUM})+) = ({NUM})', t):
+                n += 1; a = re.sub(NUM, lambda k: val(k[0]), m[1]).replace('×', '*').replace('÷', '/')
+                if abs(eval(a) - float(val(m[2]))) > 1e-9: raise SystemExit('ERRO: '+m[0])
+print('contas conferidas:', n)
+VS = VP = '0005'
+agora = datetime.datetime.now(zoneinfo.ZoneInfo('America/Sao_Paulo'))
+def bloco(d, h, v, xs): return [(d, h, v, t, x) for t, x in xs]
+LOG = bloco(agora.strftime('%d/%m/%Y'), agora.strftime('%H:%M'), VS+'-'+VP, [
+    ('Pedido', 'Pedido: redação ensinada com nota e aulas com login'),
+    ('Site', 'Redação passo a passo, escrita guiada e nota'),
+    ('Site', 'Aulas liberadas somente depois do login'),
+    ('Site', 'Painel para gerenciar alunos e rodapé no padrão novo'),
+    ('Planilha', 'Criadas abas REDAÇÕES e NOMES e coluna Situação')])
+LOG += bloco('22/12/2026', '17:24', '0004-0004', [
+    ('Pedido', 'Pedido: incluir até a conclusão do ensino médio'),
+    ('Criado', 'Criadas 87 lições do 1º ao 3º ano'),
+    ('Criado', 'Simulado do médio e mais 17 questões de vestibular'),
+    ('Planilha', 'PROGRESSO mostra fundamental, médio e matéria para reforçar')])
+LOG += bloco('22/12/2026', '17:19', '0003-0003', [
+    ('Site', 'Retirados LOG e crédito da página do site'),
+    ('Pedido', 'Pedido: visual bonito, acessibilidade, login e progresso'),
+    ('Site', 'Visual novo com capa de caderno e cores suaves'),
+    ('Site', 'Acessibilidade: contraste, daltônico, dislexia, voz, Libras e noturno'),
+    ('Site', 'Login, criação de conta e troca de senha'),
+    ('Site', 'Indicação da prova oficial com 90% de acertos'),
+    ('Site', 'Exercícios extras para quem precisa de mais prática'),
+    ('Planilha', 'Criadas abas KEY e PROGRESSO com senhas embaralhadas')])
+LOG += bloco('22/12/2026', '17:12', '0002-0002', [
+    ('Pedido', 'Pedido: curso intensivo com questões do ENEM e FUVEST'),
+    ('Site', 'Meta semanal de 220 exercícios e revisão dos erros'),
+    ('Criado', 'Criados simulado de 30 perguntas e página de redação'),
+    ('Criado', 'Criado treino de matemática com contas sempre novas'),
+    ('Criado', 'Incluídas 28 questões reais do ENEM e da FUVEST'),
+    ('Criado', 'Criada a 8ª série com 30 lições')])
+LOG += bloco('22/12/2026', '17:01', '0001-0001', [
+    ('Pedido', 'Pedido: site com todas as matérias da 5ª à 7ª'),
+    ('Criado', 'Criadas 84 lições em seis matérias'),
+    ('Planilha', 'Planilha criada com abas LOG e MANUAL')])
+MAN = [
+    ('Criar conta', 'Pede nome, usuário, celular e senha. Toda conta nova entra como USER.'),
+    ('Trocar a senha', 'Em Minha conta, a pessoa informa a senha atual e a nova.'),
+    ('Senha esquecida', 'Digite uma senha nova na coluna Senha da KEY e avise a pessoa.'),
+    ('KEY', 'Contas do sistema. Administradores no topo e alunos a partir da linha 21.'),
+    ('PROGRESSO', 'Mostra lições, exercícios e aproveitamento de cada aluno. Não altere a coluna Dados.'),
+    ('Alunos', 'ADMIN altera dados, senha e acesso. SUPREME também muda perfil e apaga contas.'),
+    ('Aproveitamento', 'Porcentagem de acertos nas últimas 40 respostas de cada matéria.'),
+    ('Indicação da prova', 'Aparece com 90% de acertos e quase todas as lições feitas.'),
+    ('Exercícios extras', 'Aparecem quando a matéria fica abaixo de 60% de acertos.'),
+    ('Meta da semana', 'São 220 exercícios por semana. A meta do dia se ajusta sozinha.'),
+    ('Revisar perguntas', 'Guarda as perguntas erradas. Quando acerta, a pergunta sai da lista.'),
+    ('Treinar contas', 'Escolha o assunto de matemática. As contas mudam toda vez.'),
+    ('Questões de vestibular', 'Questões reais do ENEM e da FUVEST, com solução explicada.'),
+    ('Simulado', 'Do fundamental ou do médio, com todas as matérias. A correção aparece no final.'),
+    ('Redação', 'Ensina em oito passos, ajuda a escrever e dá nota até 1.000.'),
+    ('GEMINI_KEY', 'Chave da correção. Fica em Configurações do projeto, Propriedades do script.'),
+    ('REDAÇÕES', 'Guarda só as notas. São três correções por aluno a cada dia.'),
+    ('NOMES', 'Nomes livres no Registro.br. Execute de novo para consultar os que faltam.'),
+    ('Situação', 'Na KEY, BLOQUEADO impede a entrada. ATIVO libera a conta.'),
+    ('Acessibilidade', 'Letra, contraste, noturno, daltônico, dislexia, botões maiores, voz e Libras.')]
+assert all(len(r[4].split()) <= 10 for r in LOG), [r for r in LOG if len(r[4].split()) > 10]
+assert all(len(r[1].split()) <= 16 for r in MAN)
+NOMES = 'voltaaosestudos voltaestudar bravolta aulamansa estudocalmo volteiestudar agoraestudo'.split()
+for p in 'volta estuda aprende aula licao caderno escola saber lapis turma prova diploma'.split():
+    for q in 'facil livre jacomecou depressa comigo mais certo legal bom ideal amigo claro novo vivo total'.split(): NOMES.append(p+q)
+NOMES = [n for n in dict.fromkeys(NOMES) if len(n) <= 15]; assert len(NOMES) >= 150, len(NOMES)
+J = lambda o: json.dumps(o, ensure_ascii=False)
+fonte = ''
+for w in (400, 700):
+    b = base64.b64encode(open(glob.glob(f'/home/claude/node_modules/@fontsource/atkinson-hyperlegible/files/*-latin-{w}-normal.woff2')[0], 'rb').read()).decode()
+    fonte += f'@font-face{{font-family:"Atkinson Hyperlegible";font-weight:{w};font-display:swap;src:url(data:font/woff2;base64,{b}) format("woff2")}}\n'
+h = open(B+'modelo.html', encoding='utf8').read()
+for a, b in [('/*FONTE*/', fonte), ('/*LICOES*/', js), ('/*VS3*/', VS[-3:]), ('/*VP3*/', VP[-3:])]: h = h.replace(a, b)
+open(B+'index.html', 'w', encoding='utf8').write(h)
+open(B+'demonstracao.html', 'w', encoding='utf8').write(h.replace('var DEMO=false', 'var DEMO=true'))
+g = open(B+'Codigo.modelo.gs', encoding='utf8').read()
+for a, b in [('/*LOG*/', J(LOG)), ('/*MANUAL*/', J(MAN)), ('/*NOMES*/', J(NOMES)), ('/*VP*/', VP)]: g = g.replace(a, b)
+open(B+'Codigo.gs', 'w', encoding='utf8').write(g)
