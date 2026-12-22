@@ -26,9 +26,9 @@ try:
         c=h.evaluate('i=>lista(5,"geo")[0].q[i][1]',i); [x for x in h.locator('.q').nth(i).locator('button').all() if x.inner_text()!=c][0].click()
     h.click('text=Fazer os extras'); print('extras:',h.locator('.q').count()); h.screenshot(path='/home/claude/2.png',full_page=True)
     # aluno fraco e aluno 90%
-    h.evaluate('D.feitas={};D.st={mat:"0001000100"};inicio()'); print('fraco:',h.locator('.aviso h2').inner_text()); h.click('text=Fazer exercícios extras'); print('reforço:',h.locator('.q').count())
+    h.evaluate('D.feitas={};D.st={mat:"0001000100"};inicio()'); print('fraco:',h.locator('.aviso h2').all_inner_texts()); h.click('text=Fazer exercícios extras'); print('reforço:',h.locator('.q').count())
     h.evaluate('D.feitas={};for(var i=0;i<6;i++)D.st[NIV[0][i]]="1111111111111111111011111110";inicio()'); print('90% sem lições:',h.locator('.aviso').count())
-    h.evaluate('nivel(0).forEach(function(l){D.feitas[id(l)]=1});inicio()'); print('90%:',h.locator('.aviso h2').inner_text()); h.click('text=Ver como fazer a prova'); print(h.locator('h1').inner_text())
+    h.evaluate('nivel(0).forEach(function(l){D.feitas[id(l)]=1});inicio()'); print('90%:',h.locator('.aviso h2').all_inner_texts()); h.click('text=Ver como fazer a prova'); print(h.locator('h1').inner_text())
     h.evaluate('inicio();prova(0)'); h.go_back(); h.wait_for_timeout(100); print('botão voltar do celular ->',h.locator('h1').inner_text()); h.evaluate('D.feitas={};serie(6)'); h.screenshot(path='/home/claude/3.png',full_page=True)
     print('extras em todas:',h.evaluate('LICOES.every(function(l){return extras(l).length>=4&&extras(l).every(function(q){return q.p&&q.o.length>1&&q.o.indexOf(q.c)>=0})})'))
     h.evaluate('LICOES.forEach(function(l){D.feitas[id(l)]=1});NIV[1].forEach(function(m){D.st["M"+m]="11111111111111111111"});inicio()'); h.click('text=Ver como fazer a prova'); print('médio pronto:','18 anos' in h.locator('main').inner_text())
@@ -39,6 +39,23 @@ try:
     print('treinos ruins:',h.evaluate('''(function(){var r=[],n=0;for(var t in TREINO)for(var i=0;i<300;i++){var q=TREINO[t]();if(q.length!=5||q.some(function(x){return x===undefined||/NaN|undefined/.test(x)})||q[1]==q[2]||q[1]==q[3]||q[2]==q[3])r.push(q);(q[4].match(/(-?[\\d.]+(?: [-+×÷] [\\d.]+)+) = (-?[\\d.]+)/g)||[]).forEach(function(x){n++;var a=x.replace(/\\.$/,"").replace(/\\./g,"").split(" = ");if(eval(a[0].replace(/×/g,"*").replace(/÷/g,"/"))!=+a[1])r.push(x)})}return [Object.keys(TREINO).length,n,r.slice(0,4)]})()'''))
     print('lições:',h.evaluate('ordem().length+" "+LICOES.length+" "+LICOES.every(function(l){return NOME[l.m]&&IC[l.m]})+" ids "+Object.keys(LICOES.reduce(function(o,l){o[id(l)]=1;return o},{})).length'), 'treino órfão:',h.evaluate('Object.keys(TREINO).filter(function(t){return !LICOES.some(function(l){return l.t===t})})'))
     h.evaluate('D.feitas={};D.erros=[];D.st={};serie(10)'); h.screenshot(path='/home/claude/3.png',full_page=True)
+    print('contas armadas erradas:',h.evaluate('''(function(){var r=[],n=0;function L(t){return t.trim().replace(/[^0-9]/g,"")}
+      for(var i=0;i<6000;i++){var op=["mais","menos","vezes","dividir"][i%4],a=R(1,99999),b=op==="dividir"?R(1,99):op==="vezes"?R(1,999):R(0,a);if(op==="vezes"&&b>a){var k=a;a=b;b=k}
+        var P=armada(op,a,b),u=P[P.length-1],d=u[0],v=op==="mais"?a+b:op==="menos"?a-b:op==="vezes"?a*b:Math.floor(a/b);
+        var ach=op==="dividir"?d[1].split("|")[1].trim():L(d[d.length-1]);n++;if(+ach!==v||P.some(function(p){return /undefined|NaN/.test(p[0].join("")+p[1])||p[1].length<5}))r.push([op,a,b,v,ach]);
+        P.forEach(function(p){(p[1].match(/\\d+(?: [-+×] \\d+)+ = \\d+/g)||[]).forEach(function(x){if(/\\.\\d/.test(x))return;var y=x.split(" = ");if(eval(y[0].replace(/×/g,"*"))!=+y[1]&&!/\\d\\.\\d/.test(p[1]))r.push(x)})})}
+      return [n,r.slice(0,5)]})()'''))
+    h.evaluate('contas("menos",502,167)'); [h.click('text=Próximo passo') for _ in range(2)]; h.screenshot(path='/home/claude/a1.png',full_page=True)
+    h.evaluate('contas("dividir",936,4)'); [h.click('text=Próximo passo') for _ in range(5)]; h.screenshot(path='/home/claude/a2.png',full_page=True)
+    h.evaluate('D.feitas={};D.testou=0;D.inicio=0;teste(0)'); h.click('text=Começar o teste')
+    for et in range(3):
+        for i in range(4):
+            p=h.locator('.q p').nth(i).inner_text()[3:]
+            c=h.evaluate('p=>{for(var i=0;i<LICOES.length;i++)for(var j=0;j<4;j++)if(LICOES[i].q[j][0]===p)return LICOES[i].q[j][1]}',p)
+            bs=h.locator('.q').nth(i).locator('button').all(); ([x for x in bs if x.inner_text()==c][0] if et<2 else bs[3]).click()
+        h.click('text=Continuar')
+    print('teste:',h.locator('h1').inner_text(),'|',h.locator('main p').first.inner_text()); h.click('text=Começar por aqui'); print('começa em:',h.evaluate('proxima().s')); h.screenshot(path='/home/claude/a3.png',full_page=True)
+    h.evaluate('contato()'); h.fill('#resp','11988887777'); h.fill('#msg','Como vejo minhas notas?'); h.click('text=Enviar mensagem'); h.wait_for_selector('text=Mensagem enviada'); print('contato enviado'); 
     h.evaluate('redacao()'); h.click('text=Aprender passo a passo')
     for i in range(8):
         h.locator('.q button').first.click(); h.screenshot(path='/home/claude/2.png',full_page=True) if i==3 else 0
@@ -47,7 +64,7 @@ try:
     for i in range(7): h.fill('#txt',f'Este é o trecho {i}. A cidade precisa de mais ônibus e isso ajuda quem trabalha longe de casa todos os dias.'); h.locator('button.p').last.click()
     print('texto juntado:',h.input_value('#txt').count('trecho'),'partes'); h.click('text=Receber minha nota'); h.wait_for_selector('text=Sua nota'); print(h.locator('h2',has_text='Sua nota').inner_text()); h.screenshot(path='/home/claude/4b.png',full_page=True)
     h.evaluate('parcial("A cidade precisa de ônibus. "+"palavra ".repeat(160),el("div"))'); print(h.locator('h2',has_text='Nota da estrutura').inner_text())
-    T=['apresenta()','redacao()','passo(3)','temas(true)','guia(1,3)','inicio()','entrar()','criar()','minha()','acessivel()','progresso()','serie(5)','licao(LICOES[0])','simulados()','simulado(0)','simulado(1)','serie(10)','tema(0)','prova(1)','privacidade()','vestibular()','umVest(VEST[0])']
+    T=['contato()','contas()','contas("dividir",4705,23)','teste(0)','teste(5,0)','resultado(7,9,12)','icone()','apresenta()','redacao()','passo(3)','temas(true)','guia(1,3)','inicio()','entrar()','criar()','minha()','acessivel()','progresso()','serie(5)','licao(LICOES[0])','simulados()','simulado(0)','simulado(1)','serie(10)','tema(0)','prova(1)','privacidade()','vestibular()','umVest(VEST[0])']
     h.evaluate(AXE+';0'); bad={}
     for modo in ['','noite','contraste','dalt']:
         h.evaluate('m=>{["noite","contraste","dalt"].forEach(function(k){liga(k,false)});if(m)liga(m,true)}',modo)

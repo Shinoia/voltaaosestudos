@@ -8,6 +8,8 @@ const CAB = {
   KEY: ['Usuário', 'Senha', 'Perfil', 'Nome', 'Celular', 'Criado em', 'Último acesso', 'Situação'],
   PROGRESSO: ['Usuário', 'Nome', 'Lições', 'Exercícios', 'Fundamental %', 'Médio %', 'Reforçar', 'Último acesso', 'Dados (não mexer)'],
   REDAÇÕES: ['Data', 'Usuário', 'Nome', 'Tema', 'Nota', 'Escrita', 'Tema e texto', 'Argumentos', 'Ligação', 'Solução'],
+  CONTATO: ['Data', 'Nome', 'Responder para', 'Assunto', 'Mensagem', 'Usuário', 'Situação'],
+  AVISOS: ['Mostrar', 'Título', 'Texto', 'Link'],
   NOMES: ['Nome', 'Situação', 'Consultado em'],
   LOG: ['Data', 'Hora', 'Versão', 'Tipo', 'Descrição'],
   MANUAL: ['Função', 'Descrição']
@@ -41,6 +43,10 @@ function executar() {
   const man = aba_(ss, 'MANUAL');
   MANUAL.forEach(function (l, i) { escreve_(man, 2 + i, l); });
   aba_(ss, 'REDAÇÕES');
+  aba_(ss, 'CONTATO');
+  if (!ss.getSheetByName('AVISOS')) escreve_(aba_(ss, 'AVISOS'), 2, ['SIM', 'Encceja 2027', 'O Inep ainda não divulgou a data da inscrição. Em 2026, ela foi de 4 a 15 de maio. Quando a data sair, avisamos aqui.', 'https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/encceja']);
+  CacheService.getScriptCache().remove('avisos');
+  MailApp.getRemainingDailyQuota(); // pede a permissão de e-mail, usada no aviso de contato
   SpreadsheetApp.flush();
   nomes_(ss);
 }
@@ -74,7 +80,7 @@ function doPost(e) {
   try {
     const d = JSON.parse(e.postData.contents);
     const ss = SpreadsheetApp.getActive();
-    const acoes = { criar: criar_, entrar: entrar_, abrir: abrir_, salvar: salvar_, senha: senha_, apagar: apagar_, alunos: alunos_, gerir: gerir_, redacao: redacao_ };
+    const acoes = { criar: criar_, entrar: entrar_, abrir: abrir_, salvar: salvar_, senha: senha_, apagar: apagar_, alunos: alunos_, gerir: gerir_, redacao: redacao_, contato: contato_, avisos: avisos_ };
     if (!Object.prototype.hasOwnProperty.call(acoes, d.acao)) throw new Error('pedido desconhecido');
     if (d.acao !== 'redacao') trava.waitLock(20000); // a correção demora e não pode travar os outros
     r = acoes[d.acao](ss, d);
@@ -96,13 +102,14 @@ function criar_(ss, d) {
   if (!/^[A-Za-z0-9_]{3,20}$/.test(nick)) return erro_('Usuário: de 3 a 20 letras ou números, sem espaço nem acento.');
   if (nome.length < 2) return erro_('Escreva seu nome.');
   if (!/^\d{10,11}$/.test(cel)) return erro_('Confira o celular: DDD e número.');
+  if (/^\s*[=+@-]/.test(senha)) return erro_('A senha não pode começar com =, +, - ou @.');
   if (senha.length < 8 || senha.length > 60) return erro_('A senha precisa de pelo menos 8 letras ou números.');
   if (d.aceite !== true) return erro_('É preciso aceitar a Privacidade.');
   if (/^tecnica$/i.test(nick) || acha_(ss, nick)) return erro_('Esse usuário já existe. Escolha outro.');
   const sh = ss.getSheetByName('KEY');
   const c = cel.length === 11 ? '(' + cel.slice(0, 2) + ')' + cel.slice(2, 5) + '.' + cel.slice(5, 8) + '.' + cel.slice(8) : '(' + cel.slice(0, 2) + ')' + cel.slice(2);
   sh.insertRowBefore(LINHA_USUARIOS);
-  escreve_(sh, LINHA_USUARIOS, [nick, embaralha_(senha), 'USER', nome, c, agora_(), agora_(), 'ATIVO']); // o perfil é sempre USER
+  escreve_(sh, LINHA_USUARIOS, [nick, senha.trim(), 'USER', nome, c, agora_(), agora_(), 'ATIVO']); // o perfil é sempre USER
   return dentro_(ss, acha_(ss, nick));
 }
 
@@ -115,10 +122,11 @@ function entrar_(ss, d) {
 
 function senha_(ss, d) {
   const nova = String(d.nova || '');
+  if (/^\s*[=+@-]/.test(nova)) return erro_('A senha não pode começar com =, +, - ou @.');
   if (nova.length < 8 || nova.length > 60) return erro_('A senha nova precisa de pelo menos 8 letras ou números.');
   const u = confere_(ss, d.nick, d.senha);
   if (u.erro) return u;
-  u.senha = embaralha_(nova);
+  u.senha = nova.trim();
   u.sh.getRange(u.linha, 2).setValue(u.senha);
   return { ok: true, token: token_(u) };
 }
@@ -183,8 +191,9 @@ function gerir_(ss, d) {
     poe(4, nome); poe(5, cel);
   } else if (d.op === 'senha') {
     const nova = String(d.nova || '');
+    if (/^\s*[=+@-]/.test(nova)) return erro_('A senha não pode começar com =, +, - ou @.');
     if (nova.length < 8 || nova.length > 60) return erro_('A senha precisa de pelo menos 8 letras ou números.');
-    poe(2, embaralha_(nova));
+    poe(2, nova.trim());
   } else if (d.op === 'situacao') poe(8, d.valor === 'BLOQUEADO' ? 'BLOQUEADO' : 'ATIVO');
   else if (u.perfil !== 'SUPREME') return erro_('Só o SUPREME pode fazer isso.');
   else if (d.op === 'perfil') poe(3, d.valor === 'ADMIN' ? 'ADMIN' : 'USER');
@@ -194,6 +203,34 @@ function gerir_(ss, d) {
     a.sh.deleteRow(a.linha);
   } else return erro_('Pedido desconhecido.');
   return { ok: true };
+}
+
+// ---------- contato e avisos: funcionam sem login ----------
+function contato_(ss, d) {
+  if (d.site) return { ok: true }; // campo escondido: só robô preenche
+  const nome = limpa_(d.nome, 60), resp = limpa_(d.resposta, 80), ass = limpa_(d.assunto, 30), msg = limpa_(d.mensagem, 1500), user = limpa_(d.usuario, 20);
+  if (nome.length < 2 || resp.length < 8 || msg.length < 5) return erro_('Preencha nome, celular ou e-mail e a mensagem.');
+  const cache = CacheService.getScriptCache(), n = Number(cache.get('contatos') || 0);
+  if (n >= 20) return erro_('Recebemos muitas mensagens agora. Tente de novo em uma hora.');
+  cache.put('contatos', String(n + 1), 3600);
+  const sh = ss.getSheetByName('CONTATO');
+  sh.insertRowBefore(2);
+  escreve_(sh, 2, [agora_(), nome, resp, ass, msg, user, 'NOVO']);
+  try {
+    MailApp.sendEmail({ to: Session.getEffectiveUser().getEmail(), subject: 'Volta aos Estudos: ' + ass + ' de ' + nome,
+      body: 'Nome: ' + nome + '\nResponder para: ' + resp + '\nUsuário: ' + (user || 'sem login') + '\nAssunto: ' + ass + '\n\n' + msg + '\n\nEstá na aba CONTATO: ' + ss.getUrl() });
+  } catch (e) { console.warn('e-mail: ' + e.message); } // a mensagem já está na planilha
+  return { ok: true };
+}
+
+function avisos_(ss) {
+  const cache = CacheService.getScriptCache(), g = cache.get('avisos');
+  if (g) return { ok: true, avisos: JSON.parse(g) };
+  const sh = ss.getSheetByName('AVISOS');
+  const l = (sh ? linhas_(sh, 4) : []).filter(function (x) { return String(x[0]).trim().toUpperCase() === 'SIM' && x[1]; }).slice(0, 3)
+    .map(function (x) { return { titulo: String(x[1]).slice(0, 80), texto: String(x[2]).slice(0, 400), link: String(x[3]).slice(0, 300) }; });
+  cache.put('avisos', JSON.stringify(l), 300);
+  return { ok: true, avisos: l };
 }
 
 // ---------- redação corrigida pela IA Gemini (chave GEMINI_KEY nas Propriedades do script) ----------
@@ -297,17 +334,16 @@ function confere_(ss, nick, senha) {
   return u;
 }
 
-/** Senha digitada por você na planilha funciona e é embaralhada no primeiro uso. */
+/** A senha fica visível na KEY. As que a versão 0005 embaralhou voltam a ficar visíveis no próximo login. */
 function bate_(u, senha) {
-  if (u.senha.indexOf('cod:') === 0) return embaralha_(senha, u.senha.split(':')[1]) === u.senha;
-  if (u.senha.trim().toLowerCase() !== senha.trim().toLowerCase()) return false;
-  u.senha = embaralha_(senha.trim());
+  if (u.senha.indexOf('cod:') !== 0) return u.senha.trim().toLowerCase() === senha.trim().toLowerCase();
+  if (embaralha_(senha, u.senha.split(':')[1]) !== u.senha && embaralha_(senha.trim(), u.senha.split(':')[1]) !== u.senha) return false;
+  u.senha = senha.trim();
   u.sh.getRange(u.linha, 2).setValue(u.senha);
   return true;
 }
 
 function embaralha_(senha, sal) {
-  sal = sal || Utilities.getUuid().replace(/-/g, '').slice(0, 16);
   let v = sal + senha.toLowerCase();
   for (let i = 0; i < 300; i++) v = Utilities.base64Encode(Utilities.computeDigest(Utilities.DigestAlgorithm.SHA_256, sal + v, Utilities.Charset.UTF_8));
   return 'cod:' + sal + ':' + v;

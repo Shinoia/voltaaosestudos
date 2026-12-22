@@ -1,8 +1,8 @@
 import json, re, subprocess, datetime, zoneinfo, base64, glob
 B = '/home/claude/site/'
-js = ''.join(open(B+f, encoding='utf8').read() for f in ['licoes.js', 'licoes2.js', 'licoes3.js', 'licoes4.js', 'licoes5.js', 'vest.js'])
+js = ''.join(open(B+f, encoding='utf8').read() for f in ['licoes.js', 'licoes2.js', 'licoes3.js', 'licoes4.js', 'licoes5.js', 'licoes6.js', 'vest.js'])
 L = json.loads(subprocess.run(['node', '-'], input=js+';console.log(JSON.stringify(LICOES))', capture_output=True, text=True, check=True).stdout)
-assert len(L) == 201
+assert len(L) == 255
 NUM = r'-?\d+(?:[.,]\d+)?'; n = 0
 val = lambda s: s.replace('.', '').replace(',', '.')
 for l in L:
@@ -14,10 +14,19 @@ for l in L:
                 n += 1; a = re.sub(NUM, lambda k: val(k[0]), m[1]).replace('×', '*').replace('÷', '/')
                 if abs(eval(a) - float(val(m[2]))) > 1e-9: raise SystemExit('ERRO: '+m[0])
 print('contas conferidas:', n)
-VS, VP = '0008', '0005'
+VS, VP = '0009', '0006'
 agora = datetime.datetime.now(zoneinfo.ZoneInfo('America/Sao_Paulo'))
 def bloco(d, h, v, xs): return [(d, h, v, t, x) for t, x in xs]
 LOG = bloco(agora.strftime('%d/%m/%Y'), agora.strftime('%H:%M'), VS+'-'+VP, [
+    ('Pedido', 'Pedido: contato, teste inicial, contas, ícone e avisos'),
+    ('Site', 'Teste inicial indica a série de cada aluno'),
+    ('Site', 'Conta armada mostrada passo a passo'),
+    ('Site', 'Ícone na tela do celular e uso sem internet'),
+    ('Criado', 'Criadas mais 54 lições do ensino médio'),
+    ('Planilha', 'Aba CONTATO com aviso por e-mail'),
+    ('Planilha', 'Aba AVISOS aparece na página inicial do site'),
+    ('Planilha', 'Senhas da KEY ficam visíveis')])
+LOG += bloco('22/12/2026', '17:48', '0008-0005', [
     ('Pedido', 'Pedido: página inicial com informações e motivos para estudar'),
     ('Site', 'Página de apresentação com conteúdo, motivos, dúvidas e fontes')])
 LOG += bloco('22/12/2026', '17:37', '0007-0005', [
@@ -59,13 +68,18 @@ LOG += bloco('22/12/2026', '17:01', '0001-0001', [
 MAN = [
     ('Criar conta', 'Pede nome, usuário, celular e senha. Toda conta nova entra como USER.'),
     ('Trocar a senha', 'Em Minha conta, a pessoa informa a senha atual e a nova.'),
-    ('Senha esquecida', 'Digite uma senha nova na coluna Senha da KEY e avise a pessoa.'),
+    ('Senha esquecida', 'Veja a senha na KEY ou digite outra e avise a pessoa.'),
     ('KEY', 'Contas do sistema. Administradores no topo e alunos a partir da linha 21.'),
     ('PROGRESSO', 'Mostra lições, exercícios e aproveitamento de cada aluno. Não altere a coluna Dados.'),
     ('Alunos', 'ADMIN altera dados, senha e acesso. SUPREME também muda perfil e apaga contas.'),
     ('Aproveitamento', 'Porcentagem de acertos nas últimas 40 respostas de cada matéria.'),
     ('Indicação da prova', 'Aparece com 90% de acertos e quase todas as lições feitas.'),
     ('Exercícios extras', 'Aparecem quando a matéria fica abaixo de 60% de acertos.'),
+    ('CONTATO', 'Mensagens do site, a mais nova no topo. Você recebe um e-mail a cada uma.'),
+    ('AVISOS', 'Com SIM na coluna Mostrar, o aviso aparece no site em até 5 minutos.'),
+    ('Teste inicial', 'Quatro perguntas por etapa. Indica a série para começar, sem valer nota.'),
+    ('Conta armada', 'Mostra a conta um passo por vez. A pessoa pode escolher os números.'),
+    ('Ícone no celular', 'Ensina a colocar o site na tela inicial, como um aplicativo.'),
     ('Meta da semana', 'São 220 exercícios por semana. A meta do dia se ajusta sozinha.'),
     ('Revisar perguntas', 'Guarda as perguntas erradas. Quando acerta, a pergunta sai da lista.'),
     ('Treinar contas', 'Escolha o assunto de matemática. As contas mudam toda vez.'),
