@@ -14,10 +14,13 @@ for l in L:
                 n += 1; a = re.sub(NUM, lambda k: val(k[0]), m[1]).replace('×', '*').replace('÷', '/')
                 if abs(eval(a) - float(val(m[2]))) > 1e-9: raise SystemExit('ERRO: '+m[0])
 print('contas conferidas:', n)
-VS, VP = '0011', '0006'
+VS, VP = '0012', '0006'
 agora = datetime.datetime.now(zoneinfo.ZoneInfo('America/Sao_Paulo'))
 def bloco(d, h, v, xs): return [(d, h, v, t, x) for t, x in xs]
 LOG = bloco(agora.strftime('%d/%m/%Y'), agora.strftime('%H:%M'), VS+'-'+VP, [
+    ('Pedido', 'Pedido: visual novo no estilo lousa'),
+    ('Site', 'Visual lousa, quadros com ícones, ícone e cartão novos')])
+LOG += bloco('22/12/2026', '19:08', '0011-0006', [
     ('Site', 'Corrigido campo solto na página de contato')])
 LOG += bloco('22/12/2026', '19:05', '0010-0006', [
     ('Site', 'Cartão com imagem ao enviar o link')])

@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#2f567d">
+<meta name="theme-color" content="#24493c">
 <meta name="description" content="Curso gratuito para rever o ensino fundamental e o ensino médio.">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" type="image/png" href="icones/icone-192.png">
-<link rel="apple-touch-icon" href="icones/apple-touch-icon.png">
+<link rel="icon" type="image/png" href="icones/lousa-192.png">
+<link rel="apple-touch-icon" href="icones/lousa-180.png">
 <title>Volta aos Estudos</title>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Volta aos Estudos">
@@ -15,8 +15,8 @@
 <meta property="og:title" content="Volta aos Estudos — termine os estudos no seu tempo">
 <meta property="og:description" content="Curso gratuito da 5ª série ao fim do ensino médio. Lições curtas, simulados e redação com nota.">
 <meta property="og:url" content="https://shinoia.github.io/voltaaosestudos/">
-<meta property="og:image" content="https://shinoia.github.io/voltaaosestudos/og-imagem.jpg">
-<meta property="og:image:secure_url" content="https://shinoia.github.io/voltaaosestudos/og-imagem.jpg">
+<meta property="og:image" content="https://shinoia.github.io/voltaaosestudos/og-imagem-2.jpg">
+<meta property="og:image:secure_url" content="https://shinoia.github.io/voltaaosestudos/og-imagem-2.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -24,8 +24,8 @@
 <meta name="twitter:card" content="summary_large_image">
 <style>
 /*FONTE*/
-:root{--fundo:#e9f0f4;--papel:#fff;--tinta:#22313f;--fraca:#4b5d6c;--linha:#b9c8d3;--azul:#2f567d;--azul2:#24476a;--claro:#dbe7ef;--mel:#f3bf73;--mel2:#fdf0da;--certo:#1c6b45;--certo2:#ddf1e6;--erro:#9b3d2a;--erro2:#fae6e0;--foco:#c26a00;--sobre:#fff}
-html[data-noite]{--fundo:#17212b;--papel:#212e3a;--tinta:#e8eef3;--fraca:#b4c3cf;--linha:#4a5d6d;--azul:#a9cdec;--azul2:#24476a;--claro:#2c3e4e;--mel:#f3bf73;--mel2:#3b3325;--certo:#9fe0bf;--certo2:#1f4032;--erro:#f6b7a6;--erro2:#4a2a23;--foco:#ffc46b;--sobre:#13202c}
+:root{--fundo:#f2f4ec;--papel:#fff;--tinta:#22312a;--fraca:#4c5e54;--linha:#c3cfc4;--azul:#235743;--azul2:#24493c;--claro:#dfe9dd;--mel:#f4d06f;--mel2:#fbf3d6;--giz:#f9dd8a;--madeira:#a9794a;--certo:#1c6b45;--certo2:#ddf1e6;--erro:#9b3d2a;--erro2:#fae6e0;--foco:#c26a00;--sobre:#fff}
+html[data-noite]{--fundo:#141d18;--papel:#1e2a24;--tinta:#e8f0ea;--fraca:#b5c5bb;--linha:#4b6155;--azul:#a5d8bd;--azul2:#1d3d31;--claro:#2a3b32;--mel:#f4d06f;--mel2:#38331f;--madeira:#7d5a37;--certo:#9fe0bf;--certo2:#1f4032;--erro:#f6b7a6;--erro2:#4a2a23;--foco:#ffc46b;--sobre:#13202c}
 html[data-dalt]{--certo:#1a4fa0;--certo2:#dde9fb;--erro:#a34700;--erro2:#ffe9d3}
 html[data-noite][data-dalt]{--certo:#a9cbff;--certo2:#1f3a63;--erro:#ffc48f;--erro2:#4d2f14}
 html[data-contraste]{--fundo:#000;--papel:#000;--tinta:#fff;--fraca:#fff;--linha:#fff;--azul:#ffe04a;--azul2:#000;--claro:#000;--mel:#ffe04a;--mel2:#000;--certo:#7dffb8;--certo2:#003b20;--erro:#ffb3a1;--erro2:#4a1000;--foco:#0ff;--sobre:#000}
@@ -55,15 +55,16 @@ button.sel{background:var(--claro);border-color:var(--azul);border-width:4px;pad
 button.ok,button.ok:disabled:hover{background:var(--certo2);border-color:var(--certo);color:var(--certo);font-weight:700}
 button.no,button.no:disabled:hover{background:var(--erro2);border-color:var(--erro);border-style:dashed;color:var(--erro)}
 button.ok:after{content:" ✔"}button.no:after{content:" ✖"}
-.capa{background:var(--azul2);border-radius:6px 18px 18px 6px;padding:26px 22px 26px 44px;position:relative;margin:4px 0 22px}
-.capa:before{content:"";position:absolute;left:0;top:0;bottom:0;width:22px;border-radius:6px 0 0 6px;background:var(--mel)}
-.etq{background:var(--papel);border-radius:6px;padding:16px 18px 18px;max-width:440px}
-.etq h1{margin:0 0 10px}
-.etq div{border-bottom:1px solid var(--linha);padding:5px 0;overflow-wrap:break-word}.etq div span{color:var(--fraca)}
+.capa{background:var(--azul2);border:12px solid var(--madeira);border-radius:8px;padding:24px 20px;margin:4px 0 22px}
+.etq{color:#fbfdf6}
+.etq h1{margin:0 0 10px;color:var(--giz)}
+.etq div{border-bottom:2px dashed #7fa08f;padding:6px 0;overflow-wrap:break-word}.etq div span{color:#cfe0d4}
+.grade{display:grid;grid-template-columns:1fr 1fr;grid-template-columns:repeat(auto-fill,minmax(min(100%,8.2rem),1fr));grid-gap:12px;margin:0 0 12px}
+.grade button.l{display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;margin:0;padding:16px;font-weight:700}.grade small{font-weight:400;margin-top:3px}
+.ico{display:flex;align-items:center;justify-content:center;flex:none;width:56px;height:56px;margin:0 0 10px;background:var(--azul2);color:var(--giz);border:1px solid var(--linha);border-radius:8px}.ico svg{width:34px;height:34px}
 .capa button{margin:16px 10px 0 0}
-html[data-noite] .capa button.p{background:#f3bf73;color:#13202c;border-color:#f3bf73}
-.capa button.p{background:var(--mel);color:#22313f;border-color:var(--mel)}
-html[data-contraste] .capa{border:2px solid #fff}
+.capa button.p{background:var(--mel);color:#22312a;border-color:var(--mel)}
+html[data-contraste]{--giz:#ffe04a;--madeira:#fff}html[data-contraste] .capa{border-width:3px}html[data-noite] .capa button.p{color:#1b2a22}
 .folha{background:var(--papel);border:1px solid var(--linha);border-radius:12px;padding:20px 20px 8px;margin:0 0 16px}
 .ex{background:var(--mel2);padding:14px 16px;border-radius:10px;margin:18px 0}
 html[data-contraste] .ex,html[data-contraste] .aviso{border:2px solid #fff}
@@ -71,9 +72,9 @@ html[data-contraste] .ex,html[data-contraste] .aviso{border:2px solid #fff}
 .aviso h2{margin-top:0}
 .q{background:var(--papel);border:1px solid var(--linha);border-radius:12px;padding:18px 18px 8px;margin:0 0 16px}
 .bar{height:16px;background:var(--claro);border:1px solid var(--linha);border-radius:8px;overflow:hidden;margin:0 0 14px}.bar i{display:block;height:100%;background:var(--mel)}
-.ic button.l{display:flex;align-items:center}.ic svg{flex:none;width:44px;height:44px;margin-right:14px;color:var(--azul)}
+.ic button.l{display:flex;align-items:center}.ic .ico{margin:0 14px 0 0;flex:none}
 .ic span{flex:1}
-@media(min-width:620px){.duas{display:grid;grid-template-columns:1fr 1fr;grid-gap:16px}.duas .folha{margin:0}.duas{margin-bottom:18px}.ic{display:grid;grid-template-columns:1fr 1fr;grid-gap:12px}.ic button.l{margin:0}}
+@media(min-width:620px){.grade{grid-template-columns:repeat(3,1fr)}html[data-fonte="2"] .grade{grid-template-columns:1fr 1fr}.duas{display:grid;grid-template-columns:1fr 1fr;grid-gap:16px}.duas .folha{margin:0}.duas{margin-bottom:18px}.ic{display:grid;grid-template-columns:1fr 1fr;grid-gap:12px}.ic button.l{margin:0}}
 label{display:block;margin:14px 0 4px;font-weight:700}
 input[type=text],input[type=tel],input[type=password],textarea{width:100%;font:inherit;color:inherit;background:var(--papel);padding:12px;border:2px solid var(--azul);border-radius:10px}
 .cx{font-weight:400;display:flex;align-items:flex-start;min-height:44px}.cx input{width:26px;height:26px;margin:2px 12px 0 0;flex:none}
@@ -162,6 +163,9 @@ function marca(q,certa,vale){
 function id(l){return l.s+l.m+l.t}
 function el(tag,txt,cls,pai){var e=document.createElement(tag);if(txt)e.appendChild(document.createTextNode(txt));if(cls)e.className=cls;(pai||tela).appendChild(e);return e}
 function bt(txt,cls,f,pai){var b=el("button",txt,cls,pai);b.type="button";b.onclick=f;return b}
+var IQ={prog:'<path d="M8 40h32M13 34V24M22 34V12M31 34V19"/>',treino:'<path d="m10 38 4-12L32 8l8 8-18 18zM27 13l8 8"/>',prova:'<path d="M11 6h20l7 7v29H11zM17 21h15M17 28h15M17 35h9"/>',relogio:'<path d="M41 25a17 17 0 1 1-34 0 17 17 0 0 1 34 0M24 15v10l7 5"/>',red:'<path d="M8 41h32M12 31 32 8l7 7-20 20-9 2z"/>',rever:'<path d="M39 24a15 15 0 1 1-5-11M35 5v9h-9"/>'};
+function desenho(d,pai){var s=el("span","","ico",pai);s.setAttribute("aria-hidden","true");s.innerHTML='<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">'+d+"</svg>"}
+function quadro(t,sub,f,d,pai){var b=bt("","l",f,pai);desenho(d,b);el("span",t,"",b);el("small",sub,"",b)}
 function menu(t,sub,f,pai){var b=bt(t,"l",f,pai);el("small",sub,"",b);return b}
 var pilha=[],voltando=false;
 var LIVRE={"Contato":1,"Ícone no celular":1,"Apresentação":1,"Entrar":1,"Criar conta":1,"Privacidade":1,"Acessibilidade":1};
@@ -191,13 +195,14 @@ function inicio(){
   var f=el("section","","folha");
   barra("Esta semana: "+m.sem+" de "+META+" exercícios",m.sem,META,f);
   el("p",m.sem>=META?"Meta da semana cumprida. Muito bem!":m.hoje>=m.alvo?"Meta de hoje cumprida. Pode descansar.":"Hoje: "+m.hoje+" de "+m.alvo+". Faça no seu tempo. O que ficar para depois não se perde.","",f);
-  if(D.erros.length)menu("Revisar perguntas",D.erros.length+(D.erros.length>1?" guardadas":" guardada")+" para tentar de novo",revisar);
-  menu("Meu progresso","Veja como você está em cada matéria",progresso);
-  menu("Conta armada","Somar, subtrair, multiplicar e dividir, um passo por vez",function(){contas()});
-  menu("Treinar contas","Contas novas toda vez",treinos);
-  menu("Questões de vestibular",VEST.length+" questões reais do ENEM e da FUVEST, com solução",vestibular);
-  menu("Simulado","Do fundamental ou do médio, com todas as matérias",simulados);
-  menu("Redação","Aprenda passo a passo e receba nota",redacao);
+  var gr=el("div","","grade");
+  if(D.erros.length)quadro("Revisar perguntas",D.erros.length+(D.erros.length>1?" guardadas":" guardada")+" para tentar de novo",revisar,IQ.rever,gr);
+  quadro("Meu progresso","Veja como você está em cada matéria",progresso,IQ.prog,gr);
+  quadro("Conta armada","As quatro contas, um passo por vez",function(){contas()},IC.mat,gr);
+  quadro("Treinar contas","Contas novas toda vez",treinos,IQ.treino,gr);
+  quadro("Vestibular",VEST.length+" questões do ENEM e da FUVEST",vestibular,IQ.prova,gr);
+  quadro("Simulado","Todas as matérias, como na prova",simulados,IQ.relogio,gr);
+  quadro("Redação","Passo a passo e com nota",redacao,IQ.red,gr);
   for(var s=5;s<=11;s++){if(s===5||s===9)el("h2",NN[nv(s)]);bserie(s)}
   el("h2","Mais opções");if(D.testou||n)menu("Teste inicial","Refazer o teste que indica a série",function(){teste(0)});if(!aplicativo())menu("Ícone no celular","Abrir o curso como um aplicativo",icone);menu("Contato","Tire dúvidas com a gente",contato);
   if(conta&&conta.perfil!=="USER"){el("h2","Administração");menu("Alunos","Progresso de todas as contas",alunos)}
@@ -231,7 +236,7 @@ function progresso(){
 }
 function bserie(s){var a=lista(s);menu(ANO[s],quantas(a)+" de "+a.length+" feitas",function(){serie(s)})}
 function serie(s){limpa(ANO[s],function(){serie(s)});bt("Voltar","",inicio);el("h1",ANO[s]);var g=el("div","","ic");
-  for(var j=0;j<NIV[nv(s)].length;j++)(function(m){var a=lista(s,m),b=bt("","l",function(){materia(s,m)},g);b.innerHTML='<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+IC[m]+"</svg>";var t=el("span",NOME[m],"",b);el("small",quantas(a)+" de "+a.length+" feitas","",t)})(NIV[nv(s)][j])}
+  for(var j=0;j<NIV[nv(s)].length;j++)(function(m){var a=lista(s,m),b=bt("","l",function(){materia(s,m)},g);desenho(IC[m],b);var t=el("span",NOME[m],"",b);el("small",quantas(a)+" de "+a.length+" feitas","",t)})(NIV[nv(s)][j])}
 function materia(s,m){
   limpa(NOME[m],function(){materia(s,m)});bt("Voltar","",function(){serie(s)});el("h1",NOME[m]);el("p",ANO[s]);
   var a=lista(s,m);for(var i=0;i<a.length;i++)(function(l,i){var b=bt((i+1)+". "+l.t,"l",function(){licao(l)});if(D.feitas[id(l)])el("small","Feita ✔","",b)})(a[i],i)}
