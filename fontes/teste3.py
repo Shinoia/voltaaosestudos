@@ -60,6 +60,17 @@ try:
         h.click('text=Continuar')
     print('teste:',h.locator('h1').inner_text(),'|',h.locator('main p').first.inner_text()); h.click('text=Começar por aqui'); print('começa em:',h.evaluate('proxima().s')); h.screenshot(path='/home/claude/a3.png',full_page=True)
     h.evaluate('contato()'); h.fill('#resp','11988887777'); h.fill('#msg','Como vejo minhas notas?'); h.click('text=Enviar mensagem'); h.wait_for_selector('text=Mensagem enviada'); print('contato enviado'); 
+    r=h.evaluate('''async()=>{var S=0,er=[],tp={};function dorme(){return new Promise(function(r){setTimeout(r,0)})}
+      for(var i=0;i<ALFA.l.length;i++){alfaTreino(i);for(var g=0;g<20;g++){var q=tela.querySelector(".q");if(!q)break;
+        var ped=q.querySelector("h1").textContent,ms=q.querySelector(".pecas"),mudo=[].slice.call(tela.querySelectorAll("button")).length,l=ALFA.l[i];
+        var su=q.querySelector(".som"),alvo=su?su.getAttribute("aria-label").replace(/^[^:]*: /,""):"";tp[ped.slice(0,18)]=(tp[ped.slice(0,18)]||0)+1;
+        if(ms){var ps=null;ALFA.l.forEach(function(z){z.i.forEach(function(x){if(x[0]===alvo)ps=x})});var pc=tipoA(ps)==="frase"?ps[0].split(/\\s+/):ps[1].split("-");pc.forEach(function(p){var b=[].filter.call(ms.children,function(b){return !b.disabled&&b.textContent===p})[0];if(!b){er.push([i,alvo,"sem peça "+p]);return}b.click()})}
+        else if(q.querySelector("#txt")){q.querySelector("#txt").value=alvo;[].filter.call(q.querySelectorAll("button"),function(b){return b.textContent==="Conferir"})[0].click()}
+        else{var bs=[].slice.call(q.querySelectorAll("button.l"));if(bs.length!==3||new Set(bs.map(function(b){return b.textContent})).size!==3)er.push([i,ped,"opções "+bs.length]);var c=l.x&&ped===l.x[1]?l.x[2]:/figura/.test(ped)?null:alvo;var em=q.querySelector(".emo.so");if(c===null)ALFA.l.forEach(function(z){z.i.forEach(function(x){if(x[2]===em.textContent&&bs.some(function(b){return b.textContent===x[0]}))c=x[0]})});var b=bs.filter(function(b){return b.textContent===c})[0];if(!b){er.push([i,ped,c]);bs[0].click()}else b.click()}
+        S++;var ok=/Certo!/.test(q.textContent);if(!ok)er.push([i,ped,alvo,"não deu certo"]);var p=[].filter.call(q.querySelectorAll("button.p"),function(b){return /Próximo|resultado/.test(b.textContent)})[0];if(!p){er.push([i,ped,"sem próximo"]);break}p.click()}
+        if(!D.feitas["A"+i])er.push([i,"não ficou feita"])}
+      await dorme();return [S,alfaFeitas(),tp,er.slice(0,8)]}'''); print('ler e escrever:',r)
+    h.evaluate('D.feitas={}')
     h.evaluate('redacao()'); h.click('text=Aprender passo a passo')
     for i in range(8):
         h.locator('.q button').first.click(); h.screenshot(path='/home/claude/2.png',full_page=True) if i==3 else 0
@@ -68,7 +79,7 @@ try:
     for i in range(7): h.fill('#txt',f'Este é o trecho {i}. A cidade precisa de mais ônibus e isso ajuda quem trabalha longe de casa todos os dias.'); h.locator('button.p').last.click()
     print('texto juntado:',h.input_value('#txt').count('trecho'),'partes'); h.click('text=Receber minha nota'); h.wait_for_selector('text=Sua nota'); print(h.locator('h2',has_text='Sua nota').inner_text()); h.screenshot(path='/home/claude/4b.png',full_page=True)
     h.evaluate('parcial("A cidade precisa de ônibus. "+"palavra ".repeat(160),el("div"))'); print(h.locator('h2',has_text='Nota da estrutura').inner_text())
-    T=['contato()','contas()','contas("dividir",4705,23)','teste(0)','teste(5,0)','resultado(7,9,12)','icone()','apresenta()','redacao()','passo(3)','temas(true)','guia(1,3)','inicio()','entrar()','criar()','minha()','acessivel()','progresso()','serie(5)','licao(LICOES[0])','simulados()','simulado(0)','simulado(1)','serie(10)','tema(0)','prova(1)','privacidade()','vestibular()','umVest(VEST[0])']
+    T=['alfa()','alfaNivel(0)','alfaLicao(1)','alfaLicao(100)','alfaPasso(1,[exA(ALFA.l[1].i[0],1,1)],0,0)','alfaPasso(17,[{t:"escrever",x:ALFA.l[17].i[0],i:17}],0,0)','contato()','contas()','contas("dividir",4705,23)','teste(0)','teste(5,0)','resultado(7,9,12)','icone()','apresenta()','redacao()','passo(3)','temas(true)','guia(1,3)','inicio()','entrar()','criar()','minha()','acessivel()','progresso()','serie(5)','licao(LICOES[0])','simulados()','simulado(0)','simulado(1)','serie(10)','tema(0)','prova(1)','privacidade()','vestibular()','umVest(VEST[0])']
     h.evaluate(AXE+';0'); bad={}
     for modo in ['','noite','contraste','dalt']:
         h.evaluate('m=>{["noite","contraste","dalt"].forEach(function(k){liga(k,false)});if(m)liga(m,true)}',modo)

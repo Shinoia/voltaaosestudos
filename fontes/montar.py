@@ -1,6 +1,6 @@
 import json, re, subprocess, datetime, zoneinfo, base64, glob
 B = '/home/claude/site/'
-js = ''.join(open(B+f, encoding='utf8').read() for f in ['licoes.js', 'licoes2.js', 'licoes3.js', 'licoes4.js', 'licoes5.js', 'licoes6.js', 'vest.js'])
+js = ''.join(open(B+f, encoding='utf8').read() for f in ['licoes.js', 'licoes2.js', 'licoes3.js', 'licoes4.js', 'licoes5.js', 'licoes6.js', 'alfa.js', 'vest.js'])
 L = json.loads(subprocess.run(['node', '-'], input=js+';console.log(JSON.stringify(LICOES))', capture_output=True, text=True, check=True).stdout)
 assert len(L) == 255
 NUM = r'-?\d+(?:[.,]\d+)?'; n = 0
@@ -14,10 +14,13 @@ for l in L:
                 n += 1; a = re.sub(NUM, lambda k: val(k[0]), m[1]).replace('×', '*').replace('÷', '/')
                 if abs(eval(a) - float(val(m[2]))) > 1e-9: raise SystemExit('ERRO: '+m[0])
 print('contas conferidas:', n)
-VS, VP = '0012', '0006'
+VS, VP = '0013', '0006'
 agora = datetime.datetime.now(zoneinfo.ZoneInfo('America/Sao_Paulo'))
 def bloco(d, h, v, xs): return [(d, h, v, t, x) for t, x in xs]
 LOG = bloco(agora.strftime('%d/%m/%Y'), agora.strftime('%H:%M'), VS+'-'+VP, [
+    ('Pedido', 'Pedido: trazer o curso Paulo Freire do Nobusão'),
+    ('Criado', 'Curso de ler e escrever com 140 lições e voz')])
+LOG += bloco('22/12/2026', '22:38', '0012-0006', [
     ('Pedido', 'Pedido: visual novo no estilo lousa'),
     ('Site', 'Visual lousa, quadros com ícones, ícone e cartão novos')])
 LOG += bloco('22/12/2026', '19:08', '0011-0006', [
@@ -84,6 +87,7 @@ MAN = [
     ('Exercícios extras', 'Aparecem quando a matéria fica abaixo de 60% de acertos.'),
     ('CONTATO', 'Mensagens do site, a mais nova no topo. Você recebe um e-mail a cada uma.'),
     ('AVISOS', 'Com SIM na coluna Mostrar, o aviso aparece no site em até 5 minutos.'),
+    ('Ler e escrever', 'Curso de alfabetização do Nobusão, com 140 lições em sete níveis, figuras e voz.'),
     ('Teste inicial', 'Quatro perguntas por etapa. Indica a série para começar, sem valer nota.'),
     ('Conta armada', 'Mostra a conta um passo por vez. A pessoa pode escolher os números.'),
     ('Ícone no celular', 'Ensina a colocar o site na tela inicial, como um aplicativo.'),
