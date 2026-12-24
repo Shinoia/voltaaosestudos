@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://shinoia.github.io/voltaaosestudos/sitemap.xml
+Sitemap: https://estudalegal.com.br/sitemap.xml
