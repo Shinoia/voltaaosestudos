@@ -15,8 +15,8 @@
 <meta property="og:title" content="Volta aos Estudos — termine os estudos no seu tempo">
 <meta property="og:description" content="Curso gratuito da 5ª série ao fim do ensino médio. Lições curtas, simulados e redação com nota.">
 <meta property="og:url" content="https://shinoia.github.io/voltaaosestudos/">
-<meta property="og:image" content="https://shinoia.github.io/voltaaosestudos/og-imagem-2.jpg">
-<meta property="og:image:secure_url" content="https://shinoia.github.io/voltaaosestudos/og-imagem-2.jpg">
+<meta property="og:image" content="https://shinoia.github.io/voltaaosestudos/og-logo.jpg">
+<meta property="og:image:secure_url" content="https://shinoia.github.io/voltaaosestudos/og-logo.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -38,7 +38,7 @@ body{margin:0;background:var(--fundo);color:var(--tinta);font:1rem/1.6 "Atkinson
 .pular{position:absolute;left:-999px}.pular:focus{left:10px;top:10px;background:#fff;color:#000;padding:12px;z-index:9}
 header{padding:12px 0}
 header .w{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between}
-header b{font-size:1.15rem;color:var(--azul)}
+header b{display:flex;align-items:center;gap:10px;font-size:1.15rem;color:var(--azul)}
 header button{margin:4px 0 4px 8px}
 main.w{padding-top:6px;padding-bottom:48px}
 h3{font-size:1.05rem;line-height:1.3;margin:0 0 8px}.folha p+h3{margin-top:22px}.emo{font-size:2.3rem;line-height:1.1;flex:none;width:3.2rem;text-align:center}.emo.so{width:auto;text-align:left;font-size:3.6rem;margin:8px 0}.carta{display:flex;align-items:center;flex-wrap:wrap;background:var(--papel);border:1px solid var(--linha);border-radius:12px;padding:12px 14px 4px;margin:0 0 12px}.carta .emo{margin:0 10px 8px 0}.carta div{flex:1;min-width:5.4rem;margin:0 10px 8px 0}.carta b,.grande{font-size:1.45rem;line-height:1.35}.sil{display:block;color:var(--fraca);font-size:1.15rem}button.som{margin-bottom:8px}button.figura{display:flex;align-items:center}button.figura .emo{margin-right:10px;font-size:1.8rem}.pede{font-size:1.25rem}.monta{min-height:3.4rem;border-bottom:4px dashed var(--azul);font-size:1.9rem;font-weight:700;padding:6px 4px;overflow-wrap:break-word}.pecas button{font-weight:700;min-height:60px;min-width:64px}
@@ -95,9 +95,9 @@ html[data-ler] .lendo{outline:4px solid var(--foco);outline-offset:4px}
 </head>
 <body>
 <a class="pular" href="#tela">Pular para o conteúdo</a>
-<header><div class="w"><b>Volta aos Estudos</b><div><button id="bacess" type="button">Acessibilidade</button><button id="bconta" type="button">Entrar</button></div></div></header>
+<header><div class="w"><b><img src="logo.svg" alt="" width="40" height="40">Volta aos Estudos</b><div><button id="bacess" type="button">Acessibilidade</button><button id="bconta" type="button">Entrar</button></div></div></header>
 <main class="w" id="tela" tabindex="-1" style="outline:0"></main>
-<footer><div class="w"><span id="salvo" role="status"></span><br>Si v014 - Pla v<span id="vp">006</span><br><button id="sobre" type="button">Sobre o curso</button><button id="cont" type="button">Contato</button><button id="priv" type="button">Privacidade</button></div></footer>
+<footer><div class="w"><span id="salvo" role="status"></span><br>Si v015 - Pla v<span id="vp">006</span><br><button id="sobre" type="button">Sobre o curso</button><button id="cont" type="button">Contato</button><button id="priv" type="button">Privacidade</button></div></footer>
 <script>
 // Cada pergunta: [pergunta, resposta certa, errada, errada, explicação]. O site embaralha as respostas.
 var LICOES = [
