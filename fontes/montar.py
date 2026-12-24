@@ -1,5 +1,6 @@
 import json, re, subprocess, datetime, zoneinfo, base64, glob
 B = '/home/claude/site/'
+from ajuda import ler_ajuda
 js = ''.join(open(B+f, encoding='utf8').read() for f in ['licoes.js', 'licoes2.js', 'licoes3.js', 'licoes4.js', 'licoes5.js', 'licoes6.js', 'alfa.js', 'vest.js'])
 L = json.loads(subprocess.run(['node', '-'], input=js+';console.log(JSON.stringify(LICOES))', capture_output=True, text=True, check=True).stdout)
 assert len(L) == 255
@@ -14,10 +15,13 @@ for l in L:
                 n += 1; a = re.sub(NUM, lambda k: val(k[0]), m[1]).replace('×', '*').replace('÷', '/')
                 if abs(eval(a) - float(val(m[2]))) > 1e-9: raise SystemExit('ERRO: '+m[0])
 print('contas conferidas:', n)
-VS, VP = '0016', '0006'
+VS, VP = '0017', '0006'
 agora = datetime.datetime.now(zoneinfo.ZoneInfo('America/Sao_Paulo'))
 def bloco(d, h, v, xs): return [(d, h, v, t, x) for t, x in xs]
-LOG = bloco('23/12/2026', '22:00', '0016-0006', [
+LOG = bloco(agora.strftime('%d/%m/%Y'), agora.strftime('%H:%M'), VS+'-'+VP, [
+    ('Pedido', 'Pedido da dona Márcia: ajuda com palavras difíceis'),
+    ('Site', 'Botão Preciso de ajuda explica palavras em cada pergunta')])
+LOG += bloco('23/12/2026', '22:00', '0016-0006', [
     ('Pedido', 'Pedido: trocar o nome para Estuda Legal'),
     ('Site', 'Nome Estuda Legal no site, app e link')])
 LOG += bloco('23/12/2026', '21:55', '0015-0006', [
@@ -97,6 +101,7 @@ MAN = [
     ('CONTATO', 'Mensagens do site, a mais nova no topo. Você recebe um e-mail a cada uma.'),
     ('AVISOS', 'Com SIM na coluna Mostrar, o aviso aparece no site em até 5 minutos.'),
     ('Ler e escrever', 'Curso de alfabetização do Nobusão, com 140 lições em sete níveis, figuras e voz.'),
+    ('Preciso de ajuda', 'O aluno digita a palavra e lê uma explicação curta. Palavra nova chega pelo CONTATO.'),
     ('Teste inicial', 'Quatro perguntas por etapa. Indica a série para começar, sem valer nota.'),
     ('Conta armada', 'Mostra a conta um passo por vez. A pessoa pode escolher os números.'),
     ('Ícone no celular', 'Ensina a colocar o site na tela inicial, como um aplicativo.'),
@@ -123,7 +128,7 @@ for w in (400, 700):
     b = base64.b64encode(open(glob.glob(f'/home/claude/node_modules/@fontsource/atkinson-hyperlegible/files/*-latin-{w}-normal.woff2')[0], 'rb').read()).decode()
     fonte += f'@font-face{{font-family:"Atkinson Hyperlegible";font-weight:{w};font-display:swap;src:url(data:font/woff2;base64,{b}) format("woff2")}}\n'
 h = open(B+'modelo.html', encoding='utf8').read()
-for a, b in [('/*FONTE*/', fonte), ('/*LICOES*/', js), ('/*VS3*/', VS[-3:]), ('/*VP3*/', VP[-3:])]: h = h.replace(a, b)
+for a, b in [('/*AJUDA*/', 'var AJUDA='+json.dumps(ler_ajuda(B+'ajuda.txt'), ensure_ascii=False, separators=(',', ':'))+';'), ('/*FONTE*/', fonte), ('/*LICOES*/', js), ('/*VS3*/', VS[-3:]), ('/*VP3*/', VP[-3:])]: h = h.replace(a, b)
 open(B+'index.html', 'w', encoding='utf8').write(h)
 open(B+'demonstracao.html', 'w', encoding='utf8').write(h.replace('var DEMO=false', 'var DEMO=true'))
 g = open(B+'Codigo.modelo.gs', encoding='utf8').read()

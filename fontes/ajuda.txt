@@ -1,0 +1,898 @@
+# [matérias] palavra, outras formas: explicação curta
+[mat] Hipotenusa: É o lado mais comprido do triângulo que tem um canto reto. Fica de frente para esse canto. Pense numa escada encostada na parede: a escada é a hipotenusa.
+[mat] Cateto: É cada um dos dois lados que formam o canto reto do triângulo. Na escada encostada na parede, os catetos são a parede e o chão.
+[mat] Triângulo retângulo: É o triângulo que tem um canto reto, igual ao canto de uma folha de papel.
+[mat] Teorema de Pitágoras, Pitágoras: É uma regra do triângulo de canto reto. Multiplique cada lado menor por ele mesmo e some os dois. Dá o lado maior vezes ele mesmo.
+[mat] Teorema: É uma regra da matemática que já foi provada. Pode usar sem medo.
+[mat] Ângulo: É a abertura entre duas linhas que se encontram. Pense na porta: quanto mais aberta, maior o ângulo. Mede-se em graus.
+[mat] Ângulo reto: É o canto perfeito, igual ao canto de uma folha de papel. Mede 90 graus.
+[mat] Ângulo agudo, agudo: É a abertura pequena, menor que o canto de uma folha. Tem menos de 90 graus.
+[mat] Ângulo obtuso, obtuso: É a abertura grande, maior que o canto de uma folha. Tem mais de 90 graus.
+[mat fis geo] Grau, graus: É uma medida. Nos ângulos, mede a abertura: a volta inteira tem 360 graus. No tempo e na febre, mede o calor.
+[mat] Triângulo: É a figura de três lados e três cantos.
+[mat] Retângulo: É a figura de quatro lados com todos os cantos retos, como uma porta.
+[mat] Quadrado, quadrada: É a figura de quatro lados iguais e cantos retos, como um azulejo. Número ao quadrado é o número vezes ele mesmo: 5 ao quadrado é 5 vezes 5, que dá 25.
+[mat] Metro quadrado, metros quadrados, m²: É a medida de chão ou de parede. Imagine um quadrado com 1 metro de cada lado.
+[mat] Metro cúbico, metros cúbicos, m³: É a medida de espaço. Imagine uma caixa com 1 metro em cada lado. Cabem nela mil litros de água.
+[mat] Vértice: É a ponta, o canto onde dois lados se encontram.
+[mat] Perímetro: É a medida da volta toda. Para cercar um terreno, você precisa do perímetro: some todos os lados.
+[mat] Área: É o tamanho do chão, a parte de dentro. No retângulo, multiplique o comprimento pela largura.
+[mat fis qui] Volume: É quanto espaço uma coisa ocupa, ou quanto cabe dentro dela. A caixa d'água de 1.000 litros tem volume de 1.000 litros. No som, volume é alto ou baixo.
+[mat] Círculo: É a parte redonda cheia, como uma pizza inteira.
+[mat] Circunferência: É só a linha da volta do círculo, como a borda da pizza.
+[mat] Raio: No círculo, é a medida do centro até a borda.
+[mat] Diâmetro: É a medida do círculo de um lado ao outro, passando pelo meio. São dois raios.
+[mat] Pi, π: É um número perto de 3,14. A volta de qualquer roda mede cerca de 3,14 vezes a largura dela.
+[mat] Cilindro: É a forma de uma lata de óleo.
+[mat] Cubo, cúbico: É a forma de um dado, com todos os lados iguais. Número ao cubo é ele vezes ele, vezes ele de novo.
+[mat] Cone: É a forma de uma casquinha de sorvete.
+[mat] Pirâmide: É a forma com base embaixo e uma ponta só em cima, como as pirâmides do Egito.
+[mat] Esfera: É a forma de uma bola.
+[mat fis] Reta: É uma linha sem nenhuma curva.
+[mat] Raiz quadrada, raiz: É o número que, vezes ele mesmo, dá o número pedido. A raiz de 25 é 5, porque 5 vezes 5 é 25.
+[mat] Potência: É a multiplicação de um número por ele mesmo, várias vezes. Exemplo: 2³ é 2 vezes 2 vezes 2, que dá 8.
+[mat] Expoente: É o número pequeno escrito no alto. Ele diz quantas vezes o número de baixo se repete na multiplicação.
+[mat] Equação: É uma conta com um número escondido, chamado de x. Resolver é descobrir esse número. Exemplo: x + 3 = 10. O x é 7.
+[mat] Incógnita: É o número que ainda não sabemos. Quase sempre é escrito com a letra x.
+[mat] Função: É quando uma coisa depende da outra. Na corrida de táxi, o preço depende da distância.
+[mat] Fração: É um pedaço de uma coisa dividida em partes iguais. Se a pizza tem 8 fatias e você comeu 3, comeu 3/8.
+[mat] Numerador: É o número de cima da fração. Diz quantas partes você pegou.
+[mat] Denominador: É o número de baixo da fração. Diz em quantas partes o todo foi dividido.
+[mat] Decimal, decimais: É o número com vírgula, como 2,50.
+[mat] Algarismo: É cada sinal que usamos para escrever números: 0, 1, 2, 3, 4, 5, 6, 7, 8 e 9.
+[mat] Unidade: É um só, uma peça. No número 352, o 2 está no lugar das unidades.
+[mat] Dezena: É um grupo de 10.
+[mat] Centena: É um grupo de 100.
+[mat] Milhar: É um grupo de 1.000.
+[mat] Dúzia: É um grupo de 12, como na caixa de ovos.
+[mat] Par: Número par dá para dividir em dois grupos iguais, sem sobrar: 2, 4, 6, 8.
+[mat] Ímpar: Número ímpar sempre deixa sobrar 1 quando dividimos em dois grupos iguais: 1, 3, 5, 7.
+[mat] Dobro: É duas vezes o valor. O dobro de 6 é 12.
+[mat] Triplo: É três vezes o valor. O triplo de 5 é 15.
+[mat] Metade: É uma das duas partes iguais. A metade de 10 é 5.
+[mat] Diferença: É o resultado da conta de menos.
+[mat] Produto: Na matemática, é o resultado da multiplicação.
+[mat] Quociente: É o resultado da divisão.
+[mat] Resto: É o que sobra numa divisão que não dá certinho.
+[mat] Porcentagem, percentual, por cento, %: É uma parte de cada 100. Desconto de 10% quer dizer 10 reais a menos em cada 100 reais.
+[mat] Proporção, proporcional, proporcionais: É quando duas coisas crescem juntas, na mesma medida. O dobro de pessoas pede o dobro de arroz.
+[mat] Inversamente proporcional, inversamente: É quando uma coisa aumenta e a outra diminui. Mais pedreiros na obra, menos dias de serviço.
+[mat] Razão: Na matemática, é a comparação de dois números por divisão. Um copo de suco para três de água é a razão 1 para 3.
+[his soc] Razão: É a capacidade de pensar e chegar a uma conclusão com lógica.
+[mat] Regra de três: É uma conta para achar o valor que falta. Se 2 quilos custam 10 reais, 3 quilos custam 15.
+[mat] Juros, juro: É o valor a mais que se paga pelo dinheiro emprestado, ou que se ganha quando o dinheiro fica guardado no banco.
+[mat] Juro composto, juros compostos: É juro sobre juro. A cada mês, a conta é feita sobre o valor já aumentado. É assim que a dívida do cartão cresce rápido.
+[mat] Juro simples, juros simples: É o juro calculado sempre sobre o valor do começo. O aumento é igual todo mês.
+[mat] Capital: Nas contas de dinheiro, é o valor do começo, antes dos juros.
+[his geo soc] Capital: É o dinheiro, as máquinas e as empresas usados para produzir e ter lucro. Também é a cidade principal de um estado ou país.
+[mat] Montante: É o total no fim: o valor do começo mais os juros.
+[mat] Financiamento: É comprar agora com dinheiro do banco e pagar aos poucos, com juros.
+[mat] Parcela: É cada parte do pagamento. Também é cada número de uma soma.
+[mat] Média: Some tudo e divida pela quantidade. Notas 6 e 8 somam 14. Dividido por 2, dá média 7.
+[mat] Mediana: É o valor que fica bem no meio, quando os números estão em ordem.
+[mat] Moda: Em matemática, é o valor que mais aparece na lista.
+[mat] Probabilidade: É a chance de uma coisa acontecer. Na moeda, a chance de dar cara é 1 em 2.
+[mat] Semelhança, semelhantes: São figuras com a mesma forma e tamanhos diferentes, como a foto e a ampliação dela.
+[mat geo] Escala: Mostra quantas vezes o desenho é menor que o real. Na escala 1 para 100, cada centímetro do papel vale 1 metro.
+[mat] Conjunto: É um grupo de coisas. Exemplo: o conjunto dos dias da semana.
+[mat] Interseção: É o que está nos dois grupos ao mesmo tempo. Quem gosta de café e também de chá está na interseção.
+[mat] União de conjuntos, união: É juntar os dois grupos em um só, sem repetir ninguém.
+[mat] Progressão: É uma fila de números que segue uma regra fixa.
+[mat] Progressão aritmética, PA: É uma fila de números que soma sempre o mesmo valor. Exemplo: 2, 5, 8, 11. Soma 3 a cada passo.
+[mat] Progressão geométrica, PG: É uma fila de números que multiplica sempre pelo mesmo valor. Exemplo: 3, 6, 12, 24. Dobra a cada passo.
+[mat por] Termo: Na matemática, é cada número de uma fila ou parte de uma conta. Na língua, é uma palavra ou parte da frase.
+[mat] Seno: No triângulo de canto reto, é o lado de frente para o ângulo dividido pelo lado maior.
+[mat] Cosseno: No triângulo de canto reto, é o lado encostado no ângulo, sem ser o maior, dividido pelo lado maior.
+[mat] Tangente: No triângulo de canto reto, é o lado de frente para o ângulo dividido pelo lado encostado nele. Mostra o quanto uma rampa sobe.
+[mat] Cateto oposto, oposto: É o lado que fica de frente para o ângulo.
+[mat] Cateto adjacente, adjacente: É o lado encostado no ângulo, sem ser o maior.
+[mat] Matriz, matrizes: Na matemática, é uma tabela de números, com linhas e colunas.
+[mat] Logaritmo, log: É a pergunta ao contrário da potência: quantas vezes multiplico o 10 por ele mesmo para dar 100? Duas. Então o logaritmo de 100 é 2.
+[mat] Exponencial: É o que cresce multiplicando. Um boato que dobra de gente todo dia cresce assim: 1, 2, 4, 8, 16.
+[mat] Sistema de equações, sistema: Na matemática, são duas contas com os mesmos números escondidos. É preciso achar os números que servem nas duas.
+[mat] Coeficiente: É o número que multiplica a letra. Em 5x, o coeficiente é 5.
+[mat] Coeficiente angular, inclinação: Mostra o quanto a reta sobe ou desce a cada passo para o lado.
+[mat] Parábola: É uma curva com a forma da letra U, como o caminho da bola chutada para o alto, só que virado.
+[mat geo] Gráfico: É um desenho que mostra números, com linhas, barras ou fatias.
+[mat] Eixo: É a linha que serve de guia no gráfico. Uma fica deitada, o eixo x. A outra fica em pé, o eixo y.
+[mat] Número negativo, negativo, negativos: É o número menor que zero. Saldo de -50 no banco quer dizer que você deve 50 reais.
+[mat] Horizontal: É deitado, como a linha do chão.
+[mat] Vertical: É em pé, como um poste.
+[mat] Segmento: É um pedaço de reta, com começo e fim.
+[mat] Combinação, combinações: É cada jeito diferente de juntar coisas. Com 2 blusas e 3 saias, há 6 combinações.
+[mat] Dimensão, dimensões: São as medidas de uma coisa: comprimento, largura e altura.
+[mat] Lucro: É o que sobra depois de pagar todos os gastos.
+[mat] Função do primeiro grau, primeiro grau: É a conta que cresce ou diminui sempre no mesmo passo. No gráfico, vira uma linha reta.
+[mat] Função do segundo grau, equação do segundo grau, segundo grau: É a conta em que o x aparece ao quadrado, ou seja, vezes ele mesmo.
+[mat] Delta, Bhaskara: É uma conta que ajuda a resolver a equação que tem x ao quadrado.
+[mat] Notação científica, potência de 10, potências de 10: É um jeito curto de escrever números enormes ou minúsculos. Exemplo: 3 milhões vira 3 × 10⁶.
+[mat] Sólido, sólidos: Na matemática, é a figura com altura, largura e profundidade, como caixa, lata e bola.
+[mat] Paralelepípedo: É a forma de um tijolo ou de uma caixa de sapato.
+[por] Substantivo: É a palavra que dá nome às coisas, pessoas, lugares e sentimentos: mesa, Maria, Bahia, amor.
+[por] Substantivo próprio, próprio: É o nome de uma pessoa ou lugar só, escrito com letra maiúscula: Maria, Brasil.
+[por] Substantivo comum: É o nome geral das coisas: cidade, mulher, cachorro.
+[por] Adjetivo: É a palavra que diz como a coisa é: casa grande, comida boa.
+[por] Artigo: É a palavrinha que vem antes do nome: o, a, os, as, um, uma, uns, umas.
+[por] Verbo: É a palavra que mostra uma ação, um estado ou um fenômeno: correr, estar, chover.
+[por] Advérbio: É a palavra que diz como, quando ou onde a ação acontece: hoje, aqui, devagar.
+[por] Pronome: É a palavra usada no lugar do nome: eu, você, ele, nós. Também mostra de quem é: meu, sua.
+[por] Preposição: É a palavrinha que liga outras: de, em, para, com, por.
+[por] Conjunção, conjunções: É a palavra que junta duas ideias: e, mas, porque, então.
+[por] Sujeito: É de quem a frase fala. Em "Maria fez o bolo", o sujeito é Maria.
+[por] Sujeito oculto: É quando o sujeito não está escrito, mas dá para saber quem é. Em "Fui à feira", é eu.
+[por] Sujeito indeterminado: É quando não se sabe quem fez. Exemplo: "Roubaram a bicicleta".
+[por] Sujeito simples: É o sujeito com um nome principal só: "O menino caiu".
+[por] Sujeito composto: É o sujeito com dois ou mais nomes: "Ana e João saíram".
+[por] Núcleo: Na frase, é a palavra principal de uma parte. Em "a minha vizinha", é vizinha.
+[por] Predicado: É tudo o que se fala do sujeito. Em "Maria fez o bolo", é "fez o bolo".
+[por] Objeto direto: Completa o verbo sem palavrinha no meio. Em "comprei pão", é pão.
+[por] Objeto indireto: Completa o verbo com uma palavrinha no meio, como de, a ou para. Em "gosto de pão", é "de pão".
+[por] Concordância: É fazer as palavras combinarem. O certo é "as meninas saíram", e não "as menina saiu".
+[por] Regência, preposição pedida: É saber qual palavrinha o verbo pede depois dele. Quem gosta, gosta de alguma coisa.
+[por] Crase: É a junção de dois "a", marcada pelo sinal à. Exemplo: "Vou à feira".
+[por] Sílaba: É cada pedaço da palavra que falamos de uma vez. Ca-sa tem duas sílabas.
+[por] Sílaba tônica, sílaba forte, tônica: É o pedaço da palavra falado com mais força. Em café, é "fé".
+[por] Vogal, vogais: São as letras a, e, i, o, u.
+[por] Consoante: São as outras letras, como b, c, d, f, que precisam de uma vogal para formar som.
+[por] Ditongo: São duas vogais juntas na mesma sílaba, como em pai e mãe.
+[por] Oxítona: É a palavra com força no último pedaço: café, sofá.
+[por] Paroxítona: É a palavra com força no penúltimo pedaço: mesa, fácil.
+[por] Proparoxítona: É a palavra com força no antepenúltimo pedaço: médico, lâmpada. Todas levam acento.
+[por] Antepenúltima: É a que vem antes da penúltima. Contando do fim, é a terceira.
+[por] Penúltima: É a que vem logo antes da última.
+[por] Acento circunflexo, circunflexo: É o chapeuzinho em cima da letra, como em você.
+[por] Acento agudo: É o risquinho em cima da letra, como em café.
+[por] Singular: É quando se fala de um só: gato.
+[por] Plural: É quando se fala de mais de um: gatos.
+[por] Maiúscula: É a letra grande, usada no começo da frase e em nomes: A, B, C.
+[por] Minúscula: É a letra pequena: a, b, c.
+[por] Vírgula: É o sinal de pausa curta dentro da frase. Também separa os itens de uma lista.
+[por] Ponto final: É o sinal que mostra que a frase acabou.
+[por] Dois-pontos, dois pontos: É o sinal que avisa que vem uma lista, uma fala ou uma explicação.
+[por] Exclamação: É o sinal ! que mostra emoção: "Que alegria!"
+[por] Interrogação: É o sinal ? usado para fazer pergunta.
+[por] Aspas: São os sinais " " que marcam a fala de outra pessoa ou uma palavra especial.
+[por] Reticências: São os três pontinhos (...). Mostram que a ideia ficou no ar.
+[por] Travessão: É o risco maior que marca a fala de alguém numa história.
+[por mat] Parênteses, parêntese: São os sinais ( ). No texto, guardam uma explicação. Na conta, mostram o que fazer primeiro.
+[por] Pontuação: São os sinais que ajudam a ler: ponto, vírgula, interrogação e outros.
+[por] Oração, orações: É a frase, ou parte dela, que tem um verbo.
+[por] Oração coordenada, coordenada, coordenadas: É a frase que se entende sozinha, mesmo ligada a outra. "Cheguei e jantei" tem duas.
+[por] Oração subordinada, subordinada, subordinadas: É a parte da frase que depende da outra para fazer sentido. Em "Quero que você venha", é "que você venha".
+[por] Período: Na língua, é a frase completa, que vai até o ponto.
+[por] Parágrafo: É um bloco do texto que trata de uma ideia. Começa em uma nova linha.
+[por] Voz ativa: É quando o sujeito faz a ação: "O gato comeu o peixe".
+[por] Voz passiva: É quando o sujeito recebe a ação: "O peixe foi comido pelo gato".
+[por] Metáfora: É comparar sem usar a palavra "como": "Essa menina é uma flor".
+[por] Comparação: É mostrar que duas coisas se parecem, usando palavras como "como": "Forte como um touro".
+[por] Hipérbole: É exagerar de propósito: "Já falei um milhão de vezes".
+[por] Personificação: É dar jeito de gente a bicho ou coisa: "O vento cantava".
+[por] Ironia: É dizer o contrário do que se pensa: "Que beleza!", quando deu tudo errado.
+[por] Eufemismo: É falar de coisa triste ou dura de um jeito suave: "Ele descansou", em vez de "morreu".
+[por] Antítese: É juntar ideias contrárias na mesma frase: "Ria e chorava".
+[por] Figura de linguagem, figuras de linguagem: É um jeito especial de falar, para dar mais força ou beleza à frase.
+[por] Sinônimo: É a palavra que quer dizer quase a mesma coisa: bonito e lindo.
+[por] Antônimo: É a palavra de sentido contrário: alto e baixo.
+[por] Prefixo: É o pedaço colocado no começo da palavra: infeliz vem de in + feliz.
+[por] Sufixo: É o pedaço colocado no fim da palavra: pedreiro vem de pedra.
+[por] Ortografia: É o jeito certo de escrever as palavras.
+[por] Gramática: São as regras de uso da língua.
+[por] Coesão: É ligar bem as partes do texto, com palavras como mas, porque e então.
+[por] Coerência: É o texto fazer sentido, sem uma parte brigar com a outra.
+[por] Argumento: É o motivo que você dá para defender o que pensa.
+[por] Dissertação, dissertativo, dissertativa: É o texto em que você defende uma opinião e explica por quê.
+[por] Tese: É a opinião principal que você vai defender no texto.
+[por] Narração, narrativa, narrativo: É contar uma história, com gente, lugar e tempo.
+[por] Narrador, narradora: É quem conta a história.
+[por] Prosa: É o texto escrito em linhas corridas, como uma carta ou uma notícia.
+[por] Verso: É cada linha de um poema.
+[por] Estrofe: É um grupo de linhas do poema.
+[por] Crônica: É um texto curto sobre coisas do dia a dia.
+[por] Gênero textual, gênero, gêneros textuais: É o tipo de texto: carta, receita, notícia, bilhete, poema.
+[soc] Gênero: É o que a sociedade espera de homens e de mulheres, como roupas, trabalhos e jeitos. Isso muda com o tempo e o lugar.
+[por] Charge: É um desenho de humor que critica um assunto do momento.
+[por] Tirinha: É uma história curta em poucos quadrinhos.
+[por] Intertextualidade: É quando um texto lembra ou conversa com outro. Um anúncio que brinca com um ditado faz isso.
+[por] Paródia: É copiar uma obra conhecida mudando o conteúdo para fazer graça ou crítica.
+[por] Paráfrase: É dizer a mesma ideia com outras palavras.
+[por] Plágio: É copiar o trabalho de outra pessoa como se fosse seu.
+[por] Inferir, inferência: É descobrir o que o texto não diz, juntando as pistas. Quem vê gente de guarda-chuva entende que chove.
+[por] Entrelinhas: É o que o texto quer dizer sem escrever claramente.
+[por] Função emotiva, emotiva: É quando o texto mostra o sentimento de quem fala.
+[por] Função apelativa, apelativa: É quando o texto tenta convencer alguém, como na propaganda.
+[por] Função referencial, referencial: É quando o texto só quer informar, como na notícia.
+[por] Função metalinguística, metalinguística, metalinguístico: É quando a língua fala dela mesma, como no dicionário.
+[por] Função poética, poética: É quando o texto cuida da beleza das palavras, como no poema.
+[por] Função fática, fática: É quando a fala serve só para abrir ou manter a conversa: "Alô?", "Está me ouvindo?"
+[por] Variação linguística, linguística, variação: São os jeitos diferentes de falar o português, conforme o lugar, a idade e a situação.
+[por] Gíria: É a palavra usada na fala de um grupo, como "maneiro".
+[por] Formal: É o jeito cuidadoso de falar ou escrever, como numa entrevista de emprego.
+[por] Informal: É o jeito solto de falar, como numa conversa com amigos.
+[por] Imperativo: É o jeito do verbo para dar ordem, conselho ou pedido: "Feche a porta".
+[por] Arcadismo: É o estilo de livros do século 18 que elogiava a vida simples no campo.
+[por his] Barroco: É o estilo de arte do século 17, cheio de enfeites e de conflito entre a fé e os prazeres. As igrejas antigas de Minas têm muito dele.
+[por] Romantismo: É o estilo de livros do século 19 com muito sentimento, amor idealizado e orgulho do país.
+[por] Realismo: É o estilo de livros que mostra as pessoas como são, com defeitos. Machado de Assis é o nome mais famoso no Brasil.
+[por] Naturalismo: É parecido com o Realismo, mas diz que o lugar e o corpo mandam no jeito da pessoa.
+[por] Modernismo: É o movimento que, em 1922, quis uma arte brasileira, livre e com a fala do povo.
+[por] Quinhentismo: São os textos escritos no Brasil nos anos 1500, como a carta de Pero Vaz de Caminha.
+[por] Cordel: É a poesia popular do Nordeste, vendida em livrinhos pendurados em barbante.
+[por] Escrevivência: É a palavra de Conceição Evaristo para a escrita que nasce da vida e da memória, sobretudo de mulheres negras.
+[por] Estrangeirismo: É palavra de outra língua usada na nossa, como shopping.
+[por] Remetente: É quem envia a carta ou o e-mail.
+[por] Destinatário: É quem recebe a carta ou o e-mail.
+[por] Fato: É o que aconteceu e dá para provar.
+[por] Opinião: É o que a pessoa acha. Outra pode achar diferente.
+[cie bio] Célula: É a menor parte viva do corpo, tão pequena que só se vê com microscópio. É como um tijolinho: muitas juntas formam a gente.
+[cie bio] Célula-tronco, células-tronco: É a célula que ainda pode virar vários tipos de célula do corpo.
+[cie bio] Membrana: É a pele fina que envolve a célula e escolhe o que entra e o que sai.
+[cie bio] Núcleo da célula, núcleo: Na célula, é a parte que guarda as informações, como um cofre. No átomo, é o centro.
+[bio] Citoplasma: É a parte de dentro da célula, parecida com uma gelatina.
+[bio] Mitocôndria: É a parte da célula que tira energia do alimento. Funciona como uma pequena usina.
+[bio] Ribossomo: É a parte da célula que fabrica proteínas.
+[bio] Cloroplasto: É a parte verde da célula da planta, onde ela faz o próprio alimento com a luz.
+[bio] Organela: É cada pecinha de dentro da célula, com um trabalho próprio.
+[bio] Procarionte: É o ser de célula simples, sem núcleo separado, como a bactéria.
+[bio] Eucarionte, eucariota: É o ser de célula com núcleo separado, como plantas, bichos e gente.
+[bio] Osmose: É a passagem da água pela pele fina da célula. É por isso que a salada com sal solta água.
+[bio] Mitose: É quando uma célula se divide e forma duas iguais. Serve para crescer e curar machucado.
+[bio] Meiose: É a divisão que forma as células do pai e da mãe para fazer o bebê, cada uma com metade das informações.
+[cie bio] Cromossomo: É onde o DNA fica enrolado dentro da célula. A maioria das pessoas tem 46.
+[cie bio] DNA: É a receita do corpo, guardada nas células. Vem metade da mãe e metade do pai.
+[cie bio] Gene, genes: É um pedaço do DNA que carrega uma característica, como a cor dos olhos.
+[cie bio] Genética: É o estudo do que passa de pais para filhos.
+[cie bio] Herança: Na biologia, é o que os filhos recebem dos pais no corpo, como a cor do cabelo.
+[cie bio] Dominante: É a característica que aparece mesmo vindo só do pai ou só da mãe.
+[cie bio] Recessivo, recessiva: É a característica que só aparece quando vem dos dois, do pai e da mãe.
+[bio] Genótipo: É a receita que a pessoa tem no DNA, mesmo sem aparecer por fora.
+[bio] Fenótipo: É o que dá para notar na pessoa, como a cor dos olhos ou o tipo de sangue.
+[bio] Mutação: É uma mudança na receita do DNA. Pode não fazer nada, ajudar ou fazer mal.
+[bio] Mutagênico: É o que pode mudar o DNA, como o cigarro e o excesso de sol.
+[bio] Transgênico: É a planta ou o bicho que recebeu um pedaço de DNA de outro ser vivo, em laboratório.
+[bio] Clone, clonagem: É a cópia com o mesmo DNA. Fazer muda de planta com um galho é um tipo de clone.
+[bio] Biotecnologia: É usar seres vivos para fazer produtos, como o fermento no pão e a insulina.
+[cie bio] Fotossíntese: É como a planta faz o próprio alimento, usando luz do sol, água e gás carbônico. Nisso ela solta oxigênio.
+[cie bio] Clorofila: É o que deixa a planta verde e pega a luz do sol.
+[cie bio] Gás carbônico, dióxido de carbono, CO2, CO₂: É o gás que soltamos ao respirar. Também sai da fumaça dos carros.
+[cie bio] Oxigênio: É o gás do ar que precisamos para viver.
+[cie bio] Respiração celular, respiração: É como o corpo usa o oxigênio para tirar energia da comida.
+[bio qui] Fermentação: É quando seres muito pequenos transformam açúcar em outra coisa. É o que faz o pão crescer e o leite virar iogurte.
+[bio] Aeróbio, aeróbia, aeróbica: É o que usa oxigênio para tirar energia do alimento.
+[bio] Anaeróbio, anaeróbia, anaeróbica: É o que tira energia do alimento sem usar oxigênio.
+[cie bio] Bactéria: É um ser vivo muito pequeno, de uma célula só. Algumas dão doença, outras ajudam, como as do iogurte.
+[cie bio] Vírus: É menor que a bactéria e só se multiplica dentro das células. Causa gripe, dengue e covid. Antibiótico não mata vírus.
+[cie bio] Fungo: É o grupo dos cogumelos, do mofo e do fermento.
+[cie bio] Protozoário: É um ser de uma célula só. Alguns causam doença, como a malária e a doença de Chagas.
+[cie bio] Micróbio, microrganismo: É qualquer ser vivo tão pequeno que só se vê com microscópio.
+[cie bio] Parasita, parasitismo: É o ser que vive às custas de outro e faz mal a ele, como o piolho e a lombriga.
+[bio] Hospedeiro, hospedeira: É o ser que carrega um parasita ou um vírus no corpo.
+[bio] Mutualismo: É quando dois seres vivos se ajudam. A abelha ganha alimento e a flor é polinizada.
+[bio] Predador, predação: É o bicho que caça e come outro. O bicho caçado é a presa.
+[bio] Competição: Entre os seres vivos, é a disputa por comida, água, luz ou espaço.
+[cie bio] Antibiótico: É remédio contra bactéria. Não serve para gripe, que é de vírus. Só tome com receita médica.
+[cie bio] Anticorpo: É a defesa que o corpo fabrica contra uma doença, como um soldado treinado.
+[bio] Antígeno: É o que o corpo reconhece como estranho e ataca, como um pedaço de vírus.
+[cie bio] Imunidade, sistema imunológico, imunológico: É a defesa do corpo contra as doenças.
+[bio] Linfócito: É uma célula de defesa que fica no sangue.
+[cie bio] Vacina: Ela ensina o corpo a se defender antes de a doença chegar.
+[bio] Soro: Traz a defesa já pronta, para agir rápido, como na picada de cobra. Também é a água com sal e açúcar contra a desidratação.
+[cie bio] Contágio, contagioso, contagiosa: É a doença passar de uma pessoa para outra.
+[bio] Vetor, vetores: Na saúde, é o bicho que leva a doença, como o mosquito da dengue.
+[fis] Vetor, vetores: É uma seta que mostra o tamanho e a direção de uma força ou de um movimento.
+[bio] Profilaxia, profilática: É a prevenção: o que se faz para não ficar doente.
+[cie bio] Digestão: É quando o corpo quebra a comida em pedaços bem pequenos para aproveitar.
+[cie bio] Enzima: É a substância que acelera o trabalho do corpo. A da saliva começa a digerir o pão ainda na boca.
+[cie bio] Nutriente: É o que a comida tem e o corpo usa, como proteína e vitamina.
+[cie bio] Proteína: É o que ajuda a formar e consertar o corpo. Tem no feijão, no ovo, na carne e no leite.
+[cie bio] Carboidrato: É o que dá energia rápida. Tem no arroz, no pão, na mandioca e no açúcar.
+[cie bio qui] Lipídio, lipídios: São as gorduras e os óleos. Guardam energia no corpo.
+[cie bio] Glicose: É o tipo de açúcar que o corpo usa como combustível.
+[cie bio] Amido: É a parte da farinha, da batata e da mandioca que vira açúcar no corpo.
+[bio] Insulina: É a substância do corpo que faz o açúcar sair do sangue e entrar nas células.
+[bio] Diabetes: É a doença em que sobra açúcar no sangue, porque a insulina falta ou não funciona bem.
+[cie bio] Hormônio: É um recado químico que anda pelo sangue e comanda o corpo, como o crescimento.
+[bio] Glândula: É a parte do corpo que fabrica substâncias, como o suor, a saliva e os hormônios.
+[bio] Endócrino, sistema endócrino: É o conjunto das partes do corpo que fabricam hormônios.
+[bio] Neurônio: É a célula do cérebro e dos nervos. Leva os recados pelo corpo.
+[cie bio] Artéria: É o cano que leva o sangue do coração para o corpo.
+[cie bio] Veia: É o cano que traz o sangue de volta para o coração.
+[cie bio] Glóbulo vermelho, glóbulos vermelhos, hemácia: É a parte do sangue que carrega o oxigênio.
+[cie bio] Plaqueta: É a parte do sangue que ajuda a parar o sangramento.
+[bio] Fator Rh, Rh: É uma marca no sangue. Quem tem é positivo. Quem não tem é negativo.
+[cie bio] Diafragma: É o músculo embaixo dos pulmões que ajuda a respirar.
+[cie bio] Pâncreas: É a parte do corpo perto do estômago que ajuda na digestão e fabrica a insulina.
+[cie bio] Intestino: É o tubo comprido que aproveita a comida e junta as fezes.
+[cie bio] Rim, rins: São os dois filtros do sangue. Eles fazem a urina.
+[cie bio] Óvulo: É a célula da mulher que, junto com a do homem, forma o bebê.
+[cie bio] Espermatozoide: É a célula do homem que, junto com a da mulher, forma o bebê.
+[cie bio] Ovário: É a parte do corpo da mulher onde ficam os óvulos.
+[cie bio] Útero: É onde o bebê cresce dentro da mãe.
+[cie bio] Fecundação: É o encontro da célula do pai com a da mãe. É o começo de um novo ser.
+[cie bio] Puberdade: É a fase em que o corpo de criança muda para corpo de adulto.
+[cie bio] Menstruação: É o sangramento que vem todo mês, quando não há gravidez.
+[bio] Menopausa: É quando a menstruação para de vez, em geral entre 45 e 55 anos.
+[cie bio] Mamífero: É o bicho que mama quando filhote. Nós também somos.
+[cie bio] Réptil, répteis: São bichos de pele seca com escamas, como cobra, lagarto, jacaré e tartaruga.
+[cie bio] Anfíbio: É o bicho que vive parte da vida na água e parte na terra, como o sapo.
+[cie bio] Vertebrado: É o bicho que tem ossos nas costas, a coluna.
+[cie bio] Invertebrado: É o bicho sem coluna, como a minhoca, o inseto e o caracol.
+[cie bio] Seres vivos, ser vivo: É tudo o que nasce, cresce, se alimenta, pode ter filhos e morre.
+[cie bio] Espécie: É um grupo de seres vivos parecidos que podem ter filhos entre si, como os cachorros.
+[cie bio geo] Habitat: É o lugar onde um bicho ou planta vive na natureza.
+[cie bio geo] Ecossistema: São os seres vivos de um lugar junto com a água, a terra, o ar e o sol de lá.
+[cie bio geo] Bioma: É uma grande área com clima, plantas e bichos parecidos, como a Amazônia e a Caatinga.
+[cie bio geo] Biodiversidade: É a variedade de plantas, bichos e outros seres vivos de um lugar.
+[cie bio] Cadeia alimentar: É a fila de quem come quem. O capim é comido pelo boi, e o boi pela onça.
+[cie bio] Produtor, produtores: Na natureza, é quem faz o próprio alimento: as plantas e as algas.
+[cie bio] Consumidor, consumidores: Na natureza, é quem precisa comer outro ser vivo. No comércio, é quem compra.
+[cie bio] Decompositor, decompositores, decomposição: São os fungos e as bactérias que apodrecem restos e devolvem o adubo à terra.
+[cie bio] Herbívoro: É o bicho que come só planta, como a vaca.
+[cie bio] Carnívoro: É o bicho que come carne, como a onça.
+[cie bio] Onívoro: É quem come planta e carne, como o porco e a gente.
+[cie bio] Evolução: É a mudança dos seres vivos ao longo de muitas e muitas gerações.
+[cie bio] Seleção natural: Quem combina melhor com o lugar vive mais e deixa mais filhos. Assim a espécie vai mudando.
+[cie bio his] Fóssil, fósseis: É o resto ou a marca de um ser vivo muito antigo, guardado na pedra.
+[cie bio] Ancestral, ancestrais: É quem veio antes na família ou na espécie, como os bisavós dos bisavós.
+[bio] Polinização, pólen: É levar o pozinho de uma flor para outra. As abelhas ajudam, e assim nascem os frutos.
+[cie bio] Caule: É o tronco ou a haste da planta.
+[bio] Seiva: É o líquido que corre por dentro da planta, levando água e alimento.
+[bio] Transpiração: É a saída de água do corpo. Na gente é o suor. Na planta, sai pelas folhas.
+[bio] Metabolismo: É todo o trabalho químico do corpo para viver, como gastar energia e formar músculo.
+[bio] Eutrofização: É quando esgoto ou adubo demais na água faz crescer muita alga. Falta oxigênio e os peixes morrem.
+[bio] Bioacumulação: É o veneno que vai se juntando no corpo dos bichos. Quem está no fim da fila de comida recebe mais.
+[bio geo] Espécie invasora, invasora, exótica: É a planta ou o bicho que veio de outro lugar e atrapalha os que já viviam ali.
+[bio] Hemorragia: É a perda de muito sangue.
+[cie bio] Desidratação: É a falta de água no corpo.
+[cie bio] Anemia: É quando o sangue carrega menos oxigênio do que devia. Uma causa comum é a falta de ferro. A pessoa fica cansada e pálida.
+[cie fis qui] Átomo: É uma pecinha muito, muito pequena. Tudo é feito de átomos: a mesa, o ar e a gente.
+[cie qui] Molécula: É um grupinho de átomos grudados. A da água tem dois de hidrogênio e um de oxigênio.
+[cie qui] Elemento químico, elemento, elementos: É cada tipo de átomo, como ferro, ouro e oxigênio.
+[qui cie] Tabela periódica: É a lista organizada de todos os tipos de átomo.
+[cie qui fis] Próton, prótons: É a parte do centro do átomo com carga positiva.
+[cie qui fis] Nêutron, nêutrons: É a parte do centro do átomo sem carga.
+[cie qui fis] Elétron, elétrons: É a parte bem pequena, com carga negativa, que fica em volta do centro do átomo.
+[qui] Número atômico: É a quantidade de prótons do átomo. Funciona como a identidade dele.
+[qui] Íon, íons: É o átomo que ganhou ou perdeu elétrons e ficou com carga elétrica.
+[qui] Ligação iônica, iônica: É quando um átomo dá elétrons e o outro recebe. É assim no sal de cozinha.
+[qui] Ligação covalente, covalente: É quando os átomos dividem elétrons entre eles. É assim na água.
+[qui] Ligação metálica, metálica: É a ligação dos metais, em que os elétrons andam soltos. Por isso o metal conduz eletricidade.
+[cie qui] Mistura: São duas ou mais substâncias juntas, como café com leite.
+[cie qui] Mistura homogênea, homogênea, homogêneo: É a mistura em que só se vê uma coisa, como água com sal bem mexida.
+[cie qui] Mistura heterogênea, heterogênea, heterogêneo: É a mistura em que dá para ver as partes, como água e óleo.
+[cie qui] Substância: É um tipo de matéria, como água, sal ou ferro.
+[cie qui fis] Matéria: Na ciência, é tudo o que ocupa lugar no espaço.
+[qui cie] Soluto: É o que se dissolve. No café doce, é o açúcar.
+[qui cie] Solvente: É o que dissolve o outro. No suco em pó, é a água.
+[qui] Solução, soluções: Na química, é a mistura bem dissolvida, em que só se vê uma coisa. Na matemática, é a resposta da conta.
+[qui] Solubilidade: É quanto de uma coisa consegue se dissolver em outra. Quando o açúcar sobra no fundo do copo, passou do limite.
+[qui] Concentração: É quanto de uma coisa há na mistura. Suco forte tem concentração maior que suco fraco.
+[qui] Diluir, diluição, diluído: É deixar mais fraco, colocando mais água.
+[cie qui] Filtração, filtrar: É separar o sólido do líquido com um filtro, como ao coar o café.
+[cie qui] Decantação, decantar: É deixar parado até a sujeira descer para o fundo.
+[cie qui] Destilação: É separar líquidos fervendo e esfriando o vapor. É assim que se faz cachaça.
+[cie qui fis] Evaporação, evaporar: É o líquido virar vapor aos poucos, como a roupa secando no varal.
+[cie fis] Condensação: É o vapor virar água de novo, como as gotas na tampa da panela.
+[cie fis] Fusão: É o sólido virar líquido, como o gelo derretendo.
+[cie fis] Solidificação: É o líquido virar sólido, como a água virando gelo.
+[cie fis] Vaporização: É o líquido virar vapor.
+[cie fis] Ebulição, ponto de ebulição: É a fervura. Ao nível do mar, a água ferve a 100 graus.
+[fis cie] Sublimação: É o sólido virar gás direto, sem virar líquido, como a naftalina que some na gaveta.
+[cie qui] Transformação física, transformações físicas: Muda só a forma ou o estado, sem virar outra coisa. Gelo derretido ainda é água.
+[cie qui] Transformação química, transformações químicas: É quando a coisa vira outra, como papel queimado ou ferro enferrujado.
+[qui cie] Reação química, reação, reações: É quando substâncias se transformam em outras.
+[qui] Reagente: É o que entra na reação, antes de mudar. É como o ingrediente da receita.
+[qui] Produto: Na química, é o que sai da reação, o resultado.
+[qui] Balanceamento, balancear, balanceada: É acertar os números da reação, para ter a mesma quantidade de cada átomo antes e depois.
+[qui cie] Combustão: É a queima. Precisa de combustível, oxigênio e calor.
+[qui cie] Oxidação, oxidar: É perder elétrons. No dia a dia, é o que acontece quando o ferro enferruja.
+[qui] Redução: Na química, é ganhar elétrons.
+[qui] Mol, mols: É um jeito de contar átomos, como a dúzia serve para contar ovos. Só que é um número gigante.
+[qui] Massa molar: É o peso em gramas de um mol da substância.
+[qui fis cie] Massa: É a quantidade de matéria de uma coisa. Mede-se em quilos ou gramas.
+[qui] Catalisador: É o que faz a reação andar mais rápido, sem ser gasto.
+[qui] Exotérmica, exotérmico: É a reação que solta calor, como o fogo.
+[qui] Endotérmica, endotérmico: É a mudança que puxa calor de fora. A bolsa de gelo instantâneo fica gelada por isso.
+[qui] Equilíbrio químico: É quando a reação vai e volta na mesma velocidade. Parece parada, mas não está.
+[qui cie] Ácido: É uma substância azeda, como a do limão e do vinagre. Os fortes queimam a pele. Nunca prove um produto para saber.
+[qui] Base, bases: Na química, é o contrário do ácido, como o sabão e a soda cáustica. Também pode queimar a pele.
+[mat] Base: Na figura, é o lado de baixo. Na potência, é o número que se repete na multiplicação.
+[qui] pH: É a medida de 0 a 14 que mostra se é ácido ou base. Abaixo de 7 é ácido, 7 é neutro e acima de 7 é base.
+[qui] Neutralização, neutralizar: É juntar ácido com base até um anular o outro. O remédio para azia age assim.
+[qui] Neutro, neutra: Na química, é o que não é ácido nem base, como a água pura.
+[qui] Hidrocarboneto: É a substância feita só de carbono e hidrogênio, como o gás de cozinha e a gasolina.
+[qui] Orgânica, química orgânica: É a química das substâncias com carbono, como o álcool, o plástico e o açúcar.
+[qui] Polímero: É feito de pedacinhos iguais ligados em fila, como uma corrente. O plástico é assim.
+[qui] Saponificação: É a reação de gordura com soda que vira sabão.
+[qui] Etanol: É o álcool do posto de gasolina, feito de cana no Brasil.
+[qui] Hidróxido, hidróxido de sódio, soda cáustica, cáustica: É a soda cáustica e seus parentes. É base forte e queima a pele. Use luva e óculos.
+[qui] Metano: É um gás que pega fogo. Sai do lixo podre, do esgoto e do arroto do boi.
+[qui fis] Radioatividade, radioativo, radioativa: É quando o centro do átomo solta energia ou pedacinhos. Serve na medicina, mas em excesso faz mal.
+[qui fis] Meia-vida, meia vida: É o tempo para metade do material radioativo se transformar.
+[qui fis] Fissão: É quebrar o centro do átomo, soltando muita energia. É o que a usina nuclear faz.
+[qui] Pilha: É o aparelho que transforma reação química em eletricidade.
+[qui] Ferrugem: É o ferro que se juntou com o oxigênio e a água e virou outra coisa.
+[qui bio] Microscópio: É o aparelho que aumenta muito a imagem, para ver coisas bem pequenas.
+[fis] Velocidade: É quanto se anda em um certo tempo. 60 km por hora quer dizer andar 60 km em uma hora.
+[fis] Velocidade média: É o caminho todo dividido pelo tempo todo.
+[fis] Aceleração, acelerar: É a mudança da velocidade. Pisar no acelerador ou no freio muda a velocidade.
+[fis cie] Força: É um empurrão ou um puxão.
+[fis] Força resultante, resultante: É a soma de todas as forças. Se dois empurram para o mesmo lado, soma. Para lados contrários, uma tira da outra.
+[fis cie] Newton, newtons: É a unidade que mede força. Também é o nome do cientista que explicou as leis do movimento.
+[fis cie] Inércia: É a tendência de continuar como está. O ônibus freia e o seu corpo continua indo para a frente.
+[fis cie] Atrito: É a força que segura quando uma coisa esfrega na outra. Sem ele, a gente escorregaria.
+[fis cie] Ação e reação: Quando você empurra uma coisa, ela empurra você de volta com a mesma força.
+[fis cie] Gravidade: É a força que puxa tudo para o chão.
+[fis cie] Peso: Na física, é a força com que a Terra puxa uma coisa.
+[fis] Trabalho: Na física, é a força vezes o caminho que ela empurrou. Segurar uma caixa parada cansa, mas não conta.
+[fis] Energia: É o que faz as coisas funcionarem, se moverem ou esquentarem.
+[fis] Energia cinética, cinética: É a energia de quem está em movimento.
+[fis] Energia potencial, potencial: É a energia guardada, como a de um vaso no alto da estante.
+[fis] Joule, joules: É a unidade que mede energia.
+[fis cie] Potência: Na física, é quanta energia o aparelho usa ou entrega por segundo. Chuveiro tem potência alta, por isso gasta mais.
+[fis cie] Watt, watts: É a unidade de potência dos aparelhos. Quanto mais watts, mais energia ele gasta por hora ligado.
+[fis cie] Quilowatt-hora, quilowatt hora, kWh, quilowatt: É a medida da conta de luz. É o gasto de 1.000 watts ligados por uma hora.
+[fis] Pressão: É a força espalhada em uma área. A faca afiada corta mais porque a força fica toda num fio fininho.
+[fis] Densidade, denso: Mostra quanto uma coisa pesa para o tamanho que tem. O óleo boia porque é menos denso que a água.
+[geo] Densidade demográfica, densidade: É quantas pessoas vivem, em média, em cada quilômetro quadrado.
+[fis] Empuxo: É o empurrão para cima que a água dá. É ele que faz o barco boiar.
+[fis cie] Calor: É a energia que passa do mais quente para o mais frio.
+[fis cie] Temperatura: É a medida do quanto uma coisa está quente ou fria.
+[fis cie] Termômetro: É o aparelho que mede a temperatura.
+[fis] Dilatação, dilatar, dilata: É o aumento de tamanho quando esquenta. Por isso a tampa de metal solta com água quente.
+[fis cie] Condução: É o calor passando pelo material, como o cabo da colher que esquenta na panela.
+[fis cie] Convecção: É o calor levado pelo líquido ou pelo ar que se move, como a água girando na panela.
+[fis cie] Irradiação: É o calor que chega sem encostar, como o do sol e o da fogueira.
+[fis cie] Isolante: É o que não deixa passar bem o calor ou a eletricidade, como borracha, madeira e isopor.
+[fis cie] Condutor: É o que deixa passar bem o calor ou a eletricidade, como o metal.
+[fis cie] Reflexão: É a luz ou o som batendo e voltando, como no espelho e no eco.
+[fis] Refração: É a luz mudando de direção quando passa do ar para a água. Por isso a colher no copo parece torta.
+[fis] Lente: É o vidro curvo que muda o caminho da luz, como o dos óculos.
+[fis] Miopia, míope: É enxergar mal de longe.
+[fis] Hipermetropia: É ter dificuldade para enxergar de perto.
+[fis] Espelho convexo, convexo: É curvo para fora, como o do ônibus e o da garagem. Mostra mais espaço, com imagem menor.
+[fis] Espelho côncavo, côncavo: É curvo para dentro, como a parte funda da colher. De perto, aumenta a imagem.
+[fis cie] Onda, ondas: É uma vibração que leva energia, como o som, a luz e a onda do mar.
+[fis cie] Frequência: É quantas vezes uma coisa se repete em um tempo. No som, frequência alta é som fino.
+[fis cie] Hertz: É a unidade de frequência. Mostra quantas vezes por segundo a onda se repete.
+[fis] Comprimento de onda: É a distância entre uma onda e a seguinte.
+[fis] Amplitude: É a altura da onda. No som, amplitude maior é som mais forte.
+[fis] Efeito Doppler, Doppler: É a mudança do som de quem se aproxima ou se afasta. A sirene fica mais fina chegando e mais grossa indo embora.
+[fis] Vácuo: É o espaço sem nada dentro, nem ar.
+[fis cie] Corrente elétrica, corrente: É a eletricidade passando pelo fio, como a água no cano.
+[fis cie] Ampere, amperes: É a unidade da corrente elétrica. Está escrito no disjuntor.
+[fis cie] Tensão elétrica, tensão, voltagem: É a força que empurra a eletricidade. Na tomada, é 127 ou 220 volts.
+[fis cie] Volt, volts: É a unidade da tensão, a força que empurra a eletricidade.
+[fis cie] Resistência elétrica, resistência: É a dificuldade que o material põe para a eletricidade passar. A do chuveiro esquenta por isso.
+[his soc] Resistência: É a luta de quem não aceita ser dominado.
+[fis] Ohm, ohms: É a unidade que mede a resistência elétrica.
+[fis] Lei de Ohm: É a regra que liga as três medidas: tensão é igual à resistência vezes a corrente.
+[fis] Circuito, circuito elétrico: É o caminho fechado por onde a eletricidade passa.
+[fis] Circuito em série, em série: É um aparelho depois do outro, no mesmo caminho. Se um queima, todos apagam.
+[fis] Circuito em paralelo, em paralelo: Cada aparelho tem o próprio caminho. Se um queima, os outros continuam. É assim em casa.
+[fis] Curto-circuito, curto circuito: É quando a eletricidade acha um caminho quase livre e passa forte demais. Pode pegar fogo.
+[fis cie] Disjuntor: É a chave que desliga sozinha quando passa eletricidade demais.
+[fis] Fusível: É uma peça que queima para proteger o aparelho quando passa eletricidade demais.
+[fis] Fio terra, aterramento: É o fio que leva a eletricidade perigosa para o chão, em vez de dar choque em você.
+[fis] Magnetismo, magnético, magnética: É a força do ímã, que puxa ferro.
+[fis] Ímã, ímãs: É a peça que puxa ferro. Tem dois lados. Lados iguais se empurram, lados diferentes se puxam.
+[fis] Indução, indução eletromagnética: É fazer eletricidade mexendo um ímã perto de um fio. É assim nas usinas.
+[fis geo] Gerador: É a máquina que transforma movimento em eletricidade.
+[fis geo] Turbina: É uma grande roda com pás. A água, o vento ou o vapor faz ela girar.
+[fis] Kelvin: É uma escala de temperatura dos cientistas. Zero grau Celsius é igual a 273 kelvin.
+[fis geo cie] Celsius: É a escala de temperatura que usamos no Brasil.
+[fis] Órbita: É o caminho de um astro em volta de outro, como a Lua em volta da Terra.
+[geo cie] Rotação: É a Terra girando em volta dela mesma. Dura 1 dia e faz o dia e a noite.
+[geo cie] Translação: É a Terra dando a volta no Sol. Dura 1 ano.
+[geo cie] Satélite: É o que gira em volta de um planeta. A Lua é natural. Os de TV e GPS foram feitos por gente.
+[geo cie] Estações do ano, estação do ano: São primavera, verão, outono e inverno. Existem porque a Terra é inclinada enquanto dá a volta no Sol.
+[geo] Latitude: É a distância até a linha do Equador, para o norte ou para o sul.
+[geo] Longitude: É a distância até a linha de Greenwich, para o leste ou para o oeste.
+[geo] Linha do Equador, Equador: É a linha imaginária que divide a Terra em metade norte e metade sul.
+[geo] Greenwich, meridiano de Greenwich, meridiano: Meridiano é a linha imaginária de um polo ao outro. O de Greenwich, na Inglaterra, serve de começo para contar as horas do mundo.
+[geo] Trópico, trópicos: São as linhas imaginárias que marcam a parte mais quente da Terra. O de Capricórnio passa por São Paulo.
+[geo] Hemisfério: É metade da Terra.
+[geo] Coordenadas geográficas, coordenadas: É o endereço de um lugar no mapa, dado por latitude e longitude. O GPS usa isso.
+[geo] Fuso horário, fusos horários, fuso: É a faixa da Terra com a mesma hora. Por isso, quando é meio-dia aqui, é noite no Japão.
+[geo] Rosa dos ventos, pontos cardeais: Mostra as direções: norte, sul, leste e oeste. O sol nasce do lado leste.
+[geo] Legenda: É o quadrinho que explica os sinais e as cores do mapa.
+[geo] Projeção, projeções, projeção cartográfica: É o jeito de passar a Terra redonda para o papel plano. Sempre deforma alguma coisa.
+[geo] Cartografia, cartográfica: É a arte de fazer mapas.
+[geo] Relevo: É a forma do terreno: morro, serra, planície, vale.
+[geo] Planalto: É terreno alto e quase plano, gasto pela chuva e pelo vento.
+[geo] Planície: É terreno baixo e plano, onde se junta terra trazida pelos rios.
+[geo] Depressão: No relevo, é a parte mais baixa que os terrenos em volta.
+[geo] Bacia hidrográfica, hidrográfica: É a área onde toda a água da chuva corre para o mesmo rio.
+[geo] Afluente: É o rio que deságua em outro rio maior.
+[geo] Foz: É onde o rio acaba e joga a água no mar, em outro rio ou em um lago.
+[geo] Nascente: É onde o rio começa.
+[geo] Aquífero: É a água guardada embaixo da terra, entre as pedras.
+[geo] Lençol freático, lençol subterrâneo: É a água debaixo da terra, de onde vem a água do poço.
+[geo] Erosão: É a terra sendo levada pela chuva ou pelo vento. Piora quando se arranca a mata.
+[geo] Assoreamento: É o rio ficando raso, porque a terra levada pela chuva se junta no fundo.
+[geo] Mata ciliar: É a mata da beira do rio. Ela segura a terra e protege a água.
+[geo] Clima: É como o tempo costuma ser num lugar ao longo dos anos.
+[geo] Semiárido: É o clima de pouca chuva, como no Sertão do Nordeste.
+[geo] Caatinga: É o bioma seco do Nordeste, com cactos e plantas que perdem as folhas na seca.
+[geo] Cerrado: É o bioma do centro do Brasil, com capim e árvores baixas e tortas.
+[geo] Pampa: É o bioma de campos do Rio Grande do Sul, bom para o gado.
+[geo] Pantanal: É a grande área que alaga todo ano em Mato Grosso e Mato Grosso do Sul.
+[geo] Mata Atlântica: É a floresta perto do mar brasileiro. Sobrou só uma parte pequena.
+[geo] Efeito estufa: São os gases do ar segurando o calor, como um cobertor. Sem ele a Terra congelaria. Em excesso, ela esquenta demais.
+[geo] Aquecimento global: É o aumento da temperatura da Terra, causado principalmente pela queima de petróleo, carvão e gás.
+[geo] Desmatamento: É derrubar a mata.
+[geo] Placas tectônicas, placa tectônica, tectônica: São os grandes pedaços da casca da Terra. Eles se mexem bem devagar.
+[geo] Terremoto: É o tremor da terra, quando os grandes pedaços da casca da Terra se mexem.
+[geo] Vulcão, vulcões: É a abertura por onde sai pedra derretida de dentro da Terra.
+[geo] Magma: É a pedra derretida dentro da Terra. Quando sai, chama lava.
+[geo] Tsunami: É a onda gigante causada por terremoto no fundo do mar.
+[geo] Migração, migrar, migrante: É mudar de um lugar para morar em outro.
+[geo] Imigrante, imigração: É quem chega de outro país para morar.
+[geo] Emigrante, emigração: É quem sai do próprio país para morar em outro.
+[geo] Refugiado: É quem foge do próprio país por guerra ou perseguição.
+[geo] Xenofobia: É o preconceito contra quem vem de outro país ou lugar.
+[geo] Êxodo rural: É muita gente saindo do campo para morar na cidade.
+[geo] Urbanização: É o crescimento das cidades, com mais gente vivendo nelas do que no campo.
+[geo] Rural: É do campo, da roça.
+[geo] Urbano, urbana: É da cidade.
+[geo] Conurbação: É quando cidades vizinhas crescem até se juntar, sem dar para ver onde uma acaba.
+[geo] Metrópole: É uma cidade muito grande, que comanda as cidades em volta.
+[his] Metrópole: É o país que mandava em uma colônia. Portugal era a metrópole do Brasil.
+[geo] Periferia: É a parte da cidade longe do centro. Muitas vezes recebe menos serviços.
+[geo soc] Saneamento básico, saneamento: É água tratada, coleta de esgoto e de lixo.
+[geo] Especulação imobiliária: É deixar terreno ou casa parados, esperando o preço subir.
+[geo] Setor primário: É o trabalho que tira da natureza: plantar, criar bicho, pescar e tirar minério.
+[geo] Setor secundário: É o trabalho das fábricas e das construções.
+[geo] Setor terciário, terciário: É o trabalho do comércio e dos serviços, como loja, escola e hospital.
+[geo] Agropecuária: É plantar e criar animais.
+[geo] Pecuária: É a criação de animais, como o gado.
+[geo] Agronegócio: É a produção do campo em grande escala, junto com a indústria e a venda ligadas a ela.
+[geo] Agricultura familiar: É a roça tocada pela própria família.
+[geo his] Latifúndio, latifúndios: É uma fazenda enorme nas mãos de um dono só.
+[geo his] Monocultura: É plantar uma coisa só em grande área, como cana ou soja.
+[geo] Reforma agrária: É dividir terras grandes sem uso para famílias que querem plantar.
+[geo] Exportação, exportar: É vender para outro país.
+[geo] Importação, importar: É comprar de outro país.
+[geo] Matéria-prima, matéria prima: É o material usado para fabricar outro. A farinha é a do pão.
+[geo] Globalização: É o mundo mais ligado: produtos, dinheiro, notícias e pessoas passam de um país para outro.
+[geo] Multinacional, multinacionais: É a empresa que tem fábricas ou lojas em vários países.
+[geo] Bloco econômico, blocos econômicos: É um grupo de países que combina facilitar o comércio entre eles.
+[geo] Mercosul: É o grupo de comércio de países da América do Sul, como Brasil, Argentina, Paraguai e Uruguai.
+[geo] União Europeia: É o grupo de países da Europa que facilita o comércio e a viagem entre eles. Muitos usam a mesma moeda, o euro.
+[geo] BRICS: É o grupo que nasceu com Brasil, Rússia, Índia, China e África do Sul e depois recebeu outros países.
+[geo] ONU: É a Organização das Nações Unidas. Reúne quase todos os países para buscar a paz e ajudar em crises.
+[geo] OTAN: É um acordo militar entre Estados Unidos, Canadá e vários países da Europa. Se um for atacado, os outros ajudam.
+[geo] PIB: É a soma de tudo o que o país produz em um ano.
+[geo] IDH: É uma nota que mostra a qualidade de vida, olhando saúde, estudo e renda.
+[geo soc] Renda: É o dinheiro que a pessoa ou a família recebe.
+[geo soc] Renda per capita, per capita: É a renda total dividida pelo número de pessoas.
+[geo soc] Desigualdade, desigualdade social: É quando uns têm muito e outros têm pouco.
+[geo] Expectativa de vida: É quantos anos, em média, as pessoas de um lugar vivem.
+[geo] Natalidade, taxa de natalidade: Mostra quantos bebês nascem.
+[geo] Mortalidade, taxa de mortalidade: Mostra quantas pessoas morrem.
+[geo] Mortalidade infantil: Mostra quantos bebês morrem antes de fazer 1 ano.
+[geo] Fecundidade, taxa de fecundidade: É o número médio de filhos por mulher.
+[geo] Censo: É a contagem de toda a população, feita pelo IBGE.
+[geo] Energia renovável, renovável, renováveis: É a que não acaba, como a do sol, do vento e da água.
+[geo] Combustível fóssil, combustíveis fósseis: É petróleo, carvão e gás natural. Levam milhões de anos para se formar e um dia acabam.
+[geo] Hidrelétrica: É a usina que faz luz com a força da água.
+[geo] Termelétrica: É a usina que faz luz queimando gás, carvão, óleo ou bagaço.
+[geo] Energia eólica, eólica: É a energia do vento.
+[geo] Energia solar: É a energia do sol, pega por placas.
+[geo] Biodiesel: É combustível feito de óleo de plantas ou de gordura.
+[geo bio] Biomassa: É material de planta ou de bicho usado para dar energia, como lenha e bagaço de cana.
+[geo] Sustentável, sustentabilidade, desenvolvimento sustentável: É usar hoje sem faltar para os filhos e netos.
+[geo] Fronteira: É a linha que separa dois países ou estados.
+[geo] Geopolítica: É a disputa de poder entre os países.
+[geo] Continente: É uma grande parte de terra do mundo, como a América e a África.
+[geo] Arquipélago: É um grupo de ilhas.
+[geo] Cordilheira: É uma fila comprida de montanhas, como os Andes.
+[geo] Povoado, povoada: Lugar povoado é onde vive muita gente por quilômetro. Também é um lugar pequeno, menor que uma cidade.
+[geo] Populoso: É o lugar com muita gente no total.
+[his] Século: São 100 anos. O século 20 foi de 1901 até 2000. Agora estamos no 21.
+[his] Milênio: São 1.000 anos.
+[his] Década: São 10 anos.
+[his] Antes de Cristo, a.C.: É o tempo antes do nascimento de Jesus. Os anos contam para trás.
+[his] Fonte histórica, fontes históricas, fonte: É o que ajuda a saber do passado: carta, foto, objeto ou a lembrança dos mais velhos.
+[his] Pré-história: É o tempo antes de as pessoas inventarem a escrita.
+[his] Nômade: É quem não tem casa fixa e muda de lugar para achar comida.
+[his] Sedentário: Na História, é o povo que ficou morando em um lugar só, plantando.
+[his] Faraó: Era o rei do Egito antigo.
+[his] Feudalismo, feudo: Era a vida na Idade Média. O senhor tinha as terras, e o camponês trabalhava nelas em troca de proteção.
+[his] Servo, servos: Era o camponês preso à terra do senhor na Idade Média. Trabalhava para ele e não podia ir embora.
+[his] Nobreza, nobre, nobres: Era o grupo com terras, títulos e vantagens que passavam de pai para filho.
+[his] Clero: São os padres, bispos e outros religiosos da Igreja.
+[his] Plebeu, plebeus: Era a gente comum da Roma antiga, sem os privilégios dos ricos.
+[his] Patrício, patrícios: Era a família rica e poderosa da Roma antiga.
+[his soc] Burguesia, burguês, burgueses: É o grupo dos comerciantes e donos de fábricas e bancos.
+[his soc] Proletariado, proletário, operário: É quem trabalha para outro em troca de salário, como nas fábricas.
+[his] Navegações, grandes navegações: Foram as viagens de navio de Portugal e Espanha, nos séculos 15 e 16, atrás de novos caminhos e riquezas.
+[his] Especiarias: São temperos que valiam muito, como pimenta, cravo e canela.
+[his] Colônia: É o lugar dominado por outro país, que leva as riquezas embora.
+[his] Colonização, colonizar, colonizado: É tomar um lugar, mandar nele e usar as riquezas de lá.
+[his] Capitanias hereditárias, capitania: Eram as grandes faixas de terra que o rei de Portugal deu a poucos homens para cuidar no Brasil.
+[his] Engenho: Era a fazenda onde se fazia açúcar da cana, com trabalho de pessoas escravizadas.
+[his] Jesuíta: Era o padre que veio ensinar a religião católica aos indígenas.
+[his] Bandeirante, bandeirantes: Eram homens que entravam no interior atrás de ouro e para prender indígenas.
+[his] Pacto colonial: Era a regra que só deixava a colônia fazer comércio com o país que mandava nela.
+[his] Escravidão, escravizado, escravizados: É tratar gente como se fosse coisa, obrigada a trabalhar sem liberdade e sem salário.
+[his] Quilombo: Era o lugar onde pessoas que fugiam da escravidão viviam livres. O mais famoso foi o de Palmares.
+[his] Tráfico negreiro, negreiro: Era o comércio cruel de pessoas africanas, trazidas à força em navios.
+[his] Abolição, abolir: É acabar com uma lei ou costume. A Abolição de 1888 acabou com a escravidão no Brasil.
+[his] Abolicionista: Era quem lutava pelo fim da escravidão.
+[his] Lei Áurea: É a lei de 13 de maio de 1888 que acabou com a escravidão no Brasil.
+[his] Lei do Ventre Livre: É a lei de 1871 que dizia que os filhos de mulheres escravizadas nasceriam livres.
+[his] Lei dos Sexagenários, sexagenários: É a lei de 1885 que libertava pessoas escravizadas com mais de 60 anos.
+[his soc] Monarquia: É o governo de um rei, rainha ou imperador.
+[his soc] República: É o governo sem rei. O povo escolhe quem governa por um tempo.
+[his] Império, imperial: É o governo de um imperador. No Brasil, foi de 1822 a 1889.
+[his soc] Ditadura, ditatorial: É o governo que manda sem deixar o povo escolher nem reclamar.
+[his] Ditadura militar, regime militar: No Brasil, foi de 1964 a 1985. Os militares mandavam, e havia censura, prisão e tortura.
+[his soc] Democracia: É o governo em que o povo escolhe quem manda, com voto livre e direitos garantidos.
+[his] Redemocratização: É a volta da democracia. No Brasil, foi depois da ditadura, nos anos 1980.
+[his soc] Constituição: É a lei maior do país. Todas as outras leis precisam obedecer a ela. A nossa é de 1988.
+[his soc] Censura: É proibir jornal, música, livro ou fala.
+[his] Golpe, golpe de Estado: É tomar o governo à força, fora da lei.
+[his soc] Impeachment: É o processo, previsto em lei, para tirar um presidente que cometeu crime no cargo.
+[his soc] Plebiscito: É quando o povo vota para decidir um assunto antes de virar lei.
+[his soc] Referendo: É quando o povo vota para aceitar ou não uma lei que já foi feita.
+[his] Absolutismo: Era quando o rei mandava em tudo sozinho.
+[his] Iluminismo: Foi o movimento que defendia a razão, a liberdade e o fim do poder total dos reis.
+[his] Renascimento: Foi a época, na Europa, de grande mudança na arte e na ciência, com o ser humano no centro.
+[his] Humanismo: É a ideia que valoriza o ser humano e a capacidade dele de pensar.
+[his] Reforma Protestante, reforma: Foi quando Martinho Lutero criticou a Igreja Católica, em 1517. Dali nasceram outras igrejas cristãs.
+[his] Contrarreforma: Foi a resposta da Igreja Católica às novas igrejas protestantes.
+[his] Indulgência, indulgências: Era o perdão de castigos pelos pecados, que a Igreja chegou a vender.
+[his] Revolução: É uma mudança grande e rápida no jeito de governar, de viver ou de produzir.
+[his] Revolução Industrial: Foi quando as máquinas passaram a fabricar o que era feito à mão. Começou na Inglaterra.
+[his] Revolução Francesa: Foi quando o povo da França, em 1789, derrubou o poder do rei, pedindo liberdade e igualdade.
+[his] Bastilha: Era a prisão de Paris tomada pelo povo em 14 de julho de 1789, no começo da Revolução Francesa.
+[his] Burocracia, burocrático: São as regras, papéis e carimbos para resolver as coisas.
+[his] Imperialismo, imperialista: É um país forte dominar outros para tirar riquezas e vender produtos.
+[his soc] Nacionalismo: É dar grande valor ao próprio país. Em excesso, vira ódio aos outros povos.
+[his soc] Fascismo: É o regime de um chefe só, com violência contra quem discorda. Começou na Itália, com Mussolini.
+[his soc] Nazismo, nazista: Foi o regime de Hitler na Alemanha, que pregava o ódio e matou milhões de judeus e de outros grupos.
+[his] Holocausto: Foi a morte de cerca de seis milhões de judeus pelos nazistas, na Segunda Guerra.
+[his soc] Totalitarismo, totalitário: É o governo que quer controlar tudo: a política, a escola, o jornal e a vida das pessoas.
+[his soc] Capitalismo, capitalista: É o sistema em que empresas têm donos e buscam lucro.
+[his soc] Socialismo, socialista: É a ideia de que as fábricas e as terras devem ser de todos, para diminuir a desigualdade.
+[his soc] Comunismo, comunista: É a ideia de uma sociedade sem ricos e pobres, em que tudo seria de todos.
+[his geo] Guerra Fria: Foi a disputa entre Estados Unidos e União Soviética depois de 1945, sem luta direta entre os dois.
+[his geo] União Soviética, soviético: Era o grande país comunista comandado pela Rússia. Acabou em 1991.
+[his geo] Muro de Berlim: Era o muro que dividia a cidade de Berlim, na Alemanha. Caiu em 1989.
+[his] Czar: Era o título do imperador da Rússia.
+[his] Aliança, alianças, aliado, aliados: É a união de países ou grupos que prometem se ajudar.
+[his] Tratado, acordo: É um combinado escrito entre países.
+[his] Tratado de Tordesilhas, Tordesilhas: Foi o acordo de 1494 que dividiu as terras novas entre Portugal e Espanha.
+[his] Tratado de Versalhes, Versalhes: Foi o acordo do fim da Primeira Guerra. A Alemanha perdeu terras e teve de pagar muito.
+[his] Bomba atômica, atômica: É a arma que usa a energia do centro do átomo. Foi jogada em Hiroshima e Nagasaki, em 1945.
+[his soc] Apartheid: Era a lei da África do Sul que separava negros e brancos e tirava direitos dos negros.
+[his soc] Segregação: É separar pessoas por cor, origem ou outra diferença.
+[his] Diáspora: É a saída forçada de um povo para muitos lugares, como a dos africanos escravizados.
+[his] Oligarquia, oligarquias: É o governo de poucas famílias ricas.
+[his] Coronelismo, coronel: Era o poder do fazendeiro que mandava na região e no voto das pessoas.
+[his] Voto de cabresto, cabresto: Era o voto obrigado: a pessoa votava em quem o coronel mandava.
+[his] República Velha, Primeira República: É o Brasil de 1889 a 1930, mandado por fazendeiros ricos.
+[his] Café com leite, política do café com leite: Era o acordo em que São Paulo e Minas costumavam revezar o presidente do Brasil.
+[his] Cangaço, cangaceiro: Eram os bandos armados do Sertão, como o de Lampião.
+[his] Era Vargas: É o tempo de Getúlio Vargas no governo, de 1930 a 1945.
+[his] Estado Novo: Foi a ditadura de Getúlio Vargas, de 1937 a 1945.
+[his soc] CLT: São as leis do trabalho com carteira assinada: férias, descanso e outros direitos.
+[his] Populismo: É o jeito de governar falando direto ao povo, com um líder muito querido, em troca de apoio.
+[his] AI-5, Ato Institucional número 5: Foi a ordem de 1968 que endureceu a ditadura no Brasil. Fechou o Congresso e aumentou a censura.
+[his] Anistia: É o perdão de crimes políticos. A lei de 1979 deixou os exilados voltarem ao Brasil.
+[his] Exílio, exilado: É ser obrigado a viver fora do próprio país.
+[his] Diretas Já: Foi a campanha de 1984 para o povo poder votar para presidente.
+[his] Inflação: É o aumento geral dos preços. O mesmo dinheiro compra menos.
+[his] Crise de 1929, quebra da Bolsa: Foi quando a Bolsa de Nova York desabou. Empresas quebraram e milhões ficaram sem trabalho.
+[his] Independência: É quando um país deixa de ser mandado por outro. A do Brasil foi em 1822.
+[his] Regência, regente, regencial: Foi o tempo, de 1831 a 1840, em que outros governaram o Brasil porque Dom Pedro 2º era criança.
+[his] Farroupilha, Guerra dos Farrapos: Foi a revolta no Rio Grande do Sul, de 1835 a 1845, contra o governo do Império.
+[his] Cabanagem: Foi a revolta do povo pobre do Pará, de 1835 a 1840.
+[his] Balaiada: Foi a revolta do povo pobre do Maranhão, de 1838 a 1841.
+[his] Sabinada: Foi a revolta na Bahia, de 1837 a 1838, contra o governo do Rio.
+[his] Revolta dos Malês, Malês: Foi a revolta de africanos muçulmanos escravizados em Salvador, em 1835.
+[his] Canudos, Guerra de Canudos: Foi o ataque do Exército ao povoado de Antônio Conselheiro, na Bahia, em 1896 e 1897.
+[his] Revolta da Chibata, Chibata: Foi a revolta de marinheiros, em 1910, contra os castigos com chicote.
+[his] Revolta da Vacina: Foi a revolta no Rio de Janeiro, em 1904, contra a vacina obrigatória e o jeito duro do governo.
+[his] Inconfidência Mineira, Inconfidência: Foi o plano de 1789, em Minas, para se livrar de Portugal. Tiradentes foi morto por isso.
+[his] Tiradentes: Foi o alferes morto em 1792 por lutar contra o domínio de Portugal.
+[his] Zumbi, Zumbi dos Palmares: Foi o líder do Quilombo dos Palmares. O dia da morte dele, 20 de novembro, é o Dia da Consciência Negra.
+[his] Haiti, haitiano, haitianos: O Haiti foi o primeiro país da América onde os escravizados venceram e conquistaram a independência, em 1804.
+[his] Asteca, astecas: Foi o povo do México que tinha uma grande cidade sobre um lago. Foi dominado pelos espanhóis.
+[his] Inca, incas: Foi o povo dos Andes, na América do Sul, que fez estradas e cidades nas montanhas.
+[his] Maia, maias: Foi o povo do México e da América Central que sabia muito de astronomia e escrita.
+[his] Pau-brasil: É a árvore de madeira vermelha que deu nome ao país. Foi o primeiro produto levado pelos portugueses.
+[his soc] Demarcação, demarcar, terra indígena, terras indígenas: É marcar por lei a terra que é dos indígenas.
+[his] Escambo: É trocar uma coisa por outra, sem usar dinheiro.
+[his] Expansão marítima: É a busca de novas terras pelo mar.
+[his] Cruzadas, cruzada: Foram as guerras de cristãos contra muçulmanos, na Idade Média, por terras que eles achavam santas.
+[his] Pólis, cidade-estado: Era a cidade da Grécia antiga com governo próprio, como Atenas.
+[his] Senado: É um grupo que faz ou aprova leis. Existia em Roma e existe hoje no Brasil.
+[soc] Sociologia: É o estudo de como as pessoas vivem juntas.
+[soc] Filosofia: É pensar com cuidado sobre as grandes perguntas da vida: o que é certo, o que é verdade.
+[soc] Ética: É pensar sobre o que é certo e errado e por quê.
+[soc] Moral: São as regras de certo e errado que um grupo segue.
+[soc] Cultura: É o jeito de viver de um povo: comida, música, fala, festa, crença.
+[soc] Etnocentrismo: É achar que só o seu jeito de viver é o certo.
+[soc] Relativismo cultural, relativismo: É tentar entender cada cultura pelo olhar dela, antes de julgar.
+[soc] Senso comum: É o que todo mundo repete sem conferir.
+[soc] Empirismo, empirista, empiristas: É a ideia de que aprendemos pela experiência, vendo e fazendo.
+[soc] Racionalismo, racionalista: É a ideia de que a razão, o pensamento, é o melhor caminho para saber a verdade.
+[soc] Método científico, hipótese: Hipótese é um palpite que precisa ser testado. O método da ciência é observar, dar o palpite, testar e concluir.
+[soc] Socialização: É aprender a viver em grupo, primeiro com a família, depois na escola e no trabalho.
+[soc] Papel social, papéis sociais: É o que se espera da pessoa em cada lugar: mãe em casa, aluna na escola, chefe no trabalho.
+[soc] Instituição social, instituição, instituições: É uma parte organizada da sociedade, como família, escola, igreja e governo.
+[soc] Fato social: É o costume que vem de fora e pressiona a gente, como usar roupa ou dar bom-dia.
+[soc] Estado: Com letra maiúscula, é o país com suas leis, seu governo e seu território.
+[soc] Governo: É quem está no comando do Estado por um tempo.
+[soc] Poder Executivo, Executivo: É quem governa: presidente, governador e prefeito.
+[soc] Poder Legislativo, Legislativo: É quem faz as leis: vereadores, deputados e senadores.
+[soc] Poder Judiciário, Judiciário: São os juízes, que julgam usando as leis.
+[soc] Três poderes, divisão dos poderes, separação dos poderes: O poder é dividido em três: um governa, um faz as leis e um julga. Assim ninguém manda sozinho.
+[soc] Classe social, classes sociais: É o grupo de pessoas com condição de vida parecida.
+[soc] Mais-valia, mais valia: É o valor que o trabalhador produz a mais do que recebe. Para Marx, é daí que vem o lucro.
+[soc] Alienação: É trabalhar ou viver sem entender nem controlar o que faz.
+[soc] Ideologia: É um conjunto de ideias que guia como a pessoa vê o mundo.
+[soc] Cidadania, cidadão, cidadã: É ter direitos, cumprir deveres e participar da vida do lugar.
+[soc] Direitos humanos: São os direitos de toda pessoa, só por ser gente: vida, liberdade, respeito.
+[soc] Direitos civis: São os direitos de liberdade: ir e vir, falar, ter religião, ser igual diante da lei.
+[soc] Direitos políticos: São os direitos de votar e de se candidatar.
+[soc] Direitos sociais: São os direitos a saúde, escola, trabalho, moradia e outros.
+[soc] Movimento social, movimentos sociais: É um grupo que se junta para lutar por um direito ou mudança.
+[soc] Greve: É parar o trabalho, em grupo, para pedir melhorias.
+[soc] Sindicato: É a associação que defende os trabalhadores de uma profissão.
+[soc] Boicote: É deixar de comprar ou usar algo, como forma de protesto.
+[soc] Racismo: É tratar mal ou tirar direitos de alguém por causa da cor ou da origem. É crime.
+[soc] Racismo estrutural, estrutural: É o racismo que está no jeito de a sociedade funcionar, mesmo sem ninguém xingar.
+[soc] Preconceito: É julgar alguém antes de conhecer.
+[soc] Discriminação: É tratar pior uma pessoa por causa do que ela é.
+[soc] Estereótipo: É uma ideia pronta sobre um grupo, como se todos fossem iguais.
+[soc] Machismo: É achar que o homem vale mais ou deve mandar na mulher.
+[soc] Feminismo: É a luta por direitos iguais entre mulheres e homens.
+[soc] Etarismo, idadismo: É o preconceito por causa da idade, como dizer que alguém é velho demais para estudar.
+[soc] Ações afirmativas, ação afirmativa, cotas, cota: São medidas para corrigir desigualdades, como vagas reservadas na faculdade.
+[soc] Intolerância religiosa, intolerância: É atacar ou desrespeitar quem tem outra religião. É crime.
+[soc] Estado laico, laico: É o país que não tem religião oficial e respeita todas.
+[soc] Patrimônio cultural, patrimônio: É o que tem valor para a história de um povo: prédio, festa, comida, dança.
+[soc] Patrimônio imaterial, imaterial: É a cultura que não se pega com a mão, como o frevo, a capoeira e o modo de fazer queijo.
+[soc] Indústria cultural: É fazer música, filme e moda em grande quantidade para vender.
+[soc] Consumismo: É comprar muito mais do que se precisa.
+[soc] Algoritmo: É uma lista de passos que o computador segue. Nas redes sociais, escolhe o que aparece para você.
+[soc] Fake news: É notícia falsa feita para enganar. Confira antes de passar adiante.
+[soc] LGPD: É a lei que protege os seus dados, como nome, CPF e endereço.
+[soc] Existencialismo, existencialista: É a ideia de que cada pessoa se faz pelas próprias escolhas.
+[soc] Utilitarismo: É a ideia de que o certo é o que traz mais bem para mais gente.
+[soc] Contrato social: É a ideia de que as pessoas aceitam regras e um governo em troca de segurança e ordem.
+[soc] Terceirização: É contratar outra empresa para fazer uma parte do serviço.
+[soc] Uberização: É o trabalho por aplicativo, sem carteira assinada nem garantias.
+[ing] Verbo to be, to be: É o verbo ser e estar em inglês: I am, you are, he is.
+[ing] Past simple, simple past, passado simples: É o passado em inglês, para o que já acabou: I worked, eu trabalhei.
+[ing] Present perfect: Junta o passado com o agora: I have lost my key, perdi minha chave e ainda estou sem ela.
+[ing] Falso amigo, falsos amigos, falso cognato, cognato: Cognato é a palavra parecida nas duas línguas, como hospital. Falso amigo parece, mas engana: push é empurrar, não puxar.
+[ing] Auxiliar, verbo auxiliar: É a palavra que ajuda a montar a pergunta ou o não em inglês, como do, does e did.
+[ing] Phrasal verb: É o verbo que muda de sentido com outra palavrinha: get é obter, get up é levantar da cama.
+[] Consequência: É o que acontece depois, por causa de outra coisa.
+[] Causa: É o motivo, o que fez acontecer.
+[] Característica: É um jeito ou sinal próprio de uma coisa ou pessoa.
+[] Predominante, predomina: É o que aparece mais ou manda mais.
+[] Principal: É o mais importante.
+[] Respectivamente: É na mesma ordem. "Ana e Bia têm 10 e 12 anos, respectivamente": Ana tem 10 e Bia tem 12.
+[] Alternativa: É cada uma das respostas para escolher.
+[] Enunciado: É o texto da pergunta, que diz o que fazer.
+[] Aproximadamente: É quase, mais ou menos.
+[] Equivale, equivalente, equivalentes: É ter o mesmo valor. Duas notas de 5 equivalem a uma de 10.
+[] Corresponde, correspondente: É combinar com outro, ser o par certo.
+[] Consiste: É ser feito de, ou ser isto.
+[] Ocorre, ocorrer: É acontecer.
+[] Constante: É o que não muda, fica sempre igual.
+[] Variável: É o que pode mudar.
+[] Essencial: É o que não pode faltar.
+[] Contexto: É a situação em volta, que ajuda a entender.
+[] Evidência, evidências: É a prova, o sinal de que algo é verdade.
+[] Critério: É a regra usada para escolher ou julgar.
+[] Processo: É uma sequência de passos até chegar ao resultado.
+[] Fenômeno: É um acontecimento que se pode observar, como a chuva.
+[] Impacto: É o efeito forte que uma coisa causa em outra.
+[] Recurso, recursos: É o que se usa para fazer algo: água, dinheiro, ferramenta.
+[] Expandir, expansão: É crescer, ocupar mais espaço.
+[] Reivindicar, reivindicação, reivindicações: É pedir com força algo que se tem direito.
+[] Tributo, tributos, imposto, impostos: É o dinheiro que se paga ao governo.
+[] Coletivo: É de todos, do grupo. Também é o ônibus.
+[] Privilégio, privilégios: É a vantagem que só alguns têm.
+[] Autonomia: É poder decidir e fazer por conta própria.
+[] Derivado: É o que vem de outra coisa. O queijo é derivado do leite.
+[] Artificial: É feito por gente, não pela natureza.
+[] Excesso: É mais do que devia, demais.
+[] Escasso, escassez: É quando tem pouco, quase falta.
+[] Bula: É o papel que vem na caixa do remédio e explica como usar.
+[mat] Adição, somar, soma: É a conta de mais, de juntar. O resultado se chama soma.
+[mat] Subtração, subtrair: É a conta de menos, de tirar.
+[mat] Multiplicação, multiplicar: É somar o mesmo número várias vezes. 4 vezes 5 é 5 + 5 + 5 + 5, que dá 20.
+[mat] Divisão, dividir: É repartir em partes iguais. 20 balas para 4 crianças dão 5 para cada uma.
+[mat] Tabuada: É a lista de multiplicações prontas, como 7 vezes 8, que dá 56.
+[mat] Milhão, milhões: É mil vezes mil. Escreve-se 1.000.000.
+[mat] Bilhão, bilhões: É mil vezes um milhão.
+[mat] Trilhão, trilhões: É mil vezes um bilhão.
+[mat] Centímetro, centímetros, cm: É uma medida pequena, da largura de um dedo mínimo, mais ou menos. 100 centímetros formam 1 metro.
+[mat fis geo] Quilômetro, quilômetros, km: São 1.000 metros. Usamos para distância de estrada.
+[mat qui cie] Litro, litros: É a medida de líquido, como a caixa de leite de 1 litro.
+[mat qui cie] Mililitro, mililitros, ml: É uma parte bem pequena do litro. 1 litro tem 1.000 mililitros.
+[mat qui cie] Quilograma, quilo, kg: São 1.000 gramas.
+[mat qui cie] Grama, gramas: É uma medida pequena de peso. 1.000 gramas formam 1 quilo.
+[mat geo] Tonelada: São 1.000 quilos.
+[mat] Desconto: É o valor tirado do preço.
+[mat] Aumento: É o valor colocado a mais.
+[mat] Comprimento: É a medida do lado mais comprido.
+[mat] Largura: É a medida de um lado ao outro, atravessado.
+[mat] Quilometragem: É quantos quilômetros foram rodados.
+[mat] Moeda honesta, dado honesto, honesto, honesta: É o dado ou a moeda sem truque: todos os lados têm a mesma chance.
+[mat] Simplificar: É deixar a conta ou a fração menor, sem mudar o valor. 2/4 vira 1/2.
+[cie bio] Alga, algas: São seres que vivem na água e fazem o próprio alimento com a luz, como as plantas.
+[cie bio] Brânquia, brânquias: É por onde o peixe respira. O povo chama de guelra.
+[cie bio] Escama, escamas: São as plaquinhas duras que cobrem o peixe e a cobra.
+[cie bio] Girino: É o filhote do sapo. Parece um peixinho e vive na água.
+[bio] Musgo: É uma planta bem baixinha que cresce em lugar úmido, como no muro.
+[bio] Samambaia: É uma planta sem flor e sem semente, comum em vasos.
+[bio] Esporo, esporos: É um pozinho que serve para nascer outro fungo ou outra samambaia.
+[cie bio] Vitamina, vitaminas: É o que o corpo precisa em pouca quantidade para ficar bem. Tem nas frutas e verduras.
+[cie bio] Dengue: É a doença passada pelo mosquito Aedes aegypti, que nasce em água parada.
+[cie bio] Malária: É a doença passada por um mosquito, comum na Amazônia. Dá febre forte.
+[cie bio] Tuberculose: É a doença causada por bactéria, que ataca mais o pulmão. Tem cura com tratamento no SUS.
+[cie bio] Tétano: É a doença de uma bactéria que entra por ferida suja. A vacina protege.
+[cie bio] Doença de Chagas, Chagas: É a doença passada pelo barbeiro, um inseto. Pode atacar o coração.
+[cie bio] Leishmaniose: É a doença passada pelo mosquito-palha. Pode dar feridas na pele ou atacar por dentro.
+[cie bio] Esquistossomose: É a barriga-d'água. O verme entra pela pele, em água com caramujo contaminado.
+[cie bio] Lombriga, verme, vermes: É o bicho que vive no intestino da pessoa. Lavar as mãos e os alimentos ajuda a evitar.
+[cie bio] Micose: É a doença de pele ou unha causada por fungo.
+[bio] Botulismo: É um envenenamento raro e grave, causado por uma bactéria. Pode vir de conserva malfeita ou lata estufada.
+[cie bio] Testículo, testículos: É a parte do corpo do homem que fabrica os espermatozoides.
+[bio] Radioterapia: É o tratamento que usa radiação para destruir o câncer.
+[bio] Coagulação, coagular: É o sangue endurecer para fechar o machucado.
+[bio] Transfusão: É receber sangue de outra pessoa.
+[bio] Medula: Medula óssea é o miolo do osso, onde o sangue é fabricado. A medula espinhal fica na coluna e leva os recados do cérebro.
+[bio] Cicatrizar, cicatrização: É a ferida fechar e sarar.
+[cie bio geo] Compostagem: É transformar restos de comida e folhas em adubo.
+[cie geo qui] Reciclagem, reciclar: É transformar lixo em produto novo, como a lata usada que vira outra lata.
+[cie qui] Dissolver, dissolve, dissolução: É sumir dentro do líquido, como o açúcar no café.
+[cie qui] Peneiração, peneirar: É separar pedaços grandes dos pequenos com uma peneira.
+[cie qui] Catação: É separar com a mão, como ao escolher feijão.
+[cie qui] Hidrogênio: É o átomo mais simples de todos. Faz parte da água.
+[cie qui bio] Nitrogênio: É o gás que mais existe no ar. As plantas precisam dele, tirado da terra.
+[qui] Carbono: É o átomo que está em todos os seres vivos, no carvão e no plástico.
+[cie qui] Monóxido de carbono, monóxido: É um gás sem cheiro que pode matar. Sai de carro ligado e de fogo em lugar fechado.
+[qui cie] Hipoclorito, hipoclorito de sódio, água sanitária, cloro: Está na água sanitária. Mata micróbios. Nunca misture com outro produto de limpeza, porque pode soltar gás venenoso.
+[qui cie] Amônia, amoníaco: É uma substância de cheiro muito forte, usada em limpeza e adubo. Nunca misture com água sanitária.
+[qui] Antiácido: É o remédio que diminui o ácido do estômago, para aliviar a azia.
+[qui] Flúor: Está na pasta de dente e na água tratada. Ajuda a evitar cárie.
+[qui] Calcário: É uma pedra moída usada para corrigir terra ácida.
+[qui fis] Urânio: É o metal usado como combustível nas usinas nucleares.
+[qui] Césio: É um metal. O césio-137, radioativo, causou o acidente de Goiânia em 1987.
+[qui] Petróleo: É o líquido escuro tirado do fundo da terra. Dele saem gasolina, diesel, gás e plástico.
+[cie geo] Astro, astros: É qualquer corpo do céu, como o Sol, a Lua e as estrelas.
+[geo] Bússola: É o aparelho com uma agulha que aponta para o norte.
+[geo] Oceania: É o continente da Austrália e da Nova Zelândia, no Oceano Pacífico.
+[geo] Savana: É o campo com capim e poucas árvores, comum na África. Parece o nosso Cerrado.
+[geo] Garimpo: É a busca de ouro e pedras na terra ou no rio. Feito fora da lei, envenena a água.
+[geo] Enchente, enchentes: É quando a água sobe e alaga ruas e casas.
+[geo] Cortiço: É a casa grande dividida em quartos, com muitas famílias morando juntas.
+[geo] Êxodo: É a saída de muita gente de um lugar.
+[geo] Trabalho informal: É o trabalho sem carteira assinada.
+[geo] Mecanização: É usar máquinas no lugar do trabalho feito à mão.
+[his] Fordismo: É o jeito de fabricar em que cada pessoa faz sempre a mesma peça ou passo, numa esteira.
+[his] Trincheira, trincheiras: Era o buraco comprido onde os soldados se escondiam na guerra.
+[his] Gueto: Era o bairro fechado onde os nazistas prendiam os judeus.
+[his soc] Candomblé: É uma religião de origem africana, com culto aos orixás.
+[his soc] Umbanda: É uma religião que nasceu no Brasil, juntando raízes africanas, indígenas, católicas e espíritas.
+[his soc] Terreiro, terreiros: É o lugar de culto das religiões de origem africana.
+[soc] Iphan: É o órgão do governo que cuida do patrimônio cultural do Brasil.
+[por] Indianista, indianismo: É a parte do Romantismo que fez do indígena um herói dos livros.
+[por] Rascunho: É a primeira versão do texto, para arrumar antes de passar a limpo.
+[por] Coeso, coesa: É o texto bem ligado, sem partes soltas.
+[] Dedução, deduzir: É chegar a uma conclusão pelas pistas.
+[] Vantagem, vantagens: É o lado bom.
+[] Desvantagem, desvantagens: É o lado ruim.
+[] Consumo: É o ato de comprar ou usar.
+[] Resíduo, resíduos: É o lixo, o que sobra.
+[] Contaminação, contaminar, contaminado: É sujar com veneno ou micróbio.
+[] Prevenção, prevenir: É cuidar antes para o problema não acontecer.
+[] Triturar, triturado: É quebrar em pedaços bem pequenos.

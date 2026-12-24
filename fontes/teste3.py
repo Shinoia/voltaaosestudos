@@ -71,6 +71,15 @@ try:
         if(!D.feitas["A"+i])er.push([i,"não ficou feita"])}
       await dorme();return [S,alfaFeitas(),tp,er.slice(0,8)]}'''); print('ler e escrever:',r)
     h.evaluate('D.feitas={}')
+    h.evaluate('licao(LICOES.filter(function(l){return l.t==="Teorema de Pitágoras"})[0])'); print('botões de ajuda:',h.locator('.ajb').count())
+    q=h.locator('.q').first; q.locator('.ajb').click(); print('sugestões:',q.locator('.ajp button').all_inner_texts())
+    for w in ['O que é hipotenusa?','catetu','abacaxi','jacobino','']:
+        q.locator('.aj input').fill(w); q.locator('.aj button.p').click(); print(repr(w),'->',q.locator('.aj [role=status]').inner_text().replace('\n',' | ')[:170])
+    q.locator('.aj input').fill('hipotenusa'); q.locator('.aj input').press('Enter'); q.screenshot(path='/home/claude/vis/aj.png'); print('ajuda não responde a pergunta:',q.locator('button.ok').count()==0)
+    q.locator('.aj input').fill('jacobino'); q.locator('.aj button.p').click(); h.click('text=Pedir explicação'); print('contato:',h.locator('#msg').input_value()[:90])
+    print('ajuda em tudo:',h.evaluate('''function(){var r=[],tot=0;function v(n){var a=tela.querySelectorAll(".ajb");for(var i=0;i<a.length;i++)a[i].click();tot+=a.length;if(tela.querySelectorAll(".q").length>a.length)r.push(n);if(document.documentElement.scrollWidth>innerWidth)r.push(["largo",n])}
+      LICOES.forEach(function(l){licao(l);v(l.t)});VEST.forEach(function(x){umVest(x);v(x.id)});for(var t in TREINO){treinar(t);v(t)};mais(LICOES[20]);v("mais");reforco("mat",0);v("reforco");return [tot,r.slice(0,6)]}'''))
+    h.evaluate('licao(LICOES[60])'); h.locator('.q .ajb').first.click(); h.evaluate(AXE); print('acessibilidade da ajuda:',h.evaluate('axe.run().then(function(r){return r.violations.map(function(v){return v.id})})'))
     h.evaluate('redacao()'); h.click('text=Aprender passo a passo')
     for i in range(8):
         h.locator('.q button').first.click(); h.screenshot(path='/home/claude/2.png',full_page=True) if i==3 else 0
