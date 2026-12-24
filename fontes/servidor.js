@@ -17,7 +17,8 @@ const g = vm.createContext({ console: { ...console, warn() {}, error() {} }, JSO
   LockService: { getScriptLock: () => ({ waitLock() {}, releaseLock() {} }) },
   ContentService: { MimeType: {}, createTextOutput: t => ({ t, setMimeType() { return this; } }) },
   UrlFetchApp: { fetch: (u, o) => { let t, c = 200; if (u.includes('registro.br')) t = JSON.stringify({ status: /livre/.test(u) ? 2 : 0 });
-      else if (u.includes('3.8')) { c = 404; t = ''; } else if (/tira dúvidas/.test(o.payload)) { ultimo.duvida = JSON.parse(o.payload); const p = JSON.parse(ultimo.duvida.contents[0].parts[0].text); t = JSON.stringify({ candidates: [{ content: { parts: [{ text: JSON.stringify({ resposta: 'Resposta sobre ' + p.pergunta + '.', exemplo: 'Um exemplo.', fonte: (p.trechos[0] || {}).t || 'Inventada' }) }] } }] }); }
+      else if (u.includes('3.8')) { c = 404; t = ''; } else if (u.includes('tavily')) { ultimo.buscas = (ultimo.buscas || 0) + 1; ultimo.busca = JSON.parse(o.payload); t = JSON.stringify({ results: [{ title: 'W', url: 'https://pt.wikipedia.org/wiki/X', content: 'texto' }, { title: 'M', url: 'https://meuartigo.brasilescola.uol.com.br/x', content: 'texto' }, { title: 'F', url: 'https://falsogov.br/x', content: 'texto' }, { title: 'Bom', url: 'https://brasilescola.uol.com.br/biologia/x.htm', content: 'texto bom' }] }); }
+      else if (/tira dúvidas/.test(o.payload)) { ultimo.duvida = JSON.parse(o.payload); const p = JSON.parse(ultimo.duvida.contents[0].parts[0].text); t = JSON.stringify({ candidates: [{ content: { parts: [{ text: JSON.stringify({ resposta: 'Resposta sobre ' + p.pergunta + '.', exemplo: 'Um exemplo.', fonte: p.trechos.length ? 1 : 7 }) }] } }] }); }
       else { ultimo.corpo = JSON.parse(o.payload); t = JSON.stringify({ candidates: [{ content: { parts: [{ text: JSON.stringify({ elogio: 'Sua opinião está clara.', cuidado: false, melhorar: ['Explique melhor o segundo motivo.'], trocas: [{ antes: 'Os ônibus demora', depois: 'Os ônibus demoram' }], notas: [120, 160, 9999, 130, 80].map(p => ({ pontos: p, comentario: 'Bom caminho.' })) }) }] } }] }); }
       return { getContentText: () => t, getResponseCode: () => c }; } },
   MailApp: { getRemainingDailyQuota: () => 100, sendEmail: m => { (ultimo.mail = ultimo.mail || []).push(m); } }, Session: { getEffectiveUser: () => ({ getEmail: () => 'dono@exemplo.com' }) },
@@ -27,6 +28,7 @@ vm.runInContext(fs.readFileSync(__dirname + '/Codigo.gs', 'utf8'), g);
 g.executar(); g.executar();
 const post = o => JSON.parse(g.doPost({ postData: { contents: JSON.stringify(o) } }).t);
 ab.KEY.d[1][1] = 'tecnica123'; ab.KEY.d[2][1] = 'shino12345'; pr.GEMINI_KEY = process.env.SEM_IA ? '' : 'x';
+pr.TAVILY_KEY = pr.GEMINI_KEY;
 module.exports = { post, ab, ca, g, pr, ultimo };
 if (require.main === module) http.createServer((q, r) => {
   if (q.url === '/api') { let b = ''; q.on('data', x => b += x).on('end', () => { r.setHeader('Content-Type', 'application/json'); r.end(g.doPost({ postData: { contents: b } }).t); }); return; }

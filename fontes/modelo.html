@@ -213,32 +213,17 @@ function contaDigitada(v){
   if(o==="÷"&&a%1===0&&b%1===0&&a%b)t+=" Em números inteiros: dá "+Math.floor(a/b)+" e sobram "+a%b+".";
   if(o==="×"&&b<=5&&b>1&&b%1===0){for(var s=[],i=0;i<b;i++)s.push(m[1]);t+=" É o mesmo que "+s.join(" + ")+"."}
   return t}
-function wiki(v,f){
-  var x=new XMLHttpRequest(),fim=false;function sai(a){if(!fim){fim=true;f(a)}}
-  try{x.open("GET","https://pt.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&origin=*&generator=search&gsrlimit=5&prop=extracts&exintro=1&explaintext=1&exlimit=5&gsrsearch="+encodeURIComponent(v),true);x.timeout=9000;
-    x.onload=function(){var j=jason(x.responseText),p=j&&j.query&&j.query.pages||[];p.sort(function(a,b){return a.index-b.index});
-      sai(p.filter(function(a){return a.extract&&a.extract.length>60&&!/pode(m)? (se )?referir|desambigua/i.test(a.extract.slice(0,200))}).map(function(a){return{t:a.title,x:a.extract.replace(/\[[^\]]*\]\??/g,"").replace(/\s+/g," ").trim()}}))};
-    x.onerror=x.ontimeout=function(){sai(null)};x.send()}catch(e){sai(null)}}
-/* sem a inteligência artificial, só serve a página que tem a própria palavra no título */
-function paginaCerta(v,a){
-  v=v.replace(/^\s*(quem (foi|é|era|eram|são)|onde (fica|é)|o que (é|foi|são|era))\s+/i,"");
-  var q=pedacos(v).filter(function(w){return!COMUM[w]&&w.length>1}),b=null,m=0;if(!q.length||q.length>4||PERG.test(v))return null;
-  for(var i=0;i<a.length;i++){var t=pedacos(a[i].t.replace(/\(.*/,"")),n=0;for(var k=0;k<q.length;k++)if(t.indexOf(q[k])>=0)n++;if(n===q.length){n=1/t.length;if(n>m){m=n;b=a[i]}}}
-  return b}
-function resumido(t){t=t.replace(/\s*\([^()]*\)/g,"").replace(/\s*\([^()]*\)/g,"");var f=t.match(/[^.!?]+[.!?]+(?=\s|$)/g)||[t],r=f[0];if(f[1]&&(r+f[1]).length<330)r+=f[1];return r.length>420?r.slice(0,400).replace(/\s\S*$/,"")+"...":r.trim()}
-function linkWiki(t){return"https://pt.wikipedia.org/wiki/"+encodeURIComponent(t.replace(/ /g,"_"))}
 function naInternet(v,m,q,r,tem){
-  var cx=el("div","","ex net",r),e=el("p","Procurando na internet...","",cx),vez=r.vez=(r.vez||0)+1;
-  function velho(){return r.vez!==vez||!cx.parentNode}
-  function mostra(t,ex,fonte,ia){cx.innerHTML="";el("h3",tem?"Na internet":"Resposta","",cx);el("p",t,"",cx);if(ex)el("p",ex,"fixa",cx);som(t+" "+(ex||""),cx,"Ouvir a resposta");if(fonte){var p=el("p","Fonte: ","dica",cx);link("Wikipédia, "+fonte,linkWiki(fonte),p)}if(ia)el("p","Texto escrito por inteligência artificial. Pode ter erro.","dica",cx)}
-  function nada(rede){var x=tem||PERG.test(v)?"":trecho(v,m);if(tem){r.removeChild(cx);return}cx.innerHTML="";
+  var cx=el("div","","ex net",r),vez=r.vez=(r.vez||0)+1;el("p","Procurando em fontes confiáveis...","",cx);
+  function mostra(o){cx.innerHTML="";el("h3",tem?"Na internet":"Resposta","",cx);el("p",o.resposta,"",cx);if(o.exemplo)el("p",o.exemplo,"fixa",cx);som(o.resposta+" "+(o.exemplo||""),cx,"Ouvir a resposta");
+    var f=o.fonte;if(f&&/^https:\/\//.test(f.url||"")){var p=el("p","Fonte: ","dica",cx);link(f.nome,f.url,p);el("p","Resumo escrito por inteligência artificial. Pode ter erro.","dica",cx)}
+    else el("p","Não achei uma fonte para esta resposta. Foi escrita por inteligência artificial e pode ter erro.","dica",cx)}
+  function nada(){if(tem){r.removeChild(cx);return}var x=PERG.test(v)?"":trecho(v,m);cx.innerHTML="";
     if(x){el("h3","Veja o que uma lição explica","",cx);el("p",x,"",cx);som(x,cx)}
-    else el("p",PERG.test(v)&&!rede?"Ainda não achei essa resposta. Escreva só a palavra principal da pergunta e toque em Responder.":rede?"A internet não respondeu agora. Confira a conexão e toque de novo em Responder.":"Escreva só a palavra principal, como “cateto” ou “verbo”. Assim eu acho mais rápido.","",cx)}
-  wiki(v,function(a){if(velho())return;var c=paginaCerta(v,a||[]);
-    function semIa(){if(velho())return;if(c)mostra(resumido(c.x),"",c.t);else nada(!a)}
-    if(!conta||!API){semIa();return}
-    pede({acao:"duvida",nick:conta.nick,token:conta.token,pergunta:v,materia:NOME[m]||"",contexto:q.slice(0,600),fontes:(a||[]).slice(0,4).map(function(y){return{t:y.t,x:y.x.slice(0,900)}})},function(o){
-      if(velho())return;if(o.ok&&o.resposta)mostra(o.resposta,o.exemplo,o.fonte,true);else semIa()})})}
+    else el("p",navigator.onLine===false?"Seu aparelho está sem internet agora. Confira a conexão e toque de novo em Responder.":"Ainda não achei essa resposta. Escreva só a palavra principal, como “cateto” ou “verbo”, e toque em Responder.","",cx)}
+  if(!conta||!API){nada();return}
+  pede({acao:"duvida",nick:conta.nick,token:conta.token,pergunta:v,materia:NOME[m]||"",contexto:q.slice(0,600)},function(o){
+    if(r.vez!==vez||!cx.parentNode)return;if(o&&o.ok&&o.resposta)mostra(o);else nada()})}
 /* a caixa da dúvida, usada nas perguntas, nas lições e na página Tirar dúvida */
 function caixaDuvida(cx,m,q,mais,rot){
   var n=++nAj,l=el("label",rot||"Qual é a sua dúvida?","",cx),c=el("input","","",cx),g,r,i,ts=[];l.htmlFor=c.id="aj"+n;c.type="text";c.maxLength=200;c.setAttribute("autocomplete","off");c.placeholder="Uma palavra ou uma pergunta";
@@ -882,7 +867,7 @@ function aluno(l){
 function tabela(c,ls){var t=el("table","","",el("div","","rol")),r=el("tr","","",el("thead","","",t)),b=el("tbody","","",t),i,j;for(j=0;j<c.length;j++)el("th",c[j],"",r).scope="col";for(i=0;i<ls.length;i++){r=el("tr","","",b);for(j=0;j<c.length;j++)el("td",String(ls[i][j]),"",r)}}
 function privacidade(){
   limpa("Privacidade",privacidade);bt("Voltar","",function(){history.back()});el("h1","Privacidade");
-  var t=["Guardamos só o necessário: nome, usuário, celular, senha e o seu progresso nas lições.","Quem administra o site consegue ver sua senha, para ajudar se você esquecer. Por isso, use uma senha só daqui, nunca a do banco ou do e-mail.","O celular serve para ajudar quem esqueceu a senha. Não vendemos nem repassamos seus dados.","Os dados ficam em uma planilha do Google. Só você e quem administra o site veem seu progresso.","O rascunho da redação fica no seu aparelho. Quando você pede a nota, o texto vai para a inteligência artificial do Google, que corrige. O Google pode usar esse texto para melhorar os serviços dele. Por isso, não escreva dados pessoais na redação. Na planilha fica só a nota.","Sua dúvida de estudo é pesquisada na Wikipédia e respondida pela inteligência artificial do Google. Ela não vai por e-mail e não fica na planilha. Não escreva dados pessoais nela. A resposta pode ter erro: confira a fonte ou pergunte a um professor.","As mensagens de contato ficam na planilha e chegam por e-mail a quem administra o site.","Você pode apagar sua conta quando quiser, em Minha conta.","Se ligar a tradução em Libras, o site carrega o VLibras, do Governo Federal."];
+  var t=["Guardamos só o necessário: nome, usuário, celular, senha e o seu progresso nas lições.","Quem administra o site consegue ver sua senha, para ajudar se você esquecer. Por isso, use uma senha só daqui, nunca a do banco ou do e-mail.","O celular serve para ajudar quem esqueceu a senha. Não vendemos nem repassamos seus dados.","Os dados ficam em uma planilha do Google. Só você e quem administra o site veem seu progresso.","O rascunho da redação fica no seu aparelho. Quando você pede a nota, o texto vai para a inteligência artificial do Google, que corrige. O Google pode usar esse texto para melhorar os serviços dele. Por isso, não escreva dados pessoais na redação. Na planilha fica só a nota.","Sua dúvida de estudo é pesquisada em sites de educação, órgãos oficiais e universidades, pelo buscador Tavily, e respondida pela inteligência artificial do Google. Ela não vai por e-mail e não fica na planilha. Não escreva dados pessoais nela. A resposta pode ter erro: confira a fonte ou pergunte a um professor.","As mensagens de contato ficam na planilha e chegam por e-mail a quem administra o site.","Você pode apagar sua conta quando quiser, em Minha conta.","Se ligar a tradução em Libras, o site carrega o VLibras, do Governo Federal."];
   for(var i=0;i<t.length;i++)el("p",t[i])}
 
 /* ---- acessibilidade ---- */

@@ -83,7 +83,7 @@ try:
     q.locator('.aj input').fill('hipotenusa'); q.locator('.aj input').press('Enter'); q.screenshot(path='/home/claude/vis/aj.png'); print('ajuda não responde a pergunta:',q.locator('button.ok').count()==0)
     q.locator('.aj button:has-text("Ver como faz a conta")').click(); print('conta:',q.locator('.aj h3').all_inner_texts(), 'passos',q.locator('.pas li').count())
     for w in ['jacobino','por que o céu é azul?','6 x 4','47 : 5','quanto é 10 - 2,5?','zzqqx']:
-        q.locator('.aj input').fill(w); q.locator('.aj > button.p').click(); h.wait_for_timeout(250); print('dúvida',repr(w),'->',q.locator('.aj [role=status]').inner_text().replace('\n',' | ')[:230])
+        q.locator('.aj input').fill(w); q.locator('.aj > button.p').click(); h.wait_for_timeout(250); h.wait_for_timeout(50); print('dúvida',repr(w),'->',q.locator('.aj [role=status]').inner_text().replace('\n',' | ')[:230])
     h.evaluate('window._api=API;API=""')
     for w in ['jacobino','por que o céu é azul?','hipotenusa']:
         q.locator('.aj input').fill(w); q.locator('.aj > button.p').click(); h.wait_for_timeout(250); print('sem planilha',repr(w),'->',q.locator('.aj [role=status]').inner_text().replace('\n',' | ')[-230:])

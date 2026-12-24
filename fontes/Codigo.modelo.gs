@@ -15,7 +15,13 @@ const CAB = {
   MANUAL: ['Função', 'Descrição']
 };
 const CORRECOES_POR_DIA = 3; // correções de redação por aluno
-const DUVIDAS_POR_DIA = 40;
+const DUVIDAS_POR_DIA = 20;
+// Onde a dúvida é pesquisada. Só entram estes sites. Wikipédia fica de fora.
+const FONTES = [
+  ['brasilescola.uol.com.br', 'Brasil Escola'], ['mundoeducacao.uol.com.br', 'Mundo Educação'], ['educacao.uol.com.br', 'UOL Educação'], ['todamateria.com.br', 'Toda Matéria'], ['novaescola.org.br', 'Nova Escola'], ['pt.khanacademy.org', 'Khan Academy'],
+  ['educa.ibge.gov.br', 'IBGE Educa'], ['ibge.gov.br', 'IBGE'], ['bvsms.saude.gov.br', 'Ministério da Saúde'], ['planalto.gov.br', 'Planalto'], ['gov.br', 'Governo do Brasil'], ['senado.leg.br', 'Senado Federal'], ['camara.leg.br', 'Câmara dos Deputados'],
+  ['fiocruz.br', 'Fiocruz'], ['butantan.gov.br', 'Instituto Butantan'], ['embrapa.br', 'Embrapa'], ['inpe.br', 'INPE'], ['impa.br', 'IMPA'], ['obmep.org.br', 'OBMEP'], ['academia.org.br', 'Academia Brasileira de Letras'],
+  ['usp.br', 'USP'], ['unicamp.br', 'Unicamp'], ['unesp.br', 'Unesp'], ['ufmg.br', 'UFMG'], ['ufrj.br', 'UFRJ'], ['ufrgs.br', 'UFRGS'], ['cienciahoje.org.br', 'Ciência Hoje'], ['scielo.br', 'SciELO'], ['agenciabrasil.ebc.com.br', 'Agência Brasil']];
 const MODELOS_IA = ['gemini-3.8-flash', 'gemini-3.5-flash', 'gemini-3.5-flash-lite', 'gemini-3.1-flash-lite', 'gemini-flash-latest', 'gemini-2.5-flash'];
 const CANDIDATOS = /*NOMES*/;
 const LOG_NOVO = /*LOG*/;
@@ -235,7 +241,30 @@ function avisos_(ss) {
 }
 
 // ---------- redação corrigida pela IA Gemini (chave GEMINI_KEY nas Propriedades do script) ----------
-/* Responde a dúvida na hora, com os trechos da Wikipédia que o site achou. Não grava e não manda e-mail. */
+/* Procura só nos sites de FONTES. Sem TAVILY_KEY ou sem resultado, devolve lista vazia. */
+function busca_(perg, materia) {
+  const chave = props_().getProperty('TAVILY_KEY');
+  if (!chave) return [];
+  const cache = CacheService.getScriptCache(), q = (perg + ' ' + materia).trim();
+  const k = 'BUS_' + Utilities.base64Encode(Utilities.computeDigest(Utilities.DigestAlgorithm.SHA_256, q.toLowerCase(), Utilities.Charset.UTF_8)), g = cache.get(k);
+  if (g) return JSON.parse(g); // pergunta repetida não gasta outra busca
+  try {
+    const x = UrlFetchApp.fetch('https://api.tavily.com/search', { method: 'post', contentType: 'application/json', headers: { Authorization: 'Bearer ' + chave }, muteHttpExceptions: true,
+      payload: JSON.stringify({ query: q, search_depth: 'basic', max_results: 6, country: 'brazil', include_domains: FONTES.map(function (f) { return f[0]; }) }) });
+    if (x.getResponseCode() !== 200) { console.warn('busca: ' + x.getResponseCode()); return []; }
+    const r = [];
+    (JSON.parse(x.getContentText()).results || []).forEach(function (a) {
+      const m = /^https:\/\/([a-z0-9.-]+)(\/|$)/i.exec(String(a.url || '')), h = m ? m[1].toLowerCase() : '';
+      if (!h || /^(meuartigo|monografias)\./.test(h)) return; // textos mandados por leitores
+      const f = FONTES.filter(function (y) { return h === y[0] || h.slice(-y[0].length - 1) === '.' + y[0]; })[0];
+      const t = limpa_(a.content, 1200);
+      if (f && t && r.length < 5) r.push({ nome: f[1], url: String(a.url).slice(0, 400), titulo: limpa_(a.title, 150), texto: t });
+    });
+    if (r.length) cache.put(k, JSON.stringify(r), 21600);
+    return r;
+  } catch (e) { console.warn('busca: ' + e.message); return []; }
+}
+/* Responde a dúvida na hora, com o que a busca achou. Não grava e não manda e-mail. */
 function duvida_(ss, d) {
   const u = sessao_(ss, d);
   if (!u) return sair_();
@@ -243,16 +272,16 @@ function duvida_(ss, d) {
   if (!chave) return { ok: false, semIa: true };
   const perg = limpa_(d.pergunta, 200), materia = limpa_(d.materia, 30), contexto = limpa_(d.contexto, 600);
   if (perg.length < 2) return erro_('Escreva a palavra ou a pergunta.');
-  const fontes = (Array.isArray(d.fontes) ? d.fontes : []).slice(0, 4).map(function (f) { return { t: limpa_(f && f.t, 120), x: limpa_(f && f.x, 900) }; }).filter(function (f) { return f.t && f.x; });
   const cache = CacheService.getScriptCache(), k = 'DUV_' + u.nick.toLowerCase() + '_' + agora_().slice(0, 10), usadas = Number(cache.get(k) || 0);
   if (u.perfil === 'USER' && usadas >= DUVIDAS_POR_DIA) return { ok: false, semIa: true };
   cache.put(k, String(usadas + 1), 21600);
+  const fontes = busca_(perg, materia);
   const pedido = [
     'Você tira dúvidas de adultos que voltaram a estudar no Brasil, muitos com pouca escola.',
     'resposta: no máximo 60 palavras, frases curtas, palavras do dia a dia. A primeira frase já responde a pergunta. Seja direto e seguro. Se usar um termo difícil, explique na mesma frase.',
     'exemplo: uma frase com um exemplo concreto do dia a dia ou uma conta resolvida. Deixe vazio se não ajudar.',
     'Não faça sermão, não diga que é fácil, não critique a pergunta, não elogie à toa. Não suponha se é homem ou mulher.',
-    'Use os trechos da Wikipédia quando tratarem do assunto e ignore os que não tratarem. Em fonte, copie o título do trecho usado, ou deixe vazio.',
+    'Baseie a resposta nos trechos que tratam do assunto e ignore os outros. Se houver mais de um bom, prefira órgão oficial ou universidade. Em fonte, ponha o número do trecho usado, ou 0 se não usou nenhum. Escreva com suas palavras, sem copiar.',
     'Se não souber com certeza, diga isso em uma frase. Não invente datas nem números.',
     'Se houver uma pergunta de exercício no contexto, explique a ideia sem dizer qual alternativa é a certa.',
     'Se a pergunta não for de estudo, responda em uma frase que ali só tira dúvidas de estudo. Se a pessoa disser que corre risco ou pensa em se machucar, responda com cuidado e indique ligar para o CVV, 188, ou para o 192.',
@@ -260,8 +289,8 @@ function duvida_(ss, d) {
   ].join(' ');
   const txt = { type: 'STRING' };
   const corpo = JSON.stringify({ systemInstruction: { parts: [{ text: pedido }] },
-    contents: [{ role: 'user', parts: [{ text: JSON.stringify({ pergunta: perg, materia: materia, contexto: contexto, trechos: fontes }) }] }],
-    generationConfig: { responseMimeType: 'application/json', responseSchema: { type: 'OBJECT', required: ['resposta', 'exemplo', 'fonte'], properties: { resposta: txt, exemplo: txt, fonte: txt } }, temperature: 0.2 } });
+    contents: [{ role: 'user', parts: [{ text: JSON.stringify({ pergunta: perg, materia: materia, contexto: contexto, trechos: fontes.map(function (f, i) { return { numero: i + 1, site: f.nome, titulo: f.titulo, texto: f.texto }; }) }) }] }],
+    generationConfig: { responseMimeType: 'application/json', responseSchema: { type: 'OBJECT', required: ['resposta', 'exemplo', 'fonte'], properties: { resposta: txt, exemplo: txt, fonte: { type: 'INTEGER' } } }, temperature: 0.2 } });
   for (let i = 0; i < MODELOS_IA.length; i++) {
     try {
       const x = UrlFetchApp.fetch('https://generativelanguage.googleapis.com/v1beta/models/' + MODELOS_IA[i] + ':generateContent',
@@ -269,7 +298,8 @@ function duvida_(ss, d) {
       if (x.getResponseCode() !== 200) { console.warn(MODELOS_IA[i] + ': ' + x.getResponseCode()); continue; }
       const j = JSON.parse(JSON.parse(x.getContentText()).candidates[0].content.parts.map(function (p) { return p.text || ''; }).join(''));
       const resp = String(j.resposta || '').trim().slice(0, 700);
-      if (resp) return { ok: true, resposta: resp, exemplo: String(j.exemplo || '').trim().slice(0, 300), fonte: fontes.some(function (f) { return f.t === j.fonte; }) ? j.fonte : '' };
+      const f = fontes[Number(j.fonte) - 1];
+      if (resp) return { ok: true, resposta: resp, exemplo: String(j.exemplo || '').trim().slice(0, 300), fonte: f ? { nome: f.nome, url: f.url } : null };
     } catch (e) { console.warn(e.message); }
   }
   return { ok: false, semIa: true };

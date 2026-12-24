@@ -38,10 +38,14 @@ for a in AJ:
             n += 1; x = re.sub(NUM, lambda k: val(k[0]), m[1]).replace('×', '*').replace('÷', '/')
             if abs(eval(x) - float(val(m[2].rstrip('.')))) > 1e-9: raise SystemExit('ERRO ajuda: '+a[0]+': '+m[0])
 print('contas conferidas:', n, 'explicações completas:', completas)
-VS, VP = '0022', '0007'
+VS, VP = '0023', '0008'
 agora = datetime.datetime.now(zoneinfo.ZoneInfo('America/Sao_Paulo'))
 def bloco(d, h, v, xs): return [(d, h, v, t, x) for t, x in xs]
 LOG = bloco(agora.strftime('%d/%m/%Y'), agora.strftime('%H:%M'), VS+'-'+VP, [
+    ('Pedido', 'Pedido: trocar a Wikipédia por fontes mais confiáveis'),
+    ('Site', 'Wikipédia retirada da resposta das dúvidas'),
+    ('Planilha', 'Dúvida pesquisada em 29 sites confiáveis')])
+LOG += bloco('24/12/2026', '18:05', '0022-0007', [
     ('Pedido', 'Pedido: 1ª à 4ª série, aprofundar lições, tirar dúvidas'),
     ('Criado', 'Criadas 80 lições da 1ª à 4ª série'),
     ('Criado', 'Parte aprofundada e desafio em 255 lições'),
@@ -142,7 +146,8 @@ MAN = [
     ('AVISOS', 'Com SIM na coluna Mostrar, o aviso aparece no site em até 5 minutos.'),
     ('Ler e escrever', 'Curso de alfabetização do Nobusão, com 140 lições em sete níveis, figuras e voz.'),
     ('Primeiras séries', 'São 80 lições da 1ª à 4ª. Não contam para a indicação da prova.'),
-    ('Tirar dúvida', 'O aluno pergunta e vê a resposta na hora, pesquisada na internet, sem e-mail.'),
+    ('Tirar dúvida', 'O aluno pergunta e vê a resposta na hora, pesquisada em sites confiáveis, sem e-mail.'),
+    ('TAVILY_KEY', 'Chave da busca das dúvidas, ao lado da GEMINI_KEY. São 1.000 buscas grátis por mês.'),
     ('Preciso de ajuda', 'A mesma busca, dentro de cada pergunta, com desenho e passos quando houver.'),
     ('Quero me aprofundar', 'Botão em cada lição da 5ª em diante. Abre mais conteúdo e um desafio.'),
     ('Teste inicial', 'Quatro perguntas por etapa. Indica a série para começar, sem valer nota.'),
