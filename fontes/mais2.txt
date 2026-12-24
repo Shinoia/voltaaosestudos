@@ -1,0 +1,814 @@
+## 5 por Tipos de frase
+x| A frase pode afirmar, negar, perguntar, exclamar ou mandar.
+x| O ponto e a entonação mostram qual é.
+e| Feche a porta. (ordem) Você fechou a porta? (pergunta) Não fechei. (negação)
+q| "Não tenho pressa." é frase: | negativa | interrogativa | imperativa | A palavra não nega.
+q| "Traga o pão." é: | pedido ou ordem | pergunta | negação | Diz para alguém fazer.
+q| Qual é exclamativa? | Que dia lindo! | O dia está lindo. | O dia está lindo? | Tem emoção e ponto de exclamação.
+q| "Ela chegou cedo." é: | afirmativa | negativa | interrogativa | Informa algo.
+p| O nome da frase que manda, pede ou aconselha é imperativa. Ela aparece em receitas, placas e bulas: agite, misture, não toque.
+p| A mesma frase pode mudar de intenção. "Está frio aqui" pode ser só informação ou um pedido para fechar a janela.
+d| Em "Conserve em local fresco", a frase é: | imperativa | interrogativa | exclamativa | Ela orienta o que fazer.
+## 5 por Substantivo próprio, comum e coletivo
+x| Comum é nome geral: cidade. Próprio é nome só daquele: Recife, com letra maiúscula.
+x| Coletivo é uma palavra no singular que mostra um grupo: cardume, time.
+e| Um cardume é um grupo de peixes.
+q| Qual é próprio? | Bahia | estado | rio | É o nome de um estado só.
+q| O coletivo de peixes é: | cardume | enxame | rebanho | Enxame é de abelhas.
+q| O coletivo de bois é: | rebanho | cardume | alcateia | Também se diz boiada.
+q| Qual está certa? | Moro em Santos. | moro em Santos. | Moro em santos. | Começo de frase e nome próprio pedem maiúscula.
+p| O verbo concorda com o coletivo no singular: "O time venceu", e não "o time venceram".
+p| Há também o concreto, que existe por si, como mesa, e o abstrato, que é sentimento, ação ou qualidade, como saudade.
+d| Qual está certa? | A turma saiu cedo. | A turma saíram cedo. | As turma saiu cedo. | Turma está no singular.
+## 5 por Plural das palavras difíceis
+x| AL, EL, OL e UL trocam o L por IS: animal, animais; papel, papéis.
+x| ÃO pode virar ÕES, ÃES ou ÃOS: limões, pães, mãos.
+e| O balão, os balões. O pão, os pães.
+q| O plural de pão é: | pães | pãos | pões | Pão vira pães.
+q| O plural de anel é: | anéis | anels | aneles | EL vira ÉIS.
+q| O plural de limão é: | limões | limãos | limães | A forma mais comum é ÕES.
+q| O plural de mão é: | mãos | mães | mões | Mães é plural de mãe.
+p| Palavras terminadas em M trocam por NS: homem, homens. Terminadas em R e Z recebem ES: flor, flores; luz, luzes.
+p| Algumas não mudam: o lápis, os lápis; o ônibus, os ônibus. Quem mostra o plural é o artigo.
+d| Qual está certa? | os ônibus | os ônibuses | os ônibu | Ônibus não muda no plural.
+## 5 por Usar o dicionário e entender pelo contexto
+x| Uma palavra pode ter vários sentidos. A frase mostra qual vale.
+x| Antes do dicionário, leia o que vem antes e depois.
+e| Manga da camisa. Manga madura. A palavra é a mesma, o sentido muda.
+q| "Sentei no banco da praça." Banco é: | assento | agência | areia | A praça dá a pista.
+q| "Paguei no banco." Banco é: | agência de dinheiro | assento | barco | Pagar dá a pista.
+q| No dicionário, o verbo comprei aparece como: | comprar | comprei | compra eu | O verbo fica na forma terminada em R.
+q| Contexto é: | o que está em volta da palavra | o título do livro | a letra maiúscula | Ele ajuda a entender.
+p| O dicionário traz abreviaturas: s.m. é substantivo masculino, adj. é adjetivo, v. é verbo.
+p| Partes da palavra ajudam: des e in costumam negar. Desleal é não leal. Infeliz é não feliz.
+d| Imprudente quer dizer: | sem prudência | muito prudente | antes da prudência | IM, aqui, nega.
+## 5 por Notícia, bilhete, receita: cada texto tem um fim
+x| O texto muda conforme o objetivo: informar, pedir, ensinar, divertir, convencer.
+x| Pergunte: para que isto foi escrito?
+e| Receita ensina a fazer. Anúncio quer vender. Notícia informa.
+q| O anúncio quer: | convencer a comprar | ensinar a cozinhar | contar um segredo | A meta é vender.
+q| A notícia quer: | informar | rimar | pedir | Conta um fato.
+q| O manual do fogão quer: | ensinar a usar | divertir | vender carro | Dá instruções.
+q| Piada quer: | fazer rir | cobrar conta | avisar | O fim é divertir.
+p| Esses tipos se chamam gêneros textuais. Carta, e-mail, conto, bula e charge são gêneros.
+p| A linguagem muda junto. Com amigo pode ser informal. Em pedido à prefeitura, use linguagem formal.
+d| Um texto com "agite antes de usar" e "contraindicações" é: | bula | conto | convite | São termos de remédio.
+## 5 mat Múltiplos e divisores
+x| Múltiplos de 3 são os resultados da tabuada do 3: 3, 6, 9, 12.
+x| Divisor é o número que divide sem deixar resto: 4 é divisor de 12.
+e| 12 ÷ 4 = 3, sem resto. Então 12 é múltiplo de 4.
+q| Qual é múltiplo de 5? | 35 | 32 | 41 | 5 × 7 = 35.
+q| Qual é divisor de 18? | 6 | 5 | 4 | 18 ÷ 6 = 3, sem resto.
+q| Qual não é múltiplo de 2? | 27 | 14 | 30 | 27 é ímpar.
+q| Os divisores de 6 são: | 1, 2, 3 e 6 | 2 e 3 só | 6 e 12 | Todos dividem 6 sem resto.
+p| Atalhos: par é divisível por 2. Terminado em 0 ou 5, por 5. Se a soma dos algarismos dá múltiplo de 3, é divisível por 3.
+p| Exemplo: 141. A soma é 1 + 4 + 1 = 6. Seis é múltiplo de 3, então 141 também é.
+d| Qual é divisível por 3? | 234 | 235 | 233 | 2 + 3 + 4 = 9, múltiplo de 3.
+## 5 mat Números primos
+x| Primo só pode ser dividido por 1 e por ele mesmo.
+x| Os primeiros: 2, 3, 5, 7, 11, 13. O 1 não é primo.
+e| 7 só divide por 1 e 7: é primo. 8 divide também por 2 e 4: não é.
+q| Qual é primo? | 13 | 15 | 9 | 13 só divide por 1 e 13.
+q| Qual não é primo? | 21 | 11 | 7 | 21 = 3 × 7.
+q| O único primo par é: | 2 | 4 | 6 | Os outros pares dividem por 2.
+q| O 1 é primo? | Não | Sim | Só às vezes | Ele tem um divisor só.
+p| Todo número maior que 1 é primo ou é uma multiplicação de primos. 30 = 2 × 3 × 5.
+p| Isso se chama fatorar. Divida pelo menor primo até chegar em 1.
+d| A fatoração de 12 é: | 2 × 2 × 3 | 3 × 4 | 2 × 6 | Só entram primos: 2 × 2 × 3 = 12.
+## 5 mat MMC: quando as coisas se encontram
+x| MMC é o menor múltiplo comum, o primeiro número que aparece nas duas tabuadas.
+x| Serve para saber quando dois eventos acontecem juntos de novo.
+e| Um remédio de 4 em 4 horas e outro de 6 em 6. Múltiplos: 4, 8, 12 e 6, 12. Juntos a cada 12 horas.
+q| O MMC de 2 e 3 é: | 6 | 5 | 1 | 6 está nas duas tabuadas.
+q| O MMC de 5 e 10 é: | 10 | 50 | 5 | 10 já é múltiplo de 5.
+q| Um ônibus sai a cada 10 min, outro a cada 15. Saem juntos a cada: | 30 min | 25 min | 150 min | 30 é o menor múltiplo comum.
+q| O MMC de 4 e 6 é: | 12 | 24 | 10 | 12 aparece antes de 24.
+p| O MMC é usado para somar frações com denominadores diferentes.
+p| Exemplo: 1/2 + 1/3. O MMC é 6. Fica 3/6 + 2/6, que dá 5/6.
+d| 1/4 + 1/6 é: | 5/12 | 2/10 | 1/12 | O MMC é 12: 3/12 + 2/12 dá 5/12.
+## 5 mat Somar e subtrair frações
+x| Com o mesmo número embaixo, some só os de cima.
+x| Com números diferentes embaixo, deixe iguais primeiro.
+e| 1/5 + 2/5 dá 3/5. E 1/2 + 1/4 vira 2/4 + 1/4, que dá 3/4.
+q| 2/7 + 3/7 é: | 5/7 | 5/14 | 6/7 | Soma só em cima.
+q| 4/5 - 1/5 é: | 3/5 | 3/10 | 5/5 | 4 - 1 = 3.
+q| 1/2 + 1/4 é: | 3/4 | 2/6 | 1/6 | 1/2 é 2/4.
+q| Comi 3/8 da pizza. Sobrou: | 5/8 | 3/8 | 8/5 | 8 - 3 = 5.
+p| Para multiplicar frações, multiplique em cima e embaixo: 1/2 de 1/3 dá 1/6.
+p| Simplificar é dividir em cima e embaixo pelo mesmo número: 6/8 vira 3/4.
+d| Metade de 3/4 é: | 3/8 | 3/2 | 6/4 | 1/2 vezes 3/4: 3 em cima e 8 embaixo.
+## 5 mat Multiplicar e dividir com vírgula
+x| Multiplique sem olhar a vírgula. Depois conte as casas e coloque a vírgula.
+x| Confira se o resultado faz sentido.
+e| 2,5 × 3. 25 × 3 = 75. Uma casa: 7,5.
+q| 1,5 × 4 é: | 6 | 60 | 5,5 | 1,5 × 4 = 6.
+q| 0,5 × 8 é: | 4 | 40 | 0,4 | Metade de 8 é 4.
+q| Carne a R$ 30 o quilo. 1,5 kg custa: | R$ 45 | R$ 35 | R$ 31,50 | 30 × 1,5 = 45.
+q| R$ 7,50 divididos por 3 dá: | R$ 2,50 | R$ 3,50 | R$ 2,05 | 7,5 ÷ 3 = 2,5.
+p| Multiplicar por número menor que 1 diminui: 10 × 0,2 = 2. Isso surpreende, mas está certo.
+p| Para dividir por 0,5, pense quantas metades cabem: 3 ÷ 0,5 = 6.
+d| Quantos copos de 0,25 L enchem 2 L? | 8 | 4 | 5 | 2 ÷ 0,25 = 8.
+## 5 mat Sólidos: cubo, caixa e cilindro
+x| Figura plana tem comprimento e largura. Sólido tem também altura.
+x| Dado é cubo. Caixa de sapato é bloco. Lata é cilindro. Bola é esfera.
+e| O cubo tem 6 faces, 8 cantos e 12 arestas.
+q| Quantas faces tem o cubo? | 6 | 8 | 12 | São 6 quadrados.
+q| A lata de óleo redonda é: | cilindro | cubo | esfera | Tem duas bases redondas.
+q| A bola é: | esfera | cone | círculo | Círculo é figura plana.
+q| A casquinha de sorvete lembra: | cone | cubo | cilindro | Tem ponta e base redonda.
+p| O volume da caixa é comprimento vezes largura vezes altura. 3 × 2 × 4 = 24 cubinhos.
+p| Uma caixa de 1 metro em cada lado guarda 1.000 litros.
+d| Caixa-d'água de 2 m por 1 m por 1 m guarda: | 2.000 litros | 200 litros | 4.000 litros | 2 × 1 × 1 = 2 metros cúbicos.
+## 5 cie O ar e a atmosfera
+x| O ar é uma mistura: cerca de 78% de nitrogênio, 21% de oxigênio e um pouco de outros gases.
+x| A atmosfera é a camada de ar em volta da Terra. Ela protege e segura calor.
+e| Em montanha muito alta o ar é mais fino e cansa mais.
+q| Qual gás existe em maior quantidade no ar? | Nitrogênio | Oxigênio | Gás carbônico | São cerca de 78%.
+q| O fogo precisa de: | oxigênio | nitrogênio | fumaça | Sem oxigênio, apaga.
+q| A atmosfera: | protege a Terra | é feita de rocha | só existe de dia | Barra parte dos raios do Sol.
+q| Na montanha alta há: | menos ar | mais ar | só água | O ar é rarefeito.
+p| A camada de ozônio filtra parte dos raios ultravioleta, que podem causar câncer de pele.
+p| O ar faz pressão. É ela que segura o suco no canudo quando você puxa.
+d| Vela coberta por um copo apaga porque: | falta oxigênio | falta luz | o vidro é frio | O fogo gasta o oxigênio de dentro.
+## 5 cie Solo, rochas e erosão
+x| Rochas se quebram aos poucos com chuva, vento e calor. Desse pó, misturado a restos vivos, nasce o solo.
+x| Sem plantas, a chuva leva a terra embora. É a erosão.
+e| Morro sem mata pode deslizar em chuva forte.
+q| O solo se forma de: | rochas e restos vivos | só água | plástico | O processo leva muitos anos.
+q| O que segura a terra do morro? | As raízes | O lixo | O asfalto da rua | As raízes prendem o solo.
+q| Erosão é: | perda de solo | tipo de planta | chuva fraca | Água e vento levam a terra.
+q| Rachadura na parede e porta que emperra, em morro com chuva, são: | sinais de risco | normais | enfeites | Saia e ligue 199, Defesa Civil.
+p| Há três tipos de rocha: magmática, do magma que esfriou; sedimentar, de camadas de pedacinhos; e metamórfica, mudada por calor e pressão.
+p| O mármore era calcário antes de sofrer calor e pressão. Por isso é metamórfica.
+d| O granito nasceu do magma que esfriou. Ele é rocha: | magmática | sedimentar | metamórfica | Magma dá rocha magmática.
+## 5 cie Saneamento e doenças da água
+x| Água suja pode trazer diarreia, hepatite A e verminose.
+x| Tratamento, esgoto e mãos limpas evitam muitas doenças.
+e| Sem água tratada, ferva por alguns minutos ou use hipoclorito como o posto ensina.
+q| Qual doença a água suja pode causar? | Hepatite A | Diabetes | Catarata | Ela passa por água e alimento contaminados.
+q| Saneamento inclui: | água, esgoto e lixo | só asfalto | só escola | É o conjunto de cuidados.
+q| Antes de comer salada crua, eu: | lavo e desinfeto | só sacudo | esquento no sol | Remove micróbios e ovos de verme.
+q| Na diarreia, o maior perigo é: | perder água | engordar | dormir demais | A desidratação é grave.
+p| Na estação, a água passa por etapas: a sujeira gruda e afunda, é filtrada, e o cloro mata micróbios.
+p| Leptospirose vem da urina do rato na água de enchente. Febre e dor na perna depois de enchente pedem médico.
+d| O cloro na água serve para: | matar micróbios | dar cor | tirar areia grande | É a desinfecção.
+## 5 his Mesopotâmia e a escrita
+x| Entre os rios Tigre e Eufrates, no atual Iraque, surgiram cidades há mais de 5 mil anos.
+x| Ali apareceu uma das primeiras escritas, feita em placas de barro.
+e| Usavam a escrita para anotar grãos, animais e dívidas.
+q| Entre quais rios ficava? | Tigre e Eufrates | Nilo e Congo | Tietê e Paraná | Mesopotâmia quer dizer entre rios.
+q| Onde escreviam? | Em placas de barro | Em papel | No celular | O barro endurecia.
+q| No começo a escrita servia para: | anotar bens e contas | escrever novelas | votar | Era controle.
+q| Por que cidades nasciam perto de rios? | Água e plantação | Praia | Neve | O rio dava água e terra fértil.
+p| O Código de Hamurabi foi um conjunto antigo de leis escritas. A pena mudava conforme a posição social.
+p| A escrita marca, para muitos livros, o começo da História. Mas povos sem escrita também têm história.
+d| No Código de Hamurabi, as penas eram: | diferentes por posição social | iguais para todos | inexistentes | Não havia igualdade.
+## 5 his Democracia em Atenas e República em Roma
+x| Em Atenas, na Grécia, cidadãos votavam nas decisões. Mulheres, estrangeiros e escravizados ficavam de fora.
+x| Roma foi república, com senado, e depois império, com imperador.
+e| Democracia quer dizer poder do povo.
+q| Democracia nasceu em: | Atenas | Roma | Cairo | Na Grécia antiga.
+q| Quem não votava em Atenas? | Mulheres e escravizados | Homens cidadãos | Todos votavam | O povo era só uma parte.
+q| Quem mandava no Império Romano? | O imperador | O prefeito | O faraó | Faraó era do Egito.
+q| Hoje, no Brasil, o voto é de: | homens e mulheres | só homens | só ricos | O direito é amplo.
+p| Em Atenas a democracia era direta: o cidadão decidia na praça. A nossa é representativa: elegemos quem decide.
+p| Do latim de Roma vieram o português, o espanhol, o francês, o italiano e o romeno.
+d| No Brasil elegemos deputados. Isso é democracia: | representativa | direta | sem voto | Eles nos representam.
+## 5 geo Latitude, longitude e fusos
+x| Linhas imaginárias ajudam a localizar qualquer lugar. A Linha do Equador divide norte e sul.
+x| Como a Terra gira, a hora muda de um lugar para outro. São os fusos horários.
+e| Quando é meio-dia em Brasília, são 11h em Manaus.
+q| O Equador separa: | norte e sul | dia e ano | mar e terra | São os dois hemisférios.
+q| Por que a hora muda? | A Terra gira | A Lua cresce | O mar sobe | Cada lugar vê o Sol em um momento.
+q| Se em Brasília são 15h, em Manaus são: | 14h | 16h | 15h | É uma hora a menos.
+q| O GPS mostra: | a localização | a temperatura do corpo | o preço | Usa latitude e longitude.
+p| Latitude mede a distância do Equador. Longitude mede a distância de Greenwich, na Inglaterra.
+p| A Terra gira 360 graus em 24 horas. 360 ÷ 24 = 15: cada fuso tem 15 graus.
+d| Dois lugares com 45 graus de diferença têm: | 3 horas de diferença | 45 horas | 1 hora | 45 ÷ 15 = 3.
+## 5 geo Bacias e águas do Brasil
+x| Bacia é a área em que toda a água escorre para um rio principal.
+x| O Brasil tem grandes bacias: Amazônica, do São Francisco, do Paraná.
+e| O São Francisco nasce em Minas e segue para o Nordeste.
+q| Qual a maior bacia do Brasil? | Amazônica | Do Tietê | Do Ipiranga | É a maior do mundo.
+q| O São Francisco nasce em: | Minas Gerais | Ceará | Amazonas | Na Serra da Canastra.
+q| Onde o rio começa? | Na nascente | Na foz | Na represa | Foz é onde termina.
+q| Rio pequeno que deságua em um maior é: | afluente | oceano | lagoa | Ele alimenta o rio principal.
+p| Existe água embaixo da terra, em aquíferos. O Guarani fica sob parte do Brasil, Argentina, Paraguai e Uruguai.
+p| Grande parte da energia elétrica do Brasil vem de usinas em rios. Seca forte pode encarecer a conta.
+d| Lixo jogado em um afluente: | chega ao rio principal | fica parado sempre | some | As águas da bacia são ligadas.
+## 5 ing Dias da semana e meses
+x| Dias: Monday segunda, Tuesday terça, Wednesday quarta, Thursday quinta, Friday sexta, Saturday sábado, Sunday domingo.
+x| Em inglês, dias e meses começam com letra maiúscula.
+e| Today is Friday. Hoje é sexta.
+q| Sunday é: | domingo | segunda | sábado | Sun é sol.
+q| Segunda-feira é: | Monday | Friday | Sunday | Monday é segunda.
+q| Today is Saturday quer dizer: | Hoje é sábado | Ontem foi sábado | Hoje é domingo | Today é hoje.
+q| Como se escreve certo? | Friday | friday | FriDay | Só a primeira letra é maiúscula.
+p| Meses parecidos com o português: March março, April abril, August agosto, December dezembro. Cuidado: January é janeiro e July é julho.
+p| Datas nos Estados Unidos: primeiro o mês. 05/10 lá é 10 de maio.
+d| Nos Estados Unidos, 12/25 é: | 25 de dezembro | 12 de janeiro | data errada | O mês vem primeiro.
+## 6 por Advérbio: quando, onde e como
+x| Advérbio muda o sentido do verbo: falou alto, chegou cedo, mora longe.
+x| Muitos terminam em mente: calmamente.
+e| Ela sempre anda devagar.
+q| Em "Ele chegou tarde", o advérbio é: | tarde | ele | chegou | Diz quando chegou.
+q| "Rapidamente" indica: | modo | lugar | pessoa | Diz como.
+q| Qual é de lugar? | aqui | ontem | bem | Aqui diz onde.
+q| Em "Talvez eu vá", talvez indica: | dúvida | certeza | lugar | Não há certeza.
+p| Advérbio não muda no feminino nem no plural: "elas estão meio cansadas", e não "meia cansadas".
+p| Ele também pode mudar um adjetivo ou outro advérbio: muito bonito, bem cedo.
+d| Qual está certa? | Ela está meio cansada | Ela está meia cansada | Ela está meios cansada | Meio, com sentido de um pouco, não muda.
+## 6 por Preposição: palavras que ligam
+x| Preposições ligam palavras: de, em, para, com, sem, por, até.
+x| Trocar uma muda o sentido: café com açúcar, café sem açúcar.
+e| Fui de ônibus até a casa de Rita.
+q| Complete: Moro ___ Recife. | em | de | com | Em indica o lugar.
+q| Complete: Voltei ___ ônibus. | de | até | sem | De indica o meio.
+q| "Copo de vidro." De indica: | material | dono | lugar | É do que o copo é feito.
+q| "Livro de Ana." De indica: | dono | material | tempo | O livro pertence a Ana.
+p| Preposição junta com artigo: de + o dá do; em + a dá na; por + o dá pelo.
+p| Em texto formal diga "vou ao mercado", e não "vou no mercado". O verbo ir pede a.
+d| Em texto formal: | Vou ao médico | Vou no médico | Vou o médico | Ir pede a preposição a.
+## 6 por Discurso direto e indireto
+x| No direto, a pessoa fala com suas palavras. No indireto, alguém conta o que ela disse.
+x| Ao contar, o verbo e a pessoa mudam.
+e| Ana disse: — Estou cansada. Ana disse que estava cansada.
+q| Qual é direto? | Ele disse: — Já volto. | Ele disse que já voltava. | Ele voltou. | Traz a fala.
+q| "Rui disse: — Tenho fome." vira: | Rui disse que tinha fome | Rui disse que tenho fome | Rui tenho fome | Tenho vira tinha.
+q| O indireto costuma usar: | que | travessão | aspas sempre | Disse que, falou que.
+q| Notícia usa aspas para: | copiar a fala exata | enfeitar | terminar o texto | Mostra as palavras da pessoa.
+p| Palavras de tempo também mudam: hoje vira naquele dia, amanhã vira no dia seguinte.
+p| Verbos como afirmou, negou e confessou mostram a opinião de quem conta.
+d| "Ela disse: — Viajo amanhã." vira: ela disse que | viajaria no dia seguinte | viajo amanhã | viajou ontem | O tempo e o dia mudam.
+## 6 por Prefixo e sufixo: partes da palavra
+x| Prefixo vem antes: refazer, infeliz. Sufixo vem depois: feliz, felicidade.
+x| Conhecendo as partes, você descobre palavras novas.
+e| RE quer dizer de novo: reler é ler de novo.
+q| Desfazer quer dizer: | o contrário de fazer | fazer de novo | fazer bem | DES mostra o contrário.
+q| Pré-natal é: | antes do nascimento | depois do nascimento | sem nascimento | PRÉ é antes.
+q| Jardineiro: EIRO indica: | profissão | tamanho | negação | Como padeiro.
+q| Reabrir é: | abrir de novo | não abrir | abrir antes | RE é de novo.
+p| Outros prefixos: anti contra, sub embaixo, super acima. Antivírus age contra vírus.
+p| Juntar duas palavras também cria outra: guarda-chuva, girassol, planalto.
+d| Subsolo é a parte: | embaixo do solo | acima do solo | sem solo | SUB é embaixo.
+## 6 por Crônica: ler nas entrelinhas
+x| Crônica é texto curto sobre o dia a dia, com humor ou reflexão.
+x| Nem tudo está escrito. Às vezes o autor deixa pistas.
+e| "Ele olhou o relógio pela décima vez." Não está escrito, mas ele está ansioso.
+q| "Ela pôs casaco, gorro e luva." Dá para entender que: | fazia frio | fazia calor | era festa | As roupas são a pista.
+q| Crônica fala, em geral: | do dia a dia | só de reis | de receita | Assunto comum.
+q| "Saiu batendo a porta." A pessoa estava: | irritada | com sono | feliz | O gesto mostra.
+q| Ler nas entrelinhas é: | entender o que não foi dito | ler rápido | ler letra pequena | Usa pistas do texto.
+p| Em prova, "infere-se" quer dizer dá para concluir pelas pistas. A resposta precisa ter apoio no texto.
+p| Ironia é dizer o contrário do que se pensa: "Que pontual!", para quem chegou uma hora atrasado.
+d| Choveu no passeio e ela disse: "Que dia ótimo!". Isso é: | ironia | elogio | receita | O sentido é o contrário.
+## 6 mat Somar e tirar números negativos
+x| Pense em dinheiro: positivo é ter, negativo é dever.
+x| Sinais iguais, some. Sinais diferentes, tire o menor do maior e use o sinal do maior.
+e| Devo 5 e pago 3: -5 + 3 = -2. Ainda devo 2.
+q| -4 + 10 é: | 6 | -6 | 14 | -4 + 10 = 6.
+q| -3 - 5 é: | -8 | 8 | 2 | Duas dívidas se somam.
+q| Fazia -2 graus e subiu 7. Ficou: | 5 graus | 9 graus | -9 graus | -2 + 7 = 5.
+q| 6 - 9 é: | -3 | 3 | 15 | 6 - 9 = -3.
+p| Tirar uma dívida é ganhar: 5 - (-2) dá 7. Menos com menos vira mais.
+p| Na multiplicação, sinais iguais dão positivo. Sinais diferentes dão negativo.
+d| O resultado de (-3) vezes (-4) é: | 12 | -12 | -7 | Sinais iguais, resultado positivo.
+## 6 mat Desconto e aumento
+x| No desconto, calcule a parte e tire. No aumento, calcule a parte e some.
+x| 20% é duas vezes 10%.
+e| Tênis de R$ 150 com 20%: 10% é 15, 20% é 30. 150 - 30 = 120.
+q| R$ 80 com 25% de desconto: | R$ 60 | R$ 55 | R$ 20 | 25% de 80 é 20, e 80 - 20 = 60.
+q| Salário de R$ 2.000 com aumento de 5%: | R$ 2.100 | R$ 2.005 | R$ 2.500 | 5% de 2.000 é 100, e 2000 + 100 = 2100.
+q| 30% de 200 é: | 60 | 30 | 170 | 3 × 20 = 60.
+q| Conta de R$ 100 com multa de 2%: | R$ 102 | R$ 120 | R$ 98 | 100 + 2 = 102.
+p| Atalho: com 20% de desconto você paga 80%. 150 × 0,8 = 120.
+p| Aumentar 10% e depois tirar 10% não volta ao mesmo. 100 vira 110, e 10% de 110 é 11: fica 99.
+d| R$ 200 sobe 50% e depois cai 50%. Fica: | R$ 150 | R$ 200 | R$ 100 | 200 vai a 300, e metade de 300 é 150.
+## 6 mat Problemas com equação
+x| Chame de x o que você não sabe. Escreva a frase como conta e resolva.
+x| Faça a conta contrária para deixar x sozinho.
+e| O dobro de um número mais 3 é 15. 2x + 3 = 15. Tire 3: 2x = 12. Divida por 2: x = 6.
+q| Um número mais 8 dá 20. O número é: | 12 | 28 | 10 | 20 - 8 = 12.
+q| O triplo de um número é 27. É: | 9 | 24 | 81 | 27 ÷ 3 = 9.
+q| Metade de um número é 7. É: | 14 | 3,5 | 9 | 7 × 2 = 14.
+q| 2x + 4 = 10. x é: | 3 | 7 | 5 | 10 - 4 = 6 e 6 ÷ 2 = 3.
+p| Confira trocando x pelo valor. Se 2x + 4 = 10 e x é 3: 2 × 3 = 6 e 6 + 4 = 10. Certo.
+p| Números seguidos podem ser x, x + 1 e x + 2. Se a soma é 33, então 3x + 3 = 33 e x é 10.
+d| Pai e filho têm juntos 50 anos. O pai tem 30 a mais. O filho tem: | 10 | 20 | 15 | 50 - 30 = 20 e 20 ÷ 2 = 10.
+## 6 mat Área e volume das coisas de casa
+x| Área diz quanto piso cobre o chão: comprimento vezes largura. A medida é metro quadrado.
+x| Volume diz quanto cabe: multiplica também pela altura.
+e| Sala de 4 m por 3 m: 4 × 3 = 12 metros quadrados.
+q| Quarto de 3 m por 3 m tem: | 9 m² | 6 m² | 12 m² | 3 × 3 = 9.
+q| Piso para 20 m², caixa cobre 2 m². Quantas caixas? | 10 | 40 | 18 | 20 ÷ 2 = 10.
+q| Parede de 5 m por 3 m tem: | 15 m² | 8 m² | 16 m² | 5 × 3 = 15.
+q| Caixa de 2 m por 2 m por 1 m tem: | 4 m³ | 5 m³ | 8 m³ | 2 × 2 × 1 = 4.
+p| Compre 10% a mais de piso por causa dos cortes. Para 20 m², compre 22 m².
+p| Dobrar os lados do quadrado não dobra a área: ela fica 4 vezes maior. 2 × 2 = 4 e 4 × 4 = 16.
+d| Tinta rende 10 m² por litro. Parede de 5 m por 4 m com 2 demãos pede: | 4 litros | 2 litros | 20 litros | 5 × 4 = 20, duas vezes dá 40, e 40 ÷ 10 = 4.
+## 6 mat Média, moda e mediana
+x| Média: some e divida. Moda: o que mais aparece. Mediana: o do meio, com os números em ordem.
+x| Cada uma mostra um lado dos dados.
+e| Idades 60, 62, 62, 70, 71. Moda 62. Mediana 62. A soma é 325, e 325 ÷ 5 = 65.
+q| Moda de 3, 5, 5, 9 é: | 5 | 3 | 9 | O 5 aparece mais.
+q| Mediana de 2, 4, 10 é: | 4 | 2 | 10 | É o do meio.
+q| Média de 6, 8 e 10 é: | 8 | 24 | 10 | 6 + 8 + 10 = 24 e 24 ÷ 3 = 8.
+q| Para achar a mediana, primeiro: | ponho em ordem | somo | multiplico | Depois pego o do meio.
+p| Com quantidade par, a mediana é a média dos dois do meio. Em 2, 4, 6, 10 é 5.
+p| Um valor muito alto puxa a média. Por isso, em salários, a mediana engana menos.
+d| Salários: 1.500, 1.500, 1.600 e 20.000. O que mostra melhor o comum? | A mediana | A média | O maior | O valor alto puxa a média.
+## 6 mat Plano: localizar pontos
+x| Dois números marcam um ponto: o primeiro anda para o lado, o segundo para cima.
+x| O começo é o ponto (0, 0).
+e| (3, 2): 3 para a direita e 2 para cima.
+q| No ponto (4, 1), quanto ando para o lado? | 4 | 1 | 5 | O primeiro número é o do lado.
+q| Como se chama (0, 0)? | origem | fim | raio | Tudo começa ali.
+q| (2, 5) e (5, 2) são o mesmo ponto? | Não | Sim | Só no mapa | A ordem importa.
+q| Quem fica mais alto? | (1, 6) | (6, 1) | (3, 3) | O segundo número é a altura.
+p| Número negativo no primeiro lugar anda para a esquerda. No segundo, para baixo.
+p| Batalha naval, planilha e mapa de rua usam a mesma ideia: coluna e linha.
+d| De (1, 1) andei 3 para a direita e 2 para cima. Cheguei em: | (4, 3) | (3, 4) | (3, 2) | 1 + 3 = 4 e 1 + 2 = 3.
+## 6 cie Plantas: raiz, folha, flor e fruto
+x| Raiz puxa água, caule leva, folha faz alimento, flor vira fruto, fruto guarda a semente.
+x| Na fotossíntese a folha usa luz, água e gás carbônico. Solta oxigênio.
+e| O tomate é fruto: tem semente dentro.
+q| Quem faz o alimento da planta? | A folha | A raiz | A semente | É onde ocorre a fotossíntese.
+q| Qual gás a fotossíntese solta? | Oxigênio | Gás carbônico | Fumaça | O gás carbônico é usado.
+q| Cenoura é: | raiz | folha | flor | Cresce embaixo da terra.
+q| O fruto protege: | a semente | a raiz | o caule | Ajuda a espalhar a semente.
+p| A planta também respira, de dia e de noite. Dormir com um vaso no quarto não faz mal.
+p| O pólen vai de flor em flor por abelha, vento ou beija-flor. Depois, o ovário da flor vira fruto.
+d| Sem luz por muito tempo, a planta: | não faz alimento | cresce melhor | vira raiz | Falta energia para a fotossíntese.
+## 6 cie Insetos, aranhas e escorpiões
+x| Inseto tem 6 patas. Aranha e escorpião têm 8.
+x| Picada de escorpião ou cobra: lave com água e sabão, não amarre, não corte, não chupe. Vá logo ao hospital.
+e| Bata os sapatos antes de calçar e tampe os ralos.
+q| Quantas patas tem o inseto? | 6 | 8 | 4 | Aranha tem 8.
+q| Aranha é inseto? | Não | Sim | Só a pequena | Ela é aracnídeo.
+q| Picada de cobra. Devo: | ir ao hospital | amarrar a perna | cortar o local | Amarrar e cortar pioram.
+q| O que atrai escorpião? | Baratas e entulho | Luz do Sol | Casa vazia e limpa | Ele come baratas.
+p| O tratamento de picada grave é o soro, que combate o veneno. Ele é gratuito no SUS.
+p| Vacina ensina o corpo a se defender antes. Soro já traz a defesa pronta.
+d| Depois da picada de cobra, o que age contra o veneno é: | o soro | a vacina da gripe | o álcool | O soro traz anticorpos prontos.
+## 6 cie Pressão, glicose e coração
+x| Pressão alta e diabetes podem não dar sinal. Só medindo se descobre.
+x| Menos sal e açúcar, movimento e remédio certo ajudam a controlar.
+e| O posto de saúde mede a pressão e a glicose de graça.
+q| Pressão alta sempre dá sintoma? | Não | Sim | Só à noite | Por isso é preciso medir.
+q| O diabetes está ligado a: | açúcar no sangue | falta de sono | cor da pele | A glicose fica alta.
+q| O que ajuda a controlar a pressão? | Menos sal | Mais sal | Parar o remédio | Sal demais aumenta a pressão.
+q| Dor forte no peito com suor e falta de ar: | ligar 192 | esperar amanhã | tomar café | Pode ser infarto.
+p| Sinais de AVC: boca torta, braço fraco, fala enrolada. Ligue 192 na hora. O tempo conta.
+p| A pressão vem em dois números, como 12 por 8. O maior é quando o coração bombeia, o menor é quando descansa.
+d| Boca torta e braço fraco de repente podem ser: | AVC | gripe | cansaço | É emergência: 192.
+## 6 his O ouro e a Inconfidência Mineira
+x| No século 18, muito ouro saiu de Minas Gerais. Portugal cobrava um imposto pesado, o quinto.
+x| Um grupo planejou a revolta em 1789. Foi descoberto. Tiradentes foi morto em 21 de abril de 1792.
+e| O quinto era 1 parte de cada 5 do ouro.
+q| Onde ficavam as minas mais famosas? | Minas Gerais | Paraná | Ceará | O nome já conta.
+q| O quinto era: | imposto | festa | moeda | Ia para Portugal.
+q| Quem foi morto pela Inconfidência? | Tiradentes | Cabral | Zumbi | Em 21 de abril de 1792.
+q| Um quinto é igual a: | 20% | 5% | 50% | 100 ÷ 5 = 20.
+p| Em 1798, na Bahia, houve a Conjuração Baiana, com alfaiates, soldados e negros. Ela pedia também o fim da escravidão.
+p| Tiradentes virou herói depois da República, em 1889, quando o novo governo buscava símbolos.
+d| Uma diferença da Conjuração Baiana é que ela: | queria o fim da escravidão | defendia o rei | aconteceu em 1500 | Teve participação popular.
+## 6 his A África antes dos europeus
+x| Antes dos navios, a África já tinha reinos, cidades e comércio: Mali, Gana, Congo, Benim.
+x| O continente é enorme e diverso, com muitos povos e línguas.
+e| Tombuctu, no Mali, tinha bibliotecas e escolas.
+q| A África antiga tinha: | reinos e cidades | só deserto | um povo só | Havia muita diversidade.
+q| Tombuctu ficou famosa por: | estudo e comércio | neve | petróleo | Era centro de saber.
+q| A África é: | continente | país | cidade | Tem mais de 50 países.
+q| O Mali enriqueceu com: | ouro e sal | café | carros | O comércio cruzava o Saara.
+p| Mansa Musa, rei do Mali no século 14, viajou a Meca com tanto ouro que ficou famoso em outros continentes.
+p| Os griôs guardam a história pela fala, de geração em geração. A tradição oral também é fonte histórica.
+d| O griô é importante porque: | guarda a memória pela fala | vende ouro | faz mapas de papel | É o contador da história do povo.
+## 6 geo Cidades: crescimento e problemas
+x| Até a metade do século 20, a maioria dos brasileiros vivia no campo. Hoje mais de 8 em cada 10 vivem em cidades.
+x| A cidade cresceu rápido, faltou moradia, transporte e saneamento.
+e| Sem moradia barata perto do trabalho, muita gente foi para a periferia.
+q| A maioria dos brasileiros vive: | em cidades | no campo | em ilhas | São mais de 80%.
+q| Sair do campo para a cidade se chama: | êxodo rural | turismo | exportação | Êxodo é saída em massa.
+q| Crescimento sem plano gera: | falta de serviços | sobra de casas | menos trânsito | O serviço não acompanha.
+q| Periferia é, em geral: | a parte longe do centro | o centro | o campo | Fica nas bordas.
+p| Metrópole é a cidade grande que influencia as vizinhas. Quando as cidades se juntam sem espaço entre elas, é conurbação.
+p| Asfalto e concreto seguram calor. O centro fica mais quente: é a ilha de calor. Árvore ajuda a diminuir.
+d| Para diminuir a ilha de calor, a cidade pode: | plantar árvores | cobrir tudo de asfalto | tirar praças | Sombra e água das folhas refrescam.
+## 6 geo Agricultura e terra
+x| Há grandes fazendas, que vendem muito para fora, e pequenas, que abastecem boa parte da feira.
+x| O Brasil exporta soja, café, carne, açúcar e outros produtos.
+e| Agricultura familiar planta feijão, mandioca, verdura e outros alimentos.
+q| Exportar é: | vender para outro país | comprar de fora | plantar | Importar é comprar.
+q| Qual o Brasil exporta muito? | Soja | Neve | Trigo da Rússia | É um dos maiores produtores.
+q| Agricultura familiar é feita: | pela família | só por robôs | em prédio | O trabalho é da família.
+q| Agrotóxico usado errado: | contamina água e pessoas | melhora a água | não tem risco | Pede equipamento e orientação.
+p| Monocultura é plantar uma coisa só em grande área. Produz muito, mas cansa o solo e atrai pragas.
+p| Rodízio de plantas e adubo natural ajudam a recuperar a terra. O feijão devolve nitrogênio ao solo.
+d| Alternar milho e feijão na mesma terra: | ajuda o solo | estraga o solo | não muda nada | O feijão repõe nitrogênio.
+## 6 ing Horas e perguntas de tempo
+x| What time is it? quer dizer que horas são? Resposta: It is seven o'clock.
+x| Half past é e meia: half past two, duas e meia.
+e| It is ten thirty. São dez e meia.
+q| What time is it? pergunta: | as horas | o nome | a idade | Time, aqui, é hora.
+q| It is five o'clock é: | são cinco horas | são quinze horas | são cinco e meia | O'clock é hora certa.
+q| Half past three é: | três e meia | três horas | duas e meia | Half é metade.
+q| When quer dizer: | quando | onde | quem | Where é onde.
+p| AM é da meia-noite ao meio-dia. PM é do meio-dia à meia-noite. 3 PM é 15h.
+p| At é usado com horas, on com dias, in com meses: at 9, on Monday, in May.
+d| The store opens at 8 AM. A loja abre às: | 8 da manhã | 8 da noite | meio-dia | AM é antes do meio-dia.
+## 7 por Verbos irregulares
+x| Alguns verbos mudam muito: ir, ser, ter, fazer, pôr, vir, ver.
+x| Eu fiz, ele fez. Eu tive, ele teve. Eu vim, ele veio.
+e| Quando eu puder, vou. Se eu tivesse tempo, iria.
+q| Ontem eu ___ o bolo. | fiz | fazi | fez | Eu fiz, ele fez.
+q| Se eu ___ dinheiro, compraria. | tivesse | tinha | ter | É uma condição.
+q| Ele ___ aqui ontem. | veio | vim | vinhou | Ele veio, eu vim.
+q| Quando você ___ a Ana, avise. | vir | ver | viu | De ver, o futuro é quando você vir.
+p| "Quando eu vir" é do verbo ver. "Quando eu vier" é do verbo vir. Confunde até quem estudou muito.
+p| Ter ganha acento no plural: ele tem, eles têm. O mesmo com vir: ele vem, eles vêm.
+d| Qual está certa? | Quando ele vier, conversamos | Quando ele vir aqui, conversamos | Quando ele vem, conversaremos ontem | Vier é do verbo vir.
+## 7 por Há ou a, onde ou aonde
+x| Há mostra tempo passado: há dois anos. A mostra futuro ou distância: daqui a dois dias.
+x| Onde é o lugar em que se está. Aonde é o lugar para o qual se vai.
+e| Moro aqui há dez anos. Volto daqui a uma hora.
+q| Parei de estudar ___ 30 anos. | há | a | à | Tempo que já passou.
+q| Volto daqui ___ pouco. | a | há | ah | Tempo futuro.
+q| ___ você mora? | Onde | Aonde | Adonde | Morar não tem movimento.
+q| ___ você vai? | Aonde | Onde está | Donde | Ir pede a.
+p| Teste do há: troque por faz. "Faz dez anos" dá certo, então é há.
+p| "Há dez anos atrás" repete a ideia. Use "há dez anos" ou "dez anos atrás".
+d| Qual está certa? | Estudei há muitos anos | Estudei há muitos anos atrás | Estudei a muitos anos | Há já indica passado.
+## 7 por Artigo de opinião
+x| O autor defende uma ideia, a tese, e dá razões, os argumentos.
+x| Procure a tese no começo e a conclusão no fim.
+e| Tese: a cidade precisa de mais ônibus. Argumento: quem mora longe perde horas.
+q| Tese é: | a ideia defendida | o título | a data | É a posição do autor.
+q| Argumento é: | a razão | a rima | o personagem | Sustenta a tese.
+q| Qual frase é opinião? | O parque devia abrir cedo | O parque abre às 8h | O parque tem lago | Devia mostra opinião.
+q| Um bom argumento usa: | dados e exemplos | xingamento | só grito | Convence com razões.
+p| Contra-argumento é responder à opinião contrária: "dizem que custa caro, mas o gasto com saúde diminui".
+p| Desconfie de generalização: "todo jovem é assim". Um caso não prova a regra.
+d| "Ninguém gosta de ler, pois meu primo não gosta." O erro é: | generalizar | usar dados | citar lei | Um caso não vale para todos.
+## 7 por Conto e tipos de narrador
+x| Conto é história curta, com poucos personagens e um conflito.
+x| Narrador é quem conta. Se participa, diz eu. Se está de fora, diz ele ou ela.
+e| Entrei na sala escura. (participa) Ela entrou na sala escura. (de fora)
+q| "Abri a carta com medo." O narrador: | participa | está de fora | não existe | Fala em eu.
+q| Narrador e autor são o mesmo? | Não | Sim, sempre | Só no conto | O autor inventa o narrador.
+q| Conflito é: | o problema da história | a capa | o final | Move a história.
+q| Clímax é: | o momento mais tenso | o começo | o título | É o ponto alto.
+p| O narrador que sabe até o pensamento de todos se chama onisciente.
+p| Em Dom Casmurro, de Machado de Assis, quem conta é Bentinho. Só temos o lado dele, por isso a dúvida fica.
+d| "João sorria, mas por dentro tremia de medo." O narrador é: | onisciente | personagem | ausente | Ele sabe o que João sente.
+## 7 por Carta formal e e-mail de trabalho
+x| Comece com cumprimento, diga logo o assunto, explique em poucas frases, despeça-se e assine.
+x| Evite gíria e abreviação como vc e pq.
+e| Prezada Sra. Lima, solicito a segunda via do boleto de maio. Atenciosamente, Marta Reis.
+q| Qual começo é formal? | Prezado senhor | E aí | Oi, sumido | Prezado é formal.
+q| Qual despedida é formal? | Atenciosamente | Falou | Beijão | É a mais comum.
+q| O assunto do e-mail deve ser: | curto e claro | vazio | bem longo | Ajuda a pessoa a achar.
+q| Qual é melhor em pedido formal? | Solicito a segunda via | Manda aí o boleto | Kd o boleto | É claro e educado.
+p| Diga dados que ajudem a resolver: número do pedido, data, o que você quer e até quando.
+p| Releia antes de enviar. Confira o destinatário e se o anexo foi junto.
+d| Em reclamação formal, o melhor é: | dizer o fato, a data e o pedido | xingar | escrever só "absurdo" | Fatos ajudam a resolver.
+## 7 mat Regras de potência
+x| Mesma base multiplicando: some os expoentes. Dividindo: subtraia.
+x| Todo número diferente de zero elevado a 0 dá 1.
+e| 2³ vezes 2² é 2 elevado a 5, que dá 32.
+q| 3² vezes 3 é: | 27 | 18 | 9 | 9 × 3 = 27.
+q| 5 elevado a 0 é: | 1 | 0 | 5 | Expoente zero dá 1.
+q| 10³ é: | 1.000 | 30 | 100 | 10 × 10 × 10 = 1000.
+q| 2 elevado a 6 dividido por 2 elevado a 4 é: | 4 | 2 | 8 | 6 - 4 = 2, e 2² é 4.
+p| Potência de potência multiplica os expoentes: 2² elevado a 3 é 2 elevado a 6, que é 64.
+p| Expoente negativo vira fração: 2 elevado a -1 é 1/2.
+d| 10 elevado a -2 é: | 1/100 | -100 | -20 | Vira 1 sobre 10².
+## 7 mat Multiplicar com letras: distributiva
+x| O número de fora multiplica tudo dentro dos parênteses.
+x| 3(x + 2) é 3x + 6.
+e| 3 sacolas com x laranjas e 2 maçãs: 3x laranjas e 6 maçãs.
+q| 2(x + 5) é: | 2x + 10 | 2x + 5 | x + 10 | O 2 multiplica os dois.
+q| 4(x - 1) é: | 4x - 4 | 4x - 1 | 3x | 4 vezes 1 é 4.
+q| 5(2x) é: | 10x | 7x | 52x | 5 × 2 = 10.
+q| x + x + x é: | 3x | x³ | 3 | Somar três vezes x.
+p| Com dois parênteses, cada termo multiplica os do outro: (x + 2)(x + 3) dá x² + 5x + 6.
+p| O quadrado da soma: (x + 3)² dá x² + 6x + 9. Não esqueça o termo do meio.
+d| (x + 1)² é: | x² + 2x + 1 | x² + 1 | 2x + 2 | É (x + 1) vezes (x + 1).
+## 7 mat Sistema: dois números escondidos
+x| Quando há duas perguntas e duas informações, monte duas contas.
+x| Some ou subtraia as contas para sumir com uma letra.
+e| x + y = 10 e x - y = 2. Somando, 2x = 12, então x é 6 e y é 4.
+q| Dois números somam 12 e a diferença é 4. São: | 8 e 4 | 10 e 2 | 7 e 5 | 8 + 4 = 12 e 8 - 4 = 4.
+q| x + y = 9 e x = 5. y é: | 4 | 14 | 5 | 9 - 5 = 4.
+q| 2 cafés e 1 pão custam R$ 11. O pão custa R$ 3. Cada café: | R$ 4 | R$ 8 | R$ 5 | 11 - 3 = 8 e 8 ÷ 2 = 4.
+q| x + y = 20 e x é igual a y. x é: | 10 | 20 | 5 | 20 ÷ 2 = 10.
+p| Outro jeito é a troca: se y = x + 2 e x + y = 10, então x + x + 2 = 10 e x é 4.
+p| No sítio há 5 bichos entre galinhas e porcos, com 14 patas. Se fossem só galinhas, seriam 10 patas. Sobram 4, então são 2 porcos.
+d| São 10 notas, de R$ 5 e de R$ 10, somando R$ 70. Notas de R$ 10: | 4 | 6 | 5 | 10 × 5 = 50, faltam 20, e 20 ÷ 5 = 4.
+## 7 mat Círculo: volta e área
+x| Diâmetro atravessa pelo centro. Raio é a metade.
+x| A volta é diâmetro vezes pi, perto de 3,14.
+e| Mesa com 1 metro de diâmetro: volta de perto de 3,14 metros.
+q| Raio 5 cm. O diâmetro é: | 10 cm | 5 cm | 2,5 cm | 2 × 5 = 10.
+q| Pi vale perto de: | 3,14 | 2 | 10 | É o mesmo para todo círculo.
+q| Diâmetro de 10 cm. A volta é: | 31,4 cm | 13,14 cm | 100 cm | 10 × 3,14 = 31,4.
+q| Diâmetro de 8 cm. O raio é: | 4 cm | 16 cm | 8 cm | 8 ÷ 2 = 4.
+p| A área é pi vezes raio vezes raio. Raio 2: 3,14 × 4 = 12,56.
+p| Pizza de 40 cm não é o dobro da de 20 cm. É 4 vezes maior, porque o raio dobrou nos dois sentidos.
+d| Raio 10 cm. A área é perto de: | 314 cm² | 62,8 cm² | 100 cm² | 3,14 × 100 = 314.
+## 7 mat Grandezas diretas e inversas
+x| Diretas: uma sobe, a outra sobe junto. Mais pão, mais dinheiro.
+x| Inversas: uma sobe, a outra desce. Mais pedreiros, menos dias.
+e| 2 pedreiros fazem em 6 dias. São 2 × 6 = 12 dias de trabalho. Com 4: 12 ÷ 4 = 3 dias.
+q| Mais velocidade e menos tempo são grandezas: | inversas | diretas | iguais | Uma sobe, a outra desce.
+q| 3 pessoas pintam em 4 dias. 6 pessoas pintam em: | 2 dias | 8 dias | 3 dias | 3 × 4 = 12 e 12 ÷ 6 = 2.
+q| 5 kg custam R$ 20. 8 kg custam: | R$ 32 | R$ 28 | R$ 12,50 | 20 ÷ 5 = 4 e 4 × 8 = 32.
+q| Quantidade de pão e preço total são: | diretas | inversas | sem relação | Sobem juntas.
+p| Nas diretas, a divisão é sempre igual. Nas inversas, a multiplicação é sempre igual.
+p| Na vida real há limite: 100 pessoas não pintam um quarto em minutos. O problema supõe ritmo igual.
+d| A comida dá para 10 pessoas por 6 dias. Para 15 pessoas dura: | 4 dias | 9 dias | 5 dias | 10 × 6 = 60 e 60 ÷ 15 = 4.
+## 7 mat Contar possibilidades
+x| Se há 3 blusas e 2 saias, multiplique: são 6 combinações.
+x| Uma escolha vezes a outra.
+e| 3 × 2 = 6 roupas diferentes.
+q| 4 sucos e 3 lanches dão quantos pedidos? | 12 | 7 | 43 | 4 × 3 = 12.
+q| Uma moeda jogada 2 vezes tem quantos resultados? | 4 | 2 | 3 | 2 × 2 = 4.
+q| 2 pães, 3 recheios e 2 sucos dão: | 12 | 7 | 10 | 2 × 3 × 2 = 12.
+q| Senha de 1 algarismo tem quantas opções? | 10 | 9 | 1 | De 0 a 9.
+p| Senha de 4 algarismos: 10 × 10 × 10 × 10 = 10000 possibilidades. Por isso não use data de nascimento.
+p| Se não pode repetir, diminui uma opção a cada escolha: 3 pessoas em fila dão 3 × 2 × 1 = 6 ordens.
+d| De quantos jeitos 4 pessoas formam fila? | 24 | 16 | 4 | 4 × 3 × 2 × 1 = 24.
+## 7 cie Ossos, músculos e articulações
+x| Os ossos sustentam. Os músculos puxam os ossos. A articulação é a dobra, como joelho e cotovelo.
+x| Movimento, cálcio e sol na medida ajudam os ossos.
+e| Para dobrar o braço, um músculo encurta e o outro estica.
+q| O joelho é: | articulação | músculo | osso só | É onde os ossos se encontram.
+q| O que protege o cérebro? | O crânio | As costelas | O joelho | Costelas protegem coração e pulmões.
+q| O que move os ossos? | Os músculos | O sangue | A pele | Eles puxam.
+q| Osso fraco, comum na idade avançada, é: | osteoporose | gripe | miopia | Aumenta o risco de quebrar.
+p| Para evitar queda em casa: tapete preso, luz à noite, barra no banheiro e sapato firme.
+p| Queda com muita dor, sem conseguir andar: não force. Ligue 192.
+d| Para diminuir quedas, é bom: | tirar tapete solto | encerar o chão | andar no escuro | O tapete escorrega.
+## 7 cie Cérebro, nervos e sono
+x| O cérebro comanda. Os nervos levam e trazem os recados.
+x| O sono guarda o que aprendemos e descansa o corpo.
+e| Você toca na panela quente e tira a mão antes de pensar: é o reflexo.
+q| Quem comanda o corpo? | O cérebro | O fígado | A pele | É o centro do sistema nervoso.
+q| Tirar a mão do quente sem pensar é: | reflexo | sonho | digestão | A resposta vem da medula.
+q| O sono ajuda: | a memória | a surdez | a cárie | O que se estudou se fixa.
+q| O que atrapalha o sono? | Celular na cama | Quarto escuro | Horário fixo | A luz e a agitação atrapalham.
+p| O cérebro muda a vida toda. Aprender algo novo cria ligações entre os neurônios em qualquer idade.
+p| Estudar um pouco por dia funciona melhor que tudo de uma vez. Rever depois de dias fixa mais.
+d| Para lembrar melhor, é bom: | rever em dias diferentes | ler tudo uma vez só | virar a noite | A revisão espaçada fixa.
+## 7 cie Defesas do corpo
+x| Pele e muco barram micróbios. Os glóbulos brancos do sangue combatem os que entram.
+x| A vacina mostra ao corpo um pedaço ou forma fraca do inimigo. Ele aprende a se defender.
+e| Febre, muitas vezes, mostra que o corpo está lutando.
+q| Quem combate micróbios no sangue? | Glóbulos brancos | Glóbulos vermelhos | Ossos | Os vermelhos levam oxigênio.
+q| A primeira barreira do corpo é: | a pele | o coração | o cabelo | Impede a entrada.
+q| A vacina serve para: | prevenir | curar fratura | emagrecer | Prepara a defesa.
+q| Alergia é: | reação exagerada da defesa | falta de comida | um osso | O corpo reage a algo que não faria mal.
+p| Quando muita gente se vacina, a doença circula menos e protege quem não pode se vacinar.
+p| Antibiótico usado sem necessidade deixa bactérias resistentes. O remédio passa a não funcionar.
+d| Usar antibiótico para gripe: | não resolve e cria resistência | cura mais rápido | é como vacina | Gripe é vírus.
+## 7 his Renascimento e Reforma
+x| Entre os séculos 14 e 16, na Europa, cresceu o interesse por arte, ciência e pelo ser humano.
+x| Em 1517, Martinho Lutero criticou a venda de perdão pela Igreja. Nasceram igrejas protestantes.
+e| Leonardo da Vinci pintou, desenhou máquinas e estudou o corpo.
+q| O Renascimento valorizou: | o ser humano e a ciência | só a guerra | o fim da arte | Foi época de estudo e arte.
+q| Quem iniciou a Reforma? | Lutero | Cabral | Napoleão | Em 1517.
+q| Lutero criticava: | a venda de perdão | a leitura | o pão | Eram as indulgências.
+q| Quem foi Leonardo da Vinci? | Artista e inventor | Rei | Papa | Pintou a Mona Lisa.
+p| A imprensa de Gutenberg, no século 15, barateou os livros e espalhou ideias.
+p| Copérnico e Galileu defenderam que a Terra gira em volta do Sol. Galileu foi condenado pela Igreja.
+d| As ideias se espalharam mais rápido por causa: | da imprensa | do rádio | da televisão | Os livros ficaram mais baratos.
+## 7 his Imigrantes e trabalho no Brasil
+x| No fim do século 19 e começo do 20 chegaram italianos, portugueses, espanhóis, alemães, japoneses, árabes e outros.
+x| Muitos foram para as fazendas de café e depois para as fábricas.
+e| Em 1908, o navio Kasato Maru trouxe os primeiros imigrantes japoneses a Santos.
+q| Muitos imigrantes vieram trabalhar: | no café | no cacau do Japão | em minas de carvão da Europa | O café precisava de gente.
+q| O Kasato Maru trouxe: | japoneses | alemães | italianos | Chegou em 1908.
+q| Onde ele chegou? | Santos | Recife | Manaus | No porto de Santos.
+q| Os imigrantes influenciaram: | comida, fala e costumes | nada | só o clima | A cultura se misturou.
+p| O governo preferiu pagar a vinda de europeus e não deu apoio aos negros libertos. Havia racismo nessa escolha.
+p| Em 1917, operários fizeram uma grande greve em São Paulo por salário e jornada menor.
+d| A greve de 1917 pedia: | melhores condições de trabalho | a volta do rei | o fim do café | Lutavam por salário e jornada.
+## 7 geo América Latina e seus desafios
+x| América Latina reúne os países da América de línguas vindas do latim, como espanhol, português e francês.
+x| Foram colônias e têm em comum riqueza natural e grande desigualdade.
+e| México, Cuba, Peru, Haiti e Brasil fazem parte.
+q| Qual faz parte da América Latina? | México | Estados Unidos | Canadá | No México se fala espanhol.
+q| Qual é um problema comum na região? | Desigualdade | Falta de rios | Excesso de neve | A renda é mal dividida.
+q| O português é falado: | no Brasil | no Peru | no México | Nos outros é espanhol.
+q| Mercosul é: | acordo entre países | montanha | rio | Facilita o comércio.
+p| Os Andes são a grande cordilheira da América do Sul. O Império Inca viveu ali.
+p| Vender só matéria-prima deixa o país dependente do preço lá fora. Produto pronto rende mais.
+d| Vender minério e comprar máquina costuma: | deixar o país dependente | dar mais lucro sempre | acabar com a dívida | A máquina vale mais.
+## 7 geo População: nascer, viver e envelhecer
+x| O Censo conta quantos somos. Em 2022, o Brasil tinha cerca de 203 milhões de pessoas.
+x| Hoje nascem menos crianças e as pessoas vivem mais. O país está envelhecendo.
+e| Uma mulher tinha, em média, mais de 6 filhos em 1960. Hoje tem menos de 2.
+q| O que conta a população? | O Censo | A eleição | A Copa | É feito pelo IBGE.
+q| O número de filhos por mulher: | diminuiu | aumentou | não mudou | A média caiu muito.
+q| O país está: | envelhecendo | ficando sem idosos | sem cidades | Vive-se mais.
+q| Com mais idosos, é preciso: | mais cuidado e saúde | menos postos | fechar praças | As necessidades mudam.
+p| Expectativa de vida é quantos anos se espera viver ao nascer. No Brasil passa dos 75 anos.
+p| Pirâmide etária é o gráfico das idades. Base larga mostra muitas crianças. Topo largo mostra muitos idosos.
+d| Pirâmide com base estreita mostra: | poucos nascimentos | muitos bebês | nenhum idoso | A base são as crianças.
+## 7 ing Quantidade: how much e how many
+x| How many é para o que se conta: how many eggs. How much é para o que não se conta: how much water.
+x| How much também pergunta preço.
+e| How much is it? Quanto custa?
+q| How much is it? pergunta: | o preço | a idade | o nome | Resposta: It is ten dollars.
+q| ___ apples do you want? | How many | How much | How old | Maçãs se contam.
+q| ___ milk do you need? | How much | How many | How are | Leite não se conta um a um.
+q| Many friends é: | muitos amigos | pouca água | meu amigo | Many é muitos.
+p| Some é usado em frase afirmativa: I have some bread. Any, em pergunta e negação: I don't have any bread.
+p| How old are you? pergunta a idade. Em inglês a idade usa ser: I am sixty.
+d| I don't have ___ money. | any | some | many | Na negação se usa any.
+## 8 por Pontuação avançada: dois-pontos, aspas e reticências
+x| Dois-pontos anunciam lista, fala ou explicação. Aspas marcam fala ou palavra especial.
+x| Reticências mostram pausa ou ideia que não terminou.
+e| Comprei três coisas: arroz, feijão e sal.
+q| O que vem depois dos dois-pontos em "Só quero isto: paz"? | explicação | pergunta | ordem | Diz o que é isto.
+q| "Eu ia dizer que..." As reticências mostram: | ideia interrompida | fim certo | lista | A fala ficou no ar.
+q| Para copiar a fala de alguém, uso: | aspas | til | cedilha | Mostram que a frase é dela.
+q| Qual está certa? | Trouxe: pão, leite e café. | Trouxe pão: leite café. | Trouxe pão leite: café. | Dois-pontos abrem a lista.
+p| Ponto e vírgula separa partes maiores: "Uns estudam de manhã; outros, à noite".
+p| Vírgula nunca separa o sujeito do verbo. "Os alunos da noite, chegaram" está errado.
+d| Qual está certa? | Os vizinhos da rua reclamaram. | Os vizinhos da rua, reclamaram. | Os vizinhos, da rua reclamaram. | Sujeito e verbo ficam juntos.
+## 8 por Coesão: ligar as frases do texto
+x| Conectivos ligam ideias: porque, causa; mas, contraste; portanto, conclusão; além disso, soma.
+x| Pronomes evitam repetir a mesma palavra.
+e| Choveu muito. Por isso, a rua alagou.
+q| Qual liga causa? | porque | mas | portanto | Mostra o motivo.
+q| Qual conclui? | portanto | embora | além disso | Fecha a ideia.
+q| Estudou, ___ não passou. | mas | porque | portanto | Contraste.
+q| "Além disso" serve para: | somar uma ideia | negar | concluir | Acrescenta.
+p| Embora e apesar de aceitam um fato contrário: "Embora estivesse cansada, estudou".
+p| "Este" aponta para o que vem ou está perto. "Esse" retoma o que foi dito. Na redação, "esse problema" retoma o anterior.
+d| "___ chovesse, ela saiu." | Embora | Portanto | Porque | O fato não impediu.
+## 8 por Entender gráfico, charge e propaganda
+x| Imagem também se lê. Na charge, veja quem aparece, o exagero e o assunto criticado.
+x| No gráfico, leia título, fonte e números antes de concluir.
+e| Charge de uma mala enorme com a palavra impostos critica o peso dos impostos.
+q| Charge costuma: | criticar um fato atual | ensinar receita | dar endereço | Usa humor e exagero.
+q| O que olhar primeiro no gráfico? | Título e fonte | A cor | A moldura | Dizem do que se trata.
+q| "Só hoje!" na propaganda quer: | causar pressa | informar a lei | contar história | Pressa faz comprar sem pensar.
+q| Gráfico sem fonte é: | menos confiável | melhor | oficial | Não dá para conferir.
+p| O eixo cortado engana: se a barra começa em 90 e não em 0, uma diferença pequena parece enorme.
+p| Propaganda usa famoso, criança ou frase de efeito para ligar o produto a um sentimento.
+d| Um gráfico começa em 95 e mostra 96 e 98. A diferença parece: | maior do que é | menor do que é | exata | O eixo não começa no zero.
+## 8 por Literatura brasileira: primeiros autores
+x| Machado de Assis escreveu Dom Casmurro e Memórias Póstumas de Brás Cubas.
+x| Outros nomes: Castro Alves, Graciliano Ramos, Cecília Meireles, Carolina Maria de Jesus, Conceição Evaristo.
+e| Carolina Maria de Jesus morava em favela, catava papel e escreveu Quarto de Despejo.
+q| Quem escreveu Dom Casmurro? | Machado de Assis | Castro Alves | Cecília Meireles | É de 1899.
+q| Quarto de Despejo é de: | Carolina Maria de Jesus | Graciliano Ramos | Machado de Assis | É um diário.
+q| Castro Alves ficou conhecido por poemas: | contra a escravidão | de receita | sobre futebol | É o poeta dos escravos.
+q| Vidas Secas, de Graciliano Ramos, fala: | da seca no sertão | da neve | do mar | Conta a vida de uma família retirante.
+p| O romantismo valorizou emoção e nação. O realismo, de Machado, mostrou os defeitos da sociedade.
+p| Em 1922, a Semana de Arte Moderna, em São Paulo, defendeu uma arte mais livre e brasileira.
+d| Um texto que mostra os defeitos da sociedade sem enfeitar lembra o: | realismo | romantismo | conto de fadas | É a marca do realismo.
+## 8 mat Fatorar: pôr em evidência
+x| Se um número ou letra aparece em todos, coloque para fora.
+x| É o caminho contrário da distributiva.
+e| 6x + 9 é 3(2x + 3), pois 3 está nos dois.
+q| 5x + 10 é: | 5(x + 2) | 5(x + 10) | 15x | 5 vezes 2 é 10.
+q| x² + 4x é: | x(x + 4) | 5x² | x(4) | O x está nos dois.
+q| 8x - 4 é: | 4(2x - 1) | 4(2x - 4) | 4x | 4 vezes 1 é 4.
+q| Fatorar é: | escrever como multiplicação | somar tudo | dividir por zero | Vira um produto.
+p| Diferença de quadrados: x² - 9 é (x + 3)(x - 3).
+p| Isso resolve equação: x² + 4x = 0 vira x(x + 4) = 0. Então x é 0 ou -4.
+d| x² - 25 é: | (x + 5)(x - 5) | (x - 5)² | x(x - 25) | 25 é 5 vezes 5.
+## 8 mat Seno, cosseno e tangente: primeira ideia
+x| No triângulo com canto reto, esses nomes são divisões entre os lados.
+x| Seno: oposto dividido pela hipotenusa. Cosseno: adjacente pela hipotenusa. Tangente: oposto pelo adjacente.
+e| Lados 3, 4 e 5. Para o ângulo na frente do 3, o seno é 3 ÷ 5 = 0,6.
+q| Seno é oposto dividido por: | hipotenusa | adjacente | ele mesmo | Seno usa a hipotenusa.
+q| Lados 3, 4 e 5. A tangente do ângulo na frente do 3 é: | 0,75 | 0,6 | 0,8 | 3 ÷ 4 = 0,75.
+q| O seno de 30 graus é: | 0,5 | 1 | 0,3 | É metade.
+q| Tangente é oposto dividido por: | adjacente | hipotenusa | altura | Não usa a hipotenusa.
+p| Uso: rampa de 10 metros com inclinação de 30 graus sobe 10 × 0,5 = 5 metros.
+p| Para lembrar: 30 graus tem seno 0,5. 45 graus tem tangente 1. 60 graus tem cosseno 0,5.
+d| Escada de 6 m faz 30 graus com o chão. Alcança a altura de: | 3 m | 6 m | 5 m | 6 × 0,5 = 3.
+## 8 mat Desigualdade: maior que, menor que
+x| Em vez de um valor, a resposta é um grupo de valores: x > 3 quer dizer todo número maior que 3.
+x| Resolva como equação.
+e| Tenho R$ 50 e cada livro custa R$ 12. 12x menor ou igual a 50. Dá para 4 livros: 12 × 4 = 48.
+q| x + 2 > 7. Então: | x > 5 | x > 9 | x < 5 | 7 - 2 = 5.
+q| 2x < 10. Então: | x < 5 | x < 8 | x > 5 | 10 ÷ 2 = 5.
+q| Qual número serve em x > 4? | 5 | 4 | 3 | Só maior que 4.
+q| Com R$ 30, quantas passagens de R$ 7? | 4 | 5 | 3 | 7 × 4 = 28, e a quinta passa.
+p| Ao multiplicar ou dividir por negativo, o sinal vira: -2x > 6 vira x < -3.
+p| Os sinais com traço embaixo incluem o próprio número: x ≥ 18 inclui 18.
+d| -3x > 12. Então: | x < -4 | x > -4 | x > 4 | Dividiu por negativo, o sinal vira.
+## 8 mat Volume de cilindro e outras formas
+x| Volume do cilindro: área da base vezes a altura.
+x| Área da base redonda: 3,14 vezes raio vezes raio.
+e| Raio 1 m e altura 2 m: 3,14 × 1 × 2 = 6,28 metros cúbicos.
+q| Base com 20 cm² e altura 10 cm. O volume é: | 200 cm³ | 30 cm³ | 2 cm³ | 20 × 10 = 200.
+q| Cubo de lado 3 cm tem volume: | 27 cm³ | 9 cm³ | 18 cm³ | 3 × 3 × 3 = 27.
+q| 1 metro cúbico guarda: | 1.000 litros | 100 litros | 10 litros | É a medida da conta de água.
+q| Raio 2 m e altura 1 m. O volume é: | 12,56 m³ | 6,28 m³ | 4 m³ | 3,14 × 4 × 1 = 12,56.
+p| O cone cabe 3 vezes no cilindro de mesma base e altura. Seu volume é um terço.
+p| Dobrar a altura dobra o volume. Dobrar o raio faz ficar 4 vezes maior.
+d| Conta de água marcou 12 m³. São: | 12.000 litros | 1.200 litros | 120 litros | 12 × 1000 = 12000.
+## 8 mat Juros do cartão e do empréstimo
+x| Juro composto cresce sobre o total, e não só sobre o começo. Por isso a dívida sobe rápido.
+x| Compare o CET, o custo total, antes de assinar.
+e| R$ 100 a 10% ao mês: depois de um mês, 110. Depois de dois, 110 + 11 = 121.
+q| R$ 200 a 10% ao mês, juro composto. Após 2 meses: | R$ 242 | R$ 240 | R$ 220 | 200 vira 220, e 220 + 22 = 242.
+q| CET mostra: | o custo total | só a parcela | o nome do banco | Inclui juros e tarifas.
+q| Pagar só o mínimo do cartão: | aumenta a dívida | acaba com ela | não tem juros | O resto continua com juros.
+q| Qual é melhor para quem pega emprestado? | Juro menor | Juro maior | Não perguntar | Paga menos no fim.
+p| Fórmula: valor vezes (1 + taxa) elevado ao tempo. R$ 1.000 a 2% por 3 meses dá perto de R$ 1.061.
+p| Regra prática: 72 dividido pela taxa mostra em quanto tempo a dívida dobra. 72 ÷ 12 = 6 meses, com 12% ao mês.
+d| Dívida a 8% ao mês dobra em cerca de: | 9 meses | 8 meses | 72 meses | 72 ÷ 8 = 9.
+## 8 cie Tabela periódica e ligações
+x| A tabela organiza os elementos. Cada um tem símbolo: H hidrogênio, O oxigênio, Fe ferro, Na sódio.
+x| Átomos se juntam e formam substâncias: H₂O é água, NaCl é sal de cozinha.
+e| H₂O: 2 hidrogênios e 1 oxigênio.
+q| O símbolo do oxigênio é: | O | Ox | Og | É a letra O.
+q| Fe é: | ferro | flúor | fósforo | Vem do latim ferrum.
+q| NaCl é: | sal de cozinha | açúcar | água | Sódio e cloro.
+q| Quantos átomos há em H₂O? | 3 | 2 | 1 | 2 + 1 = 3.
+p| Na ligação iônica, um átomo dá elétron e outro recebe, como no sal. Na covalente, eles dividem, como na água.
+p| Elementos da mesma coluna têm comportamento parecido.
+d| Quantos átomos de oxigênio há em CO₂? | 2 | 1 | 3 | O 2 pequeno é do oxigênio.
+## 8 cie Ácidos, bases e pH
+x| O pH vai, em geral, de 0 a 14. Menor que 7 é ácido. 7 é neutro. Maior que 7 é base.
+x| Limão e vinagre são ácidos. Sabão e soda cáustica são bases.
+e| Soda cáustica queima a pele. Use luva e nunca jogue água sobre ela: ponha a soda na água, aos poucos.
+q| Limão é: | ácido | base | neutro | O gosto azedo é pista.
+q| Água pura tem pH: | 7 | 0 | 14 | É neutra.
+q| Sabão é: | base | ácido | metal | O pH passa de 7.
+q| Soda cáustica na pele: | queima | hidrata | não faz nada | Lave com muita água e procure socorro.
+p| Cada ponto do pH vale 10 vezes: pH 3 é 10 vezes mais ácido que pH 4.
+p| Ácido com base se anulam em parte e formam sal e água. O antiácido faz isso no estômago.
+d| pH 2 é quantas vezes mais ácido que pH 4? | 100 | 2 | 20 | 10 × 10 = 100.
+## 8 cie Eletricidade e magnetismo
+x| Corrente é o caminho das cargas pelo fio. Precisa de circuito fechado.
+x| Ímã tem dois polos. Iguais se afastam, diferentes se atraem.
+e| Interruptor desligado abre o circuito, e a lâmpada apaga.
+q| Para a lâmpada acender, o circuito deve estar: | fechado | aberto | molhado | A corrente precisa passar.
+q| Polos iguais de ímã: | se afastam | se atraem | derretem | Diferentes se atraem.
+q| Qual conduz bem a eletricidade? | Cobre | Borracha | Madeira seca | Por isso o fio é de cobre.
+q| O disjuntor serve para: | desligar em sobrecarga | gastar mais | dar luz | Protege a instalação.
+p| Consumo é potência vezes tempo. Chuveiro de 5.500 W por meia hora gasta 2,75 kWh.
+p| Fio com corrente vira ímã. Motor e campainha usam isso. Mover um ímã perto do fio gera energia, como na usina.
+d| Aparelho de 1.000 W ligado 3 horas gasta: | 3 kWh | 1.000 kWh | 0,3 kWh | 1.000 W é 1 kW, e 1 × 3 = 3.
+## 8 his Independências na América e na África
+x| No começo do século 19, as colônias da América ficaram independentes. O Haiti, em 1804, foi o primeiro país criado por uma revolta de escravizados.
+x| Na África, a maioria dos países só ficou independente depois de 1950.
+e| Angola e Moçambique ficaram independentes de Portugal em 1975.
+q| O Haiti ficou independente em: | 1804 | 1500 | 1975 | Depois de uma revolta de escravizados.
+q| Angola foi colônia de: | Portugal | Inglaterra | França | Por isso lá se fala português.
+q| A maioria dos países africanos ficou livre: | depois de 1950 | em 1822 | em 1500 | Foi no século 20.
+q| Quem lutou contra o apartheid? | Nelson Mandela | Napoleão | Lutero | Foi presidente da África do Sul.
+p| As potências europeias dividiram a África na Conferência de Berlim, em 1884 e 1885, sem ouvir os africanos.
+p| O apartheid separava negros e brancos por lei na África do Sul. Acabou no começo dos anos 1990.
+d| A divisão da África na Conferência de Berlim: | ignorou os povos locais | foi votada por eles | trouxe paz geral | Gerou fronteiras e conflitos.
+## 8 his A redemocratização e o Brasil atual
+x| Em 1984, milhões foram às ruas pelas Diretas Já, para votar para presidente.
+x| Em 1985 acabou a ditadura. Em 1988 veio a Constituição. Em 1989, o voto direto para presidente voltou.
+e| O Plano Real, de 1994, segurou a inflação que fazia os preços subirem todo dia.
+q| Diretas Já pedia: | voto para presidente | volta do rei | fim da escola | O povo queria escolher.
+q| A Constituição atual é de: | 1988 | 1964 | 1889 | É chamada de Constituição Cidadã.
+q| O Plano Real é de: | 1994 | 1984 | 2010 | Criou a moeda atual.
+q| Inflação é: | aumento geral dos preços | queda dos preços | um imposto | O dinheiro compra menos.
+p| A Constituição de 1988 criou o SUS e garantiu o voto dos analfabetos, permitido desde 1985.
+p| Os três poderes se controlam: Executivo governa, Legislativo faz leis, Judiciário julga.
+d| Quem julga se uma lei desrespeita a Constituição? | O Judiciário | O Executivo | A imprensa | No fim, o Supremo Tribunal Federal.
+## 8 geo Oriente Médio e Oceania
+x| O Oriente Médio tem muito petróleo, pouca água e conflitos antigos por terra, poder e religião.
+x| A Oceania reúne Austrália, Nova Zelândia e muitas ilhas do Pacífico.
+e| Arábia Saudita exporta petróleo. Austrália exporta minério e carne.
+q| Qual riqueza é forte no Oriente Médio? | Petróleo | Café | Madeira | Há grandes reservas.
+q| Qual país fica na Oceania? | Austrália | Egito | Índia | É o maior de lá.
+q| Um problema natural do Oriente Médio é: | falta de água | excesso de chuva | muita floresta | O clima é seco.
+q| Três religiões nasceram na região: judaísmo, cristianismo e: | islamismo | budismo | hinduísmo | Os outros nasceram na Índia.
+p| O preço do petróleo afeta o mundo: sobe o combustível, sobe o frete, sobe a comida.
+p| Ilhas baixas do Pacífico podem perder terra com a subida do mar causada pelo aquecimento.
+d| Se o petróleo sobe, o alimento pode subir porque: | o transporte fica caro | a planta usa petróleo para nascer | chove menos | O frete entra no preço.
+## 8 geo Tecnologia, trabalho e informação
+x| Computador, internet e robô mudaram o trabalho. Surgiram novas vagas, e outras sumiram.
+x| Nem todos têm internet boa. Isso é a exclusão digital.
+e| Caixa de banco virou aplicativo. Entregador recebe pedidos pelo celular.
+q| Exclusão digital é: | ficar sem acesso à tecnologia | ter dois celulares | apagar fotos | Separa quem tem de quem não tem.
+q| Antes de repassar uma notícia, devo: | conferir a fonte | mandar rápido | mudar o título | Evita espalhar mentira.
+q| Senha boa é: | longa e diferente em cada site | 123456 | o próprio nome | É mais difícil de descobrir.
+q| Trabalho por aplicativo, em geral: | tem pouca garantia | dá férias pagas | é cargo público | Muitas vezes não há carteira assinada.
+p| Para conferir: veja quem publicou, a data, se outros jornais sérios deram e se o título combina com o texto.
+p| Redes mostram mais do que você já curte. Isso pode dar a impressão de que todos pensam igual.
+d| Notícia sem autor, sem data e com título exagerado é: | suspeita | oficial | científica | São sinais de boato.
+## 8 ing Present perfect: experiência
+x| Use have ou has mais o verbo no particípio para falar de experiência, sem dizer quando.
+x| I have seen this movie. Já vi este filme.
+e| Have you ever been to Bahia? Você já esteve na Bahia?
+q| I have eaten quer dizer: | eu já comi | eu vou comer | eu comia sempre | É algo já feito.
+q| She ___ traveled a lot. | has | have | is | She pede has.
+q| Have you ever...? pergunta: | se a pessoa já fez | a idade | o preço | Ever é alguma vez.
+q| Com yesterday, uso: | passado simples | present perfect | futuro | Diz quando foi: I ate yesterday.
+p| For mostra duração: for ten years. Since mostra o começo: since 1985.
+p| Already é já, yet é ainda, na negação: I haven't finished yet.
+d| I have lived here ___ 1990. | since | for | ago | 1990 é o começo.

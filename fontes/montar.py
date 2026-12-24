@@ -15,11 +15,13 @@ def ler(f):
             else: a[k] = v
         else: assert not x.strip(), x
     return r
-BASE = [{k: a[k] for k in 'smtxeq'} for a in ler('base.txt')]; assert len(BASE) == 80
-js += '\nLICOES=' + json.dumps(BASE, ensure_ascii=False, separators=(',', ':')) + '.concat(LICOES);'
+BASE = [{k: a[k] for k in 'smtxeq'} for a in ler('base.txt') + ler('mais1.txt')]; assert len(BASE) == 188
+MAIS = ler('mais2.txt'); assert len(MAIS) == 74
+js += '\nLICOES=' + json.dumps(BASE, ensure_ascii=False, separators=(',', ':')) + '.concat(LICOES,' + json.dumps([{k: a[k] for k in 'smtxeq'} for a in MAIS], ensure_ascii=False, separators=(',', ':')) + ');'
 L = json.loads(subprocess.run(['node', '-'], input=js+';console.log(JSON.stringify(LICOES))', capture_output=True, text=True, check=True).stdout)
-assert len(L) == 335
-FU = {(a['s'], a['m'], a['t']): a for a in ler('fundo1.txt') + ler('fundo2.txt')}; assert len(FU) == 255
+assert len(L) == 517 and all(sum(l['s'] == s for l in L) == 47 for s in range(1, 12))
+assert len({(l['s'], l['m'], l['t']) for l in L}) == 517
+FU = {(a['s'], a['m'], a['t']): a for a in ler('fundo1.txt') + ler('fundo2.txt') + MAIS}; assert len(FU) == 329
 for l in L:
     if l['s'] > 4: a = FU[l['s'], l['m'], l['t']]; assert len(a['p']) == 2 and a['d']; l['fu'] = [a['p'], a['d']]
 NUM = r'-?\d+(?:[.,]\d+)?'; n = 0
@@ -38,10 +40,13 @@ for a in AJ:
             n += 1; x = re.sub(NUM, lambda k: val(k[0]), m[1]).replace('×', '*').replace('÷', '/')
             if abs(eval(x) - float(val(m[2].rstrip('.')))) > 1e-9: raise SystemExit('ERRO ajuda: '+a[0]+': '+m[0])
 print('contas conferidas:', n, 'explicações completas:', completas)
-VS, VP = '0023', '0008'
+VS, VP = '0024', '0008'
 agora = datetime.datetime.now(zoneinfo.ZoneInfo('America/Sao_Paulo'))
 def bloco(d, h, v, xs): return [(d, h, v, t, x) for t, x in xs]
 LOG = bloco(agora.strftime('%d/%m/%Y'), agora.strftime('%H:%M'), VS+'-'+VP, [
+    ('Pedido', 'Pedido: 47 lições em cada série, como no médio'),
+    ('Criado', 'Criadas 182 lições da 1ª à 8ª série')])
+LOG += bloco('24/12/2026', '18:45', '0023-0008', [
     ('Pedido', 'Pedido: trocar a Wikipédia por fontes mais confiáveis'),
     ('Site', 'Wikipédia retirada da resposta das dúvidas'),
     ('Planilha', 'Dúvida pesquisada em 29 sites confiáveis')])
@@ -145,7 +150,7 @@ MAN = [
     ('CONTATO', 'Mensagens do site, a mais nova no topo. Você recebe um e-mail a cada uma.'),
     ('AVISOS', 'Com SIM na coluna Mostrar, o aviso aparece no site em até 5 minutos.'),
     ('Ler e escrever', 'Curso de alfabetização do Nobusão, com 140 lições em sete níveis, figuras e voz.'),
-    ('Primeiras séries', 'São 80 lições da 1ª à 4ª. Não contam para a indicação da prova.'),
+    ('Primeiras séries', 'São 188 lições da 1ª à 4ª. Não contam para a indicação da prova.'),
     ('Tirar dúvida', 'O aluno pergunta e vê a resposta na hora, pesquisada em sites confiáveis, sem e-mail.'),
     ('TAVILY_KEY', 'Chave da busca das dúvidas, ao lado da GEMINI_KEY. São 1.000 buscas grátis por mês.'),
     ('Preciso de ajuda', 'A mesma busca, dentro de cada pergunta, com desenho e passos quando houver.'),

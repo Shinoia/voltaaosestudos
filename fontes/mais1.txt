@@ -1,0 +1,864 @@
+## 1 por A letra A e os sons parecidos
+x| A letra A pode ter som aberto, como em pá, ou som pelo nariz, como em lã.
+x| O sinal em cima do ã se chama til. Ele avisa que o som sai pelo nariz.
+e| Compare: la, lã. A letra é a mesma, mas o til muda o som.
+q| Qual palavra tem til? | lã | pá | casa | O til é o sinal ondulado: lã.
+q| Qual palavra começa com A? | abelha | bola | escada | Abelha começa com A.
+q| Qual palavra termina com A? | mesa | pente | tatu | Mesa termina com A.
+q| Para que serve o til? | Mostrar som pelo nariz | Terminar a frase | Separar palavras | Com til, o som sai pelo nariz.
+## 1 por B e P, D e T
+x| Algumas letras têm sons parecidos. Fale B e P devagar: no B a garganta treme, no P não.
+x| O mesmo acontece com D e T. Trocar uma pela outra muda a palavra.
+e| Bote e pote. Dia e tia. Uma letra muda tudo.
+q| Qual palavra é o nome de uma vasilha? | pote | bote | bode | Pote é vasilha. Bote é barco pequeno.
+q| A irmã da mãe é a: | tia | dia | pia | Tia começa com T.
+q| Complete: ___ata, que vem da terra e se come frita. | b | p | d | Batata começa com B.
+q| Qual palavra começa com D? | dado | tatu | bola | Dado começa com D.
+## 1 por F e V
+x| F e V também se parecem. Ponha a mão na garganta: no V ela treme, no F não.
+x| Fale faca e vaca. Só o primeiro som é diferente.
+e| Faca corta o pão. Vaca dá leite.
+q| Qual delas dá leite? | vaca | faca | foca | Vaca começa com V.
+q| Qual delas corta o pão? | faca | vaca | fava | Faca começa com F.
+q| Complete: ___ela, que se acende quando falta luz. | v | f | b | Vela começa com V.
+q| Qual palavra começa com F? | feijão | vidro | uva | Feijão começa com F.
+## 1 por Palavras com L e com R
+x| O som do L em lata é diferente do som do R em rata.
+x| No começo da palavra, o R tem som forte: rua, rede, rio.
+e| Lua no céu. Rua na cidade.
+q| Onde passam os carros? | rua | lua | sua | Rua começa com R.
+q| O que brilha no céu à noite? | lua | rua | nua | Lua começa com L.
+q| Qual palavra começa com som de R forte? | roda | lodo | caro | Roda começa com R forte.
+q| Qual palavra começa com L? | leite | rede | rio | Leite começa com L.
+## 1 por Contar as sílabas
+x| Sílaba é cada pedaço que sai quando falamos a palavra devagar.
+x| Bata uma palma para cada pedaço. O número de palmas é o número de sílabas.
+e| Ca-sa: duas palmas. Pa-ne-la: três palmas. Sol: uma palma.
+q| Quantas sílabas tem bo-la? | 2 | 1 | 3 | Bo-la: duas palmas.
+q| Quantas sílabas tem ja-ne-la? | 3 | 2 | 4 | Ja-ne-la: três palmas.
+q| Qual palavra tem uma sílaba só? | pão | mesa | sapato | Pão sai de uma vez.
+q| Quantas sílabas tem te-le-fo-ne? | 4 | 3 | 5 | Te-le-fo-ne: quatro palmas.
+## 1 por Palavras que rimam
+x| Duas palavras rimam quando terminam com o mesmo som.
+x| A rima ajuda a lembrar músicas, versos e ditados.
+e| Pão rima com mão. Panela rima com janela.
+q| O que rima com gato? | pato | gado | gota | Gato e pato terminam em ato.
+q| O que rima com flor? | amor | folha | fio | Flor e amor terminam em or.
+q| O que rima com limão? | feijão | lima | limpo | Os dois terminam em ão.
+q| Qual par rima? | bola e cola | bola e bala | casa e rua | Bola e cola terminam em ola.
+## 1 por A frase começa e termina
+x| Frase é um grupo de palavras que diz algo completo.
+x| Ela começa com letra grande e termina com um ponto.
+e| O café está pronto.
+q| Qual está escrita certo? | A menina dorme. | a menina dorme | A menina dorme | Letra grande no começo e ponto no fim.
+q| O que vem no fim da frase? | Ponto | Letra grande | Til | O ponto avisa que acabou.
+q| Qual é uma frase completa? | O ônibus chegou. | O ônibus | chegou o | Ela diz algo completo.
+q| Com que letra a frase começa? | Grande | Pequena | Tanto faz | A primeira letra é maiúscula.
+## 1 por Ler números escritos por extenso
+x| Escrever por extenso é escrever o número com letras.
+x| Isso aparece em cheques, recibos e contratos.
+e| 1 um, 2 dois, 3 três, 4 quatro, 5 cinco, 6 seis, 7 sete, 8 oito, 9 nove, 10 dez.
+q| Que número é sete? | 7 | 6 | 8 | Sete se escreve com o algarismo 7.
+q| Como se escreve 3? | três | treze | trinta | 3 é três.
+q| Que número é dez? | 10 | 2 | 12 | Dez é 10.
+q| Como se escreve 5? | cinco | quinze | cem | 5 é cinco.
+## 1 por Ler rótulos e embalagens
+x| O rótulo diz o nome do produto, a quantidade e a validade.
+x| Validade é até que dia o produto pode ser usado. Passou do dia, não use.
+e| Leite. 1 litro. Validade: 20/10. Pode ser usado até 20 de outubro.
+q| O que a validade mostra? | Até quando usar | O preço | O sabor | A validade é a data limite.
+q| No rótulo está "Arroz 5 kg". O que é 5 kg? | A quantidade | A validade | O preço | kg quer dizer quilo.
+q| O produto venceu ontem. O que fazer? | Não usar | Usar logo | Ferver e usar | Produto vencido pode fazer mal.
+q| Onde fica o nome do produto? | No rótulo | Na sacola | No recibo do banco | O rótulo identifica o produto.
+## 1 mat Contar de 2 em 2
+x| Contar de 2 em 2 é mais rápido: 2, 4, 6, 8, 10.
+x| Serve para contar pares, como meias e sapatos.
+e| 3 pares de meia: 2 + 2 + 2 = 6 meias.
+q| Qual vem depois: 2, 4, 6? | 8 | 7 | 9 | 6 + 2 = 8.
+q| Quantos sapatos há em 2 pares? | 4 | 2 | 3 | 2 + 2 = 4.
+q| Qual vem depois: 10, 12, 14? | 16 | 15 | 18 | 14 + 2 = 16.
+q| Quantas meias há em 5 pares? | 10 | 5 | 7 | 2 + 2 + 2 + 2 + 2 = 10.
+## 1 mat Contar de 5 em 5
+x| De 5 em 5: 5, 10, 15, 20, 25, 30.
+x| O número termina sempre em 5 ou em 0. Ajuda a ler o relógio e contar notas de R$ 5.
+e| 4 notas de R$ 5: 5, 10, 15, 20. São R$ 20.
+q| Qual vem depois: 5, 10, 15? | 20 | 16 | 25 | 15 + 5 = 20.
+q| 3 notas de R$ 5 dão: | R$ 15 | R$ 8 | R$ 20 | 5 + 5 + 5 = 15.
+q| Qual vem depois: 30, 35, 40? | 45 | 41 | 50 | 40 + 5 = 45.
+q| Qual número aparece quando conto de 5 em 5? | 25 | 22 | 27 | Termina em 0 ou em 5.
+## 1 mat Contar para trás
+x| Contar para trás é ir tirando 1: 10, 9, 8, 7, 6, 5, 4, 3, 2, 1, 0.
+x| Ajuda a saber quantos faltam e a fazer conta de menos.
+e| Faltam 3 dias, depois 2, depois 1. Chegou o dia.
+q| Qual vem depois: 9, 8, 7? | 6 | 8 | 5 | 7 - 1 = 6.
+q| Qual vem antes do 20? | 19 | 21 | 18 | 20 - 1 = 19.
+q| Qual vem depois: 13, 12, 11? | 10 | 14 | 9 | 11 - 1 = 10.
+q| Faltavam 5 dias. Passou 1. Faltam: | 4 | 6 | 3 | 5 - 1 = 4.
+## 1 mat Juntar até 10
+x| Existem vários jeitos de formar 10. Saber de cabeça deixa a conta rápida.
+x| 9 + 1, 8 + 2, 7 + 3, 6 + 4 e 5 + 5 dão 10.
+e| Tenho 7 reais. Para chegar a 10, faltam 3: 7 + 3 = 10.
+q| 6 + ___ dá 10. Qual número falta? | 4 | 3 | 5 | 6 + 4 = 10.
+q| 8 + 2 é igual a: | 10 | 9 | 11 | 8 + 2 = 10.
+q| Tenho 5 ovos. Quantos faltam para 10? | 5 | 4 | 6 | 5 + 5 = 10.
+q| 9 + ___ dá 10. Qual número falta? | 1 | 2 | 0 | 9 + 1 = 10.
+## 1 mat Somar três números
+x| Para somar três números, some dois primeiro. Depois junte o que falta.
+x| Comece pelos que formam 10, se houver.
+e| 7 + 3 + 4. Primeiro 7 + 3 = 10. Depois 10 + 4 = 14.
+q| 5 + 5 + 2 é: | 12 | 10 | 13 | 5 + 5 = 10 e 10 + 2 = 12.
+q| 2 + 3 + 4 é: | 9 | 8 | 10 | 2 + 3 + 4 = 9.
+q| 6 + 4 + 7 é: | 17 | 16 | 18 | 6 + 4 = 10 e 10 + 7 = 17.
+q| 1 ovo, mais 2, mais 3. Quantos ovos? | 6 | 5 | 7 | 1 + 2 + 3 = 6.
+## 1 mat Quanto falta e quanto sobra
+x| Para saber quanto falta ou quanto sobra, faça conta de menos: o maior menos o menor.
+x| Também dá para contar para a frente, do menor até o maior.
+e| Preciso de 9 pratos e tenho 6. 9 - 6 = 3. Faltam 3 pratos.
+q| Há 8 pessoas e 5 cadeiras. Faltam quantas cadeiras? | 3 | 2 | 13 | 8 - 5 = 3.
+q| Tenho R$ 10 e gastei R$ 7. Sobraram: | R$ 3 | R$ 4 | R$ 17 | 10 - 7 = 3.
+q| De 12 pães, comeram 4. Sobraram: | 8 | 7 | 16 | 12 - 4 = 8.
+q| O bolo pede 6 ovos. Tenho 2. Faltam: | 4 | 3 | 8 | 6 - 2 = 4.
+## 1 mat Primeiro, segundo, terceiro
+x| Esses números mostram a ordem: 1º primeiro, 2º segundo, 3º terceiro, 4º quarto, 5º quinto.
+x| Eles aparecem em filas, andares e no dia primeiro do mês.
+e| Na fila: Ana é a 1ª, Bia é a 2ª e Rita é a 3ª.
+q| Quem vem logo depois do 2º? | O 3º | O 1º | O 4º | Depois do segundo vem o terceiro.
+q| Como se lê 5º? | Quinto | Cinco | Cinquenta | 5º é quinto.
+q| Ana é a primeira. Quantas pessoas há na frente dela? | Nenhuma | Uma | Duas | Quem é primeira não tem ninguém na frente.
+q| Moro no 4º andar. Lê-se: | quarto andar | quatorze andar | quatro andares | 4º é quarto.
+## 1 mat Dúzia e meia dúzia
+x| Uma dúzia são 12 coisas. Meia dúzia são 6.
+x| Usamos dúzia para ovos, bananas e laranjas.
+e| Meia dúzia mais meia dúzia: 6 + 6 = 12.
+q| Uma dúzia de ovos são: | 12 ovos | 10 ovos | 6 ovos | Dúzia é 12.
+q| Meia dúzia são: | 6 | 12 | 5 | Metade de 12 é 6.
+q| Comprei uma dúzia de bananas e comi 2. Sobraram: | 10 | 14 | 8 | 12 - 2 = 10.
+q| Duas dúzias são: | 24 | 14 | 20 | 12 + 12 = 24.
+## 1 mat Comparar tamanhos
+x| Podemos comparar sem régua: mais alto, mais baixo, mais curto, mais comprido, mais leve, mais pesado.
+x| Comece os dois do mesmo ponto para a comparação ser justa.
+e| Encoste dois lápis na beira da mesa. O que passar na frente é o mais comprido.
+q| Qual costuma ser mais pesado? | Um saco de arroz | Uma folha de papel | Uma pena | O saco de arroz pesa mais.
+q| Para comparar dois cintos, eu: | alinho uma ponta | olho só a cor | dobro um deles | Com as pontas juntas, a comparação é justa.
+q| Qual costuma ser mais alto? | Uma casa | Uma cadeira | Um copo | A casa é mais alta.
+q| O contrário de comprido é: | curto | pesado | alto | Curto é o contrário de comprido.
+## 1 cie Seres vivos e coisas sem vida
+x| Ser vivo nasce, cresce, precisa de alimento, pode ter filhotes e morre.
+x| Pedra, mesa e copo não têm vida.
+e| A roseira cresce e precisa de água. O vaso não cresce.
+q| Qual é um ser vivo? | Galinha | Pedra | Colher | A galinha nasce, cresce e morre.
+q| Qual não tem vida? | Panela | Formiga | Capim | Panela não cresce nem se alimenta.
+q| A planta é um ser vivo? | Sim | Não | Só quando tem flor | Planta nasce, cresce e morre.
+q| O que todo ser vivo precisa para continuar vivo? | Alimento | Roupa | Casa de tijolo | Sem alimento não há energia para viver.
+## 1 cie Os dentes e a boca
+x| Os dentes cortam e amassam a comida. Escove depois de comer e antes de dormir.
+x| Use fio dental. Dor, sangramento frequente ou ferida que não sara pedem dentista.
+e| Quem usa dentadura também limpa a boca e a dentadura todos os dias.
+q| Quando a escovação é mais importante? | Antes de dormir | Só aos domingos | Só com dor | À noite a boca fica mais seca e a cárie avança mais.
+q| O que limpa entre os dentes? | Fio dental | Palito de fósforo | Água gelada | O fio entra onde a escova não chega.
+q| Ferida na boca que não sara pede: | dentista ou médico | esperar meses | só bala de hortelã | É preciso examinar.
+q| Quem usa dentadura precisa de higiene na boca? | Sim | Não | Só no verão | Gengiva e dentadura também acumulam sujeira.
+## 1 cie Beber água
+x| O corpo perde água no suor, no xixi e na respiração. Por isso precisamos beber todos os dias.
+x| Pessoas idosas podem sentir menos sede. Vale beber aos poucos, mesmo sem vontade. Quem tem limite de líquido dado pelo médico deve seguir o médico.
+e| Deixe um copo ou garrafa à vista. Isso ajuda a lembrar.
+q| O corpo perde água pelo: | suor | cabelo | sapato | O suor é feito de água e sais.
+q| Quem é idoso pode sentir: | menos sede | sede o tempo todo | sede só à noite | A sensação de sede pode diminuir com a idade.
+q| Xixi muito escuro pode ser sinal de: | pouca água | água demais | sono | Com pouca água, o xixi fica concentrado.
+q| Quem tem limite de líquido deve: | seguir o médico | beber sem parar | não beber nada | Em alguns casos o limite é necessário.
+## 1 cie Perigos dentro de casa
+x| Remédio, produto de limpeza e fogo pedem cuidado. Guarde longe das crianças e na embalagem original.
+x| Nunca misture produtos de limpeza. Água sanitária com outros produtos pode soltar gás que faz mal.
+e| Cabo da panela virado para dentro do fogão evita queimadura.
+q| Posso misturar água sanitária com outros produtos? | Não | Sim, limpa mais | Só no banheiro | A mistura pode soltar gás perigoso.
+q| Onde guardar remédio? | Longe das crianças | No chão | Na garrafa de refrigerante | Criança pode confundir com bala.
+q| O cabo da panela deve ficar: | para dentro | para fora | tanto faz | Assim ninguém esbarra.
+q| Qual telefone chama o SAMU? | 192 | 190 | 193 | 192 é SAMU, 190 é polícia e 193 é bombeiros.
+## 1 his Ontem, hoje e amanhã
+x| Ontem já passou. Hoje é agora. Amanhã ainda vem.
+x| Colocar os fatos em ordem ajuda a contar uma história.
+e| Ontem comprei farinha. Hoje faço o bolo. Amanhã levo para a vizinha.
+q| O que já passou? | Ontem | Hoje | Amanhã | Ontem é passado.
+q| Se hoje é segunda, ontem foi: | domingo | terça | sábado | Antes da segunda vem o domingo.
+q| Se hoje é sexta, amanhã será: | sábado | quinta | domingo | Depois da sexta vem o sábado.
+q| O que aconteceu primeiro? | Plantar | Regar a muda | Colher | Primeiro se planta.
+## 1 his Fotos, objetos e lembranças
+x| Fotos, cartas, roupas e objetos antigos contam como as pessoas viviam.
+x| As histórias que os mais velhos contam também ensinam sobre o passado.
+e| Um ferro de passar a brasa mostra como era antes da energia elétrica em casa.
+q| O que ajuda a conhecer o passado da família? | Fotos antigas | A previsão do tempo | O jogo de amanhã | Fotos guardam momentos.
+q| O ferro a brasa era usado para: | passar roupa | cozinhar feijão | iluminar a rua | Ele esquentava com brasa.
+q| A história contada pela avó serve para conhecer o passado? | Sim | Não | Só se for escrita | A fala também é fonte de História.
+q| O que escrever atrás de uma foto? | Data e nomes | O preço do papel | Nada, nunca | Assim outras pessoas saberão quem é.
+## 1 geo Meu endereço
+x| Endereço diz onde fica um lugar: rua, número, bairro, cidade e estado.
+x| O CEP é um número de 8 algarismos que ajuda a carta e a encomenda a chegar.
+e| Rua das Flores, 25, Centro, Santos, SP.
+q| No exemplo, qual é o número da casa? | 25 | SP | Centro | O número vem depois da rua.
+q| Quantos algarismos tem o CEP? | 8 | 5 | 11 | CEP tem 8 algarismos.
+q| SP é a sigla de: | São Paulo | Santa Paula | Sergipe | SP é a sigla do estado.
+q| Para receber encomenda, preciso dar: | o endereço completo | só o nome da rua | a senha do banco | Senha nunca se passa a ninguém.
+## 1 geo A rua: quem faz o quê
+x| Na rua e no bairro há escola, posto de saúde, mercado, igreja, praça e ponto de ônibus.
+x| Cada lugar tem uma função. Saber isso ajuda a resolver as coisas.
+e| Vacina é no posto de saúde. Matrícula é na escola.
+q| Onde se toma vacina? | No posto de saúde | Na padaria | Na praça | O posto aplica vacinas.
+q| Onde se faz matrícula? | Na escola | No mercado | No ponto de ônibus | A escola cuida da matrícula.
+q| Onde se espera o ônibus? | No ponto | No posto de saúde | No meio da rua | O ponto é o lugar seguro.
+q| Quem apaga incêndio? | Bombeiros | Carteiros | Padeiros | Bombeiros: telefone 193.
+## 1 geo Campo e cidade: primeiras diferenças
+x| No campo há mais plantação e criação de animais. Na cidade há mais prédios, lojas e trânsito.
+x| Um depende do outro: a comida vem do campo, e muitos produtos vêm da cidade.
+e| O leite sai da fazenda, passa pela fábrica e chega ao mercado.
+q| Onde há mais plantações? | No campo | No centro da cidade | No shopping | As plantações ficam no campo.
+q| De onde vem o milho? | Do campo | Da farmácia | Do banco | O milho é plantado.
+q| Campo e cidade: | dependem um do outro | não têm ligação | são iguais | Um fornece o que o outro precisa.
+q| O leite, antes do mercado, passa: | pela fábrica | pela escola | pelo cinema | Lá ele é tratado e embalado.
+## 2 por G e GU, J e G
+x| G antes de A, O, U tem som de gato. Antes de E e I, tem som de J: gelo, girafa.
+x| Para manter o som de gato antes de E e I, use GU: guerra, guitarra.
+e| Gato, gelo, foguete, janela.
+q| Qual está certa? | foguete | fogete | fojete | Antes de E, o som de gato pede GU.
+q| Complete: ___elo, água dura e fria. | g | gu | j | Gelo se escreve com G.
+q| Qual começa com som de J? | girafa | gato | gola | Antes de I, o G tem som de J.
+q| Qual está certa? | janela | ganela | guanela | Janela é com J.
+## 2 por Palavras com X e CH
+x| X e CH podem ter o mesmo som: xícara, chuva. Só conhecendo a palavra dá para saber.
+x| Uma ajuda: depois de EN no começo, quase sempre é X: enxada, enxame.
+e| Chave, chinelo, caixa, peixe.
+q| Qual está certa? | chuva | xuva | suva | Chuva é com CH.
+q| Qual está certa? | peixe | peiche | peise | Peixe é com X.
+q| Qual está certa? | enxada | enchada | ensada | Depois de EN vem X.
+q| Qual está certa? | chave | xave | jave | Chave é com CH.
+## 2 por Som de Z: S ou Z
+x| O S entre duas vogais tem som de Z: casa, mesa, rosa.
+x| Outras palavras usam o próprio Z: azeite, beleza, dez.
+e| Casa com S, azul com Z. O som é o mesmo.
+q| Qual está certa? | mesa | meza | messa | S entre vogais tem som de Z.
+q| Qual está certa? | azeite | aseite | asseite | Azeite é com Z.
+q| Qual está certa? | rosa | roza | rossa | Rosa é com S.
+q| Qual está certa? | beleza | belesa | belessa | Beleza, com Z, vem de belo.
+## 2 por L ou U no fim
+x| No fim da sílaba, L e U soam parecidos: mel, céu.
+x| Pense no plural: papel vira papéis, tem L. Céu vira céus, tem U.
+e| Jornal, jornais. Chapéu, chapéus.
+q| Qual está certa? | papel | papeu | papeo | Papel, papéis: é com L.
+q| Qual está certa? | chapéu | chapél | chapéo | Chapéu, chapéus: é com U.
+q| Qual está certa? | alface | auface | aoface | Alface é com L.
+q| O plural de jornal é: | jornais | jornaus | jornales | AL vira AIS.
+## 2 por Encontro de letras: BR, CR, PL
+x| Às vezes duas consoantes ficam juntas no mesmo pedaço: bra, cre, pla, tro.
+x| Fale as duas, sem engolir a segunda.
+e| Prato, blusa, planta, troco, cravo.
+q| Onde se põe a comida? | prato | parto | pato | Prato tem PR no começo.
+q| Qual está certa? | bicicleta | bicicreta | biciqueta | O encontro é CL.
+q| Como se separa planta? | plan-ta | p-lanta | pla-nta | PL fica junto.
+q| Qual está certa? | problema | pobrema | poblema | Problema tem PR e BL.
+## 2 por Ponto, vírgula e interrogação
+x| O ponto termina. A vírgula faz uma pausa curta. A interrogação faz pergunta. A exclamação mostra emoção.
+x| Trocar o sinal muda o sentido.
+e| Você vem. Você vem? Você vem!
+q| Qual é pergunta? | Você quer café? | Você quer café. | Você quer café! | O sinal ? marca a pergunta.
+q| Qual sinal separa os itens de uma lista? | Vírgula | Interrogação | Exclamação | Arroz, feijão, ovos.
+q| Que susto___ Qual sinal combina? | ! | ? | , | Susto é emoção.
+q| O que o ponto mostra? | A frase acabou | É uma pergunta | Falta algo | Ponto encerra.
+## 2 por Ler um convite
+x| Convite diz o que é, quem convida, o dia, a hora e o lugar.
+x| Leia procurando essas respostas.
+e| Venha ao meu aniversário! Sábado, 10 de maio, às 16h, na Rua do Sol, 12. Ana.
+q| Quem está convidando? | Ana | Sol | Maio | O nome vem no fim.
+q| Que horas é a festa? | 16h | 10h | 12h | Está escrito às 16h.
+q| Em que dia da semana? | Sábado | Domingo | Sexta | Sábado, 10 de maio.
+q| Onde é? | Rua do Sol, 12 | Rua Ana, 16 | Praça de Maio | O lugar está depois da hora.
+## 2 por Escrever um recado
+x| Recado é curto: para quem é, o assunto e quem escreveu.
+x| Se for urgente, escreva a hora e o telefone.
+e| João, fui ao posto. Volto às 11h. O almoço está no forno. Mãe.
+q| O recado é para quem? | João | Mãe | O posto | O nome vem no começo.
+q| Quem escreveu? | A mãe | João | O médico | Quem escreve assina no fim.
+q| Que horas ela volta? | 11h | 12h | 1h | Está escrito no recado.
+q| O que não pode faltar? | Quem escreveu | Um desenho | A cor da caneta | Sem nome, não se sabe de quem é.
+## 2 por Família de palavras
+x| Palavras da mesma família nascem de uma palavra principal.
+x| Isso ajuda a entender e a escrever.
+e| Pão, padeiro, padaria. Flor, florista, floricultura.
+q| Qual é da família de pedra? | pedreiro | pedal | perda | Pedreiro vem de pedra.
+q| Quem vende flores é: | florista | floresta | florada | Florista trabalha com flores.
+q| Sapateiro vem de: | sapato | sapo | sapeca | Sapateiro conserta sapato.
+q| Qual é da família de leite? | leiteiro | leitura | leito | Leiteiro vende leite.
+## 2 mat Ler e escrever números até 1.000
+x| Primeiro leia a centena, depois a dezena e a unidade.
+x| 100 cem, 200 duzentos, 300 trezentos, 400 quatrocentos, 500 quinhentos.
+e| 347: trezentos e quarenta e sete. 300 + 40 + 7 = 347.
+q| Duzentos e seis é: | 206 | 260 | 2006 | 200 + 6 = 206.
+q| Como se lê 530? | Quinhentos e trinta | Cinquenta e três | Quinhentos e três | 500 + 30 = 530.
+q| 400 + 50 + 2 é: | 452 | 425 | 4502 | 400 + 50 + 2 = 452.
+q| Qual é maior? | 710 | 701 | 699 | 701 e 699 são menores que 710.
+## 2 mat Somar de cabeça
+x| Quebre o número em dezena e unidade. Some as dezenas, depois as unidades.
+x| Assim não precisa de papel para contas do dia a dia.
+e| 25 + 32. 20 + 30 = 50. 5 + 2 = 7. 50 + 7 = 57.
+q| 30 + 45 é: | 75 | 65 | 85 | 30 + 45 = 75.
+q| 24 + 15 é: | 39 | 49 | 38 | 20 + 10 = 30 e 4 + 5 = 9.
+q| 50 + 28 é: | 78 | 68 | 88 | 50 + 28 = 78.
+q| 19 + 20 é: | 39 | 29 | 49 | 19 + 20 = 39.
+## 2 mat Tirar de cabeça
+x| Tire primeiro as dezenas, depois as unidades.
+x| Confira somando de volta.
+e| 68 - 25. 68 - 20 = 48. 48 - 5 = 43. Confira: 43 + 25 = 68.
+q| 90 - 40 é: | 50 | 40 | 60 | 90 - 40 = 50.
+q| 57 - 12 é: | 45 | 55 | 35 | 57 - 10 = 47 e 47 - 2 = 45.
+q| 76 - 30 é: | 46 | 36 | 73 | 76 - 30 = 46.
+q| Como conferir 43 vindo de 68 - 25? | 43 + 25 | 43 - 25 | 68 + 25 | 43 + 25 = 68.
+## 2 mat Grupos iguais: a ideia de vezes
+x| Multiplicar é somar grupos iguais.
+x| 3 sacolas com 4 pães cada: 4 + 4 + 4. É o mesmo que 3 vezes 4.
+e| 3 × 4 = 12.
+q| 2 caixas com 5 lápis dão: | 10 | 7 | 25 | 2 × 5 = 10.
+q| 3 + 3 + 3 + 3 é igual a: | 4 × 3 | 3 + 4 | 3 × 3 | São 4 grupos de 3.
+q| 4 mesas com 4 cadeiras dão: | 16 | 8 | 12 | 4 × 4 = 16.
+q| 5 × 2 é: | 10 | 7 | 52 | 2 + 2 + 2 + 2 + 2 = 10.
+## 2 mat Repartir: a ideia de dividir
+x| Dividir é repartir em partes iguais.
+x| Dê um para cada pessoa, volte ao começo e repita até acabar.
+e| 12 balas para 3 crianças: 4 para cada. 12 ÷ 3 = 4.
+q| 10 pães para 2 pessoas: cada uma recebe | 5 | 8 | 12 | 10 ÷ 2 = 5.
+q| 9 laranjas em 3 sacolas iguais: cada uma tem | 3 | 6 | 27 | 9 ÷ 3 = 3.
+q| 8 biscoitos para 4 pessoas: cada uma recebe | 2 | 4 | 12 | 8 ÷ 4 = 2.
+q| Dividir é: | repartir igual | juntar tudo | tirar um | As partes ficam iguais.
+## 2 mat Trocar notas e moedas
+x| Trocar é ter o mesmo valor com outras notas.
+x| Uma nota de R$ 10 vale 2 de R$ 5 ou 5 de R$ 2.
+e| R$ 20 é igual a 10 + 5 + 5 = 20.
+q| Uma nota de R$ 50 vale quantas de R$ 10? | 5 | 10 | 4 | 10 + 10 + 10 + 10 + 10 = 50.
+q| Quantas moedas de R$ 1 valem R$ 5? | 5 | 1 | 10 | 1 + 1 + 1 + 1 + 1 = 5.
+q| Duas moedas de 50 centavos valem: | R$ 1 | R$ 2 | R$ 50 | 50 + 50 = 100 centavos, que é R$ 1.
+q| R$ 20 + R$ 10 + R$ 5 dão: | R$ 35 | R$ 30 | R$ 45 | 20 + 10 + 5 = 35.
+## 2 mat Meia hora e quinze minutos
+x| Uma hora tem 60 minutos. Meia hora tem 30. Um quarto de hora tem 15.
+x| 15h é 3 da tarde: tire 12 da hora.
+e| 14h30 é duas e meia da tarde.
+q| Meia hora são: | 30 minutos | 50 minutos | 15 minutos | Metade de 60 é 30.
+q| 17h é: | 5 da tarde | 7 da noite | 5 da manhã | 17 - 12 = 5.
+q| Saí às 8h e levei meia hora. Cheguei às: | 8h30 | 9h | 7h30 | 8h mais 30 minutos.
+q| Dois quartos de hora são: | 30 minutos | 15 minutos | 45 minutos | 15 + 15 = 30.
+## 2 mat Medir com régua e fita
+x| Coisas pequenas medimos em centímetros. Um metro tem 100 centímetros.
+x| Comece sempre do zero da régua, não da ponta.
+e| Uma porta tem perto de 2 metros de altura.
+q| Um metro tem: | 100 centímetros | 10 centímetros | 1.000 centímetros | 1 metro é 100 cm.
+q| Onde começo a medir na régua? | No zero | No 1 | Na ponta de plástico | O zero é o começo.
+q| Para medir um tecido grande, uso: | fita métrica | termômetro | balança | A fita mede comprimento.
+q| 2 metros são: | 200 cm | 20 cm | 2.000 cm | 100 + 100 = 200.
+## 2 mat Problemas de mais e de menos
+x| Leia duas vezes. O que a pergunta quer? Juntou, ganhou, somou: conta de mais. Gastou, perdeu, faltou: conta de menos.
+x| Depois veja se a resposta faz sentido.
+e| Tinha R$ 40 e ganhei R$ 15. 40 + 15 = 55.
+q| Tinha R$ 60 e gastei R$ 25. Fiquei com: | R$ 35 | R$ 85 | R$ 45 | 60 - 25 = 35.
+q| Na sala há 18 homens e 21 mulheres. São quantas pessoas? | 39 | 3 | 38 | 18 + 21 = 39.
+q| Ana tem 70 anos e Rita tem 58. Qual a diferença? | 12 anos | 128 anos | 22 anos | 70 - 58 = 12.
+q| Comprei 24 ovos e quebraram 3. Sobraram: | 21 | 27 | 20 | 24 - 3 = 21.
+## 2 cie Animais que ajudam e que prejudicam
+x| Abelhas levam pólen de flor em flor e ajudam a formar frutos. Minhocas melhoram a terra.
+x| Rato, barata e alguns mosquitos podem levar doença. Limpeza e lixo fechado ajudam a evitar.
+e| Sem abelha, muitas plantas dariam menos frutos.
+q| O que a abelha faz pelas plantas? | Leva pólen | Come a raiz | Seca a folha | Assim o fruto se forma.
+q| O que atrai rato? | Lixo aberto | Casa limpa | Água fechada | Comida e lixo atraem.
+q| A minhoca na horta: | ajuda a terra | mata a planta | traz dengue | Ela abre caminhos para ar e água.
+q| Qual pode levar doença? | Barata | Joaninha | Borboleta | A barata passa por lugares sujos.
+## 2 cie De onde vêm as coisas
+x| Papel vem da madeira. Vidro vem da areia. Plástico vem, em geral, do petróleo. Metal vem de rochas.
+x| Tudo sai da natureza, por isso vale usar bem e reaproveitar.
+e| A lata de alumínio pode ser derretida e virar outra lata.
+q| De onde vem o papel? | Da madeira | Da areia | Do petróleo | A madeira vira polpa e papel.
+q| O vidro é feito com: | areia | leite | algodão | A areia derrete em muito calor.
+q| O plástico vem, em geral, do: | petróleo | milho verde | sal | Petróleo é a principal origem.
+q| Lata usada pode: | virar outra lata | só ir para o rio | virar papel | O metal é reciclado.
+## 2 cie Quente e frio com segurança
+x| Febre é o corpo mais quente que o normal. A mão engana: use o termômetro.
+x| Febre a partir de 37,8 graus merece atenção. Procure atendimento se durar, for alta ou vier com falta de ar, confusão ou dor forte.
+e| O termômetro marca 38,5. É febre.
+q| O que mede febre? | Termômetro | Balança | Relógio | Ele mede a temperatura.
+q| 38,5 graus no corpo é: | febre | normal | frio | Passou de 37,8.
+q| Febre com falta de ar pede: | atendimento | esperar uma semana | banho gelado e só | É sinal de alerta.
+q| Comida quente vai direto para o chão perto de criança? | Não | Sim | Só sopa | Há risco de queimadura.
+## 2 cie Luz e sombra
+x| A luz vem do Sol, da lâmpada ou da vela. Quando algo tampa a luz, forma sombra.
+x| A sombra muda durante o dia porque o Sol parece mudar de lugar no céu.
+e| Perto do meio-dia a sombra é curta. No fim da tarde é comprida.
+q| O que forma a sombra? | Algo que tampa a luz | A água | O vento | Sem luz atrás do objeto, fica escuro.
+q| No fim da tarde a sombra é: | comprida | bem curta | colorida | O Sol está baixo.
+q| Qual é fonte de luz natural? | O Sol | A lâmpada | A lanterna | O Sol é da natureza.
+q| Vidro limpo deixa passar: | a luz | o ferro | nada | Por isso vemos através dele.
+## 2 his O trabalho ontem e hoje
+x| Muitas profissões mudaram. Havia acendedor de lampião e datilógrafo. Hoje há motorista de aplicativo e técnico de celular.
+x| A máquina mudou o jeito de trabalhar, mas o cuidado das pessoas continua importante.
+e| O datilógrafo escrevia na máquina. Hoje se usa o computador.
+q| O que o datilógrafo usava? | Máquina de escrever | Enxada | Celular | Ele batia textos na máquina.
+q| Qual profissão é mais nova? | Técnico de celular | Pedreiro | Padeiro | O celular é recente.
+q| O acendedor de lampião cuidava: | da luz da rua | da água | do trem | Antes da luz elétrica.
+q| Por que as profissões mudam? | As máquinas e costumes mudam | O mês acaba | As letras mudam | O trabalho acompanha o tempo.
+## 2 his Festas do Brasil
+x| Festas contam a história de um povo: festa junina, carnaval, folia de reis, bumba meu boi.
+x| Muitas misturam costumes indígenas, africanos e europeus.
+e| Na festa junina há milho, quadrilha e fogueira.
+q| Qual comida é típica da festa junina? | Pamonha | Peru de Natal | Ovo de Páscoa | É feita de milho.
+q| A dança da festa junina é: | quadrilha | frevo | valsa | A quadrilha é dançada em pares.
+q| As festas brasileiras vêm de: | vários povos | um povo só | nenhum povo | Há mistura de costumes.
+q| O bumba meu boi é uma: | festa popular | receita | prova de corrida | Conta a história de um boi.
+## 2 geo Os quatro pontos: norte, sul, leste e oeste
+x| O Sol aparece do lado leste e some do lado oeste.
+x| Aponte o braço direito para onde o Sol nasce. Na frente fica o norte, atrás o sul e à esquerda o oeste.
+e| Se o quarto pega sol de manhã, a janela está para o lado leste.
+q| De que lado o Sol nasce? | Leste | Oeste | Sul | O Sol aparece a leste.
+q| De que lado o Sol se põe? | Oeste | Leste | Norte | Ele some a oeste.
+q| O contrário do norte é: | sul | leste | oeste | Norte e sul são opostos.
+q| Quarto com sol de manhã fica para: | leste | oeste | sul | A manhã começa a leste.
+## 2 geo Tempo: chuva, vento e previsão
+x| A previsão diz se deve chover, a temperatura mínima e a máxima.
+x| Chance de chuva de 80% é alta: leve guarda-chuva. Em temporal, fique longe de árvore e de água correndo na rua.
+e| Mínima 15, máxima 27. De manhã faz frio, à tarde esquenta.
+q| Máxima de 32 quer dizer: | o mais quente do dia | o mais frio | hora da chuva | Máxima é a maior temperatura.
+q| Chance de chuva de 80% é: | alta | baixa | nenhuma | 80 em 100 é muito.
+q| Com enchente na rua, eu: | não atravesso | atravesso depressa | entro para brincar | A água pode arrastar e tem doença.
+q| Durante raios, evito: | ficar sob árvore | ficar em casa | sentar no sofá | Árvore pode atrair raio.
+## 2 geo Água que chega em casa
+x| A água sai do rio ou da represa, é limpa na estação e chega pelos canos.
+x| Depois de usada, vira esgoto, que precisa ser tratado antes de voltar ao rio.
+e| Rio, estação de tratamento, caixa-d'água, torneira.
+q| Onde a água é limpa? | Na estação de tratamento | No esgoto | Na torneira | Lá tiram sujeira e micróbios.
+q| Água usada na pia vira: | esgoto | chuva na hora | água potável | Ela vai pelo ralo.
+q| A caixa-d'água deve ficar: | tampada e limpa | aberta | cheia de folhas | Aberta, cria mosquito.
+q| O esgoto sem tratamento: | suja o rio | limpa o rio | vira areia | Leva doença e sujeira.
+## 3 por Aumentar e diminuir: casinha, casarão
+x| Para diminuir, usamos INHO e INHA: casinha. Para aumentar, ÃO: casarão.
+x| O diminutivo também pode mostrar carinho: avozinha.
+e| Pé, pezinho, pezão.
+q| O diminutivo de gato é: | gatinho | gatão | gateiro | INHO diminui.
+q| O aumentativo de casa é: | casarão | casinha | caseiro | ÃO aumenta.
+q| Cafezinho, no convite, mostra: | carinho | raiva | tamanho enorme | É um jeito afetuoso.
+q| O diminutivo de flor é: | florzinha | florão | florista | Flor vira florzinha.
+## 3 por Palavras que dão qualidade
+x| Adjetivo diz como a coisa é: bonita, velho, quente.
+x| Ele combina com o nome: menina alta, meninos altos.
+e| A sopa quente. O pão macio.
+q| Qual é a qualidade em "blusa azul"? | azul | blusa | a | Azul diz como é a blusa.
+q| Qual está certa? | meninas altas | meninas alto | menina altos | Os dois no feminino e plural.
+q| O contrário de limpo é: | sujo | claro | novo | Sujo é o oposto.
+q| "Rua escura". Escura diz: | como é a rua | onde é a rua | quem passa | É uma qualidade.
+## 3 por Quem fala: eu, você, ele, nós
+x| Esses são os pronomes. Eles ficam no lugar do nome.
+x| O verbo muda junto: eu canto, ele canta, nós cantamos.
+e| Maria chegou. Ela trouxe bolo.
+q| Troque "Pedro" por um pronome: Pedro saiu. | Ele saiu | Ela saiu | Nós saiu | Pedro é ele.
+q| Qual está certa? | Nós vamos | Nós vai | Nós vou | Nós pede vamos.
+q| "Eu e Ana" vira: | nós | eles | você | Quem fala está no grupo.
+q| Qual está certa? | Eles chegaram | Eles chegou | Eles chegamos | Eles pede chegaram.
+## 3 por Travessão: quem está falando
+x| O travessão é um traço comprido. Ele mostra que alguém vai falar.
+x| Cada vez que muda quem fala, começa outra linha.
+e| — Bom dia, dona Rosa! — Bom dia! Quer pão?
+q| O travessão mostra: | uma fala | uma conta | o fim do livro | Ele abre a fala.
+q| No exemplo, quem é cumprimentada? | Dona Rosa | O padeiro | O pão | O nome está na fala.
+q| Depois da fala de uma pessoa, a outra: | começa com outro travessão | continua sem sinal | usa til | Cada fala tem seu travessão.
+q| "Quer pão?" é: | pergunta | ordem | lista | Tem interrogação.
+## 3 por Ler uma receita
+x| Receita tem duas partes: ingredientes e modo de fazer.
+x| Leia tudo antes. Siga a ordem dos passos.
+e| Suco: 4 laranjas e 1 copo de água. Esprema as laranjas. Junte a água. Mexa.
+q| Quantas laranjas vão no suco? | 4 | 1 | 2 | Está nos ingredientes.
+q| O que se faz primeiro? | Espremer as laranjas | Mexer | Juntar a água | É o primeiro passo.
+q| Onde está o que preciso comprar? | Nos ingredientes | No modo de fazer | No título | A lista fica ali.
+q| Por que ler tudo antes? | Para não faltar nada | Para demorar | Para decorar | Assim você separa tudo.
+## 3 por Fábula: a história com lição
+x| Fábula é uma história curta, em geral com bichos que falam. No fim há uma lição, a moral.
+x| Leia: Uma formiga caiu na água. A pomba jogou uma folha e salvou a formiga. Dias depois, a formiga picou o pé de um caçador, e a pomba escapou.
+e| Moral: quem ajuda também é ajudado.
+q| Quem caiu na água? | A formiga | A pomba | O caçador | Está no começo da história.
+q| Como a pomba ajudou? | Jogou uma folha | Picou o caçador | Voou embora | A folha virou um barco.
+q| Qual é a lição? | Quem ajuda é ajudado | Não beba água | Formiga é brava | Uma ajudou a outra.
+q| Na fábula, em geral, os personagens são: | bichos que falam | só reis | máquinas | É a marca da fábula.
+## 3 por Onde, quando e como
+x| Algumas palavras contam onde, quando e como algo acontece.
+x| Onde: aqui, ali, longe. Quando: hoje, cedo, depois. Como: bem, devagar, depressa.
+e| Hoje ela caminhou devagar até ali.
+q| Cedo responde: | quando? | onde? | quem? | Cedo é tempo.
+q| Devagar responde: | como? | quando? | quanto? | É o modo de fazer.
+q| Longe responde: | onde? | quem? | quando? | Longe é lugar.
+q| Em "Ontem choveu muito", quando choveu? | Ontem | Muito | Choveu | Ontem mostra o tempo.
+## 3 por Mas ou mais
+x| Mais é o contrário de menos. Mas quer dizer porém.
+x| Teste: troque por porém. Se der certo, escreva mas.
+e| Quero mais café, mas o bule está vazio.
+q| Fui à feira, ___ esqueci a sacola. | mas | mais | más | Cabe porém.
+q| Quero ___ um pão. | mais | mas | más | É quantidade.
+q| O contrário de menos é: | mais | mas | maus | Mais aumenta.
+q| Estudou, ___ ficou com dúvida. | mas | mais | mal | Cabe porém.
+## 3 por Junto ou separado
+x| Algumas escritas confundem: de repente, por isso, a partir e com certeza são separadas.
+x| Embaixo e agora são juntas.
+e| De repente começou a chover. Por isso voltei.
+q| Qual está certa? | de repente | derrepente | derepente | Duas palavras.
+q| Qual está certa? | com certeza | concerteza | comcerteza | Duas palavras.
+q| Qual está certa? | por isso | porisso | porizo | Duas palavras.
+q| Qual está certa? | a partir de hoje | apartir de hoje | há partir de hoje | A partir é separado.
+## 3 mat Tabuada para memorizar
+x| Aprenda poucas por dia. A ordem não muda o resultado: 3 × 7 e 7 × 3 são iguais.
+x| Por isso, quem sabe uma já sabe a outra.
+e| 6 × 7 = 42 e 7 × 6 = 42.
+q| 7 × 8 é: | 56 | 54 | 48 | 7 × 8 = 56.
+q| Se 9 × 4 = 36, então 4 × 9 é: | 36 | 13 | 45 | A ordem não muda.
+q| 6 × 6 é: | 36 | 12 | 30 | 6 × 6 = 36.
+q| 8 × 9 é: | 72 | 81 | 63 | 8 × 9 = 72.
+## 3 mat Dividir usando a tabuada
+x| Dividir é a tabuada ao contrário.
+x| Para 24 ÷ 6, pense: 6 vezes quanto dá 24?
+e| 6 × 4 = 24, então 24 ÷ 6 = 4.
+q| 35 ÷ 5 é: | 7 | 6 | 8 | 5 × 7 = 35.
+q| 42 ÷ 7 é: | 6 | 7 | 5 | 7 × 6 = 42.
+q| 81 ÷ 9 é: | 9 | 8 | 7 | 9 × 9 = 81.
+q| 32 ÷ 4 é: | 8 | 6 | 9 | 4 × 8 = 32.
+## 3 mat Divisão com sobra
+x| Nem sempre dá para repartir tudo. O que fica é o resto.
+x| O resto é sempre menor que o número que divide.
+e| 17 ovos em caixas de 6: enchem 2 caixas, 2 × 6 = 12, e sobram 17 - 12 = 5.
+q| 13 balas para 4 crianças: sobram | 1 | 3 | 0 | 4 × 3 = 12 e 13 - 12 = 1.
+q| 20 pães em sacos de 6: quantos sacos cheios? | 3 | 4 | 2 | 6 × 3 = 18, e o quarto não enche.
+q| 15 ÷ 5 tem resto: | 0 | 5 | 3 | 5 × 3 = 15, não sobra.
+q| Dividindo por 4, o resto pode ser: | 3 | 4 | 6 | O resto é menor que 4.
+## 3 mat Dobro, triplo e metade
+x| Dobro é 2 vezes. Triplo é 3 vezes. Metade é dividir por 2.
+x| Serve para mudar o tamanho de uma receita.
+e| A receita pede 3 ovos. O dobro pede 2 × 3 = 6 ovos.
+q| O triplo de 5 é: | 15 | 10 | 8 | 3 × 5 = 15.
+q| A metade de 18 é: | 9 | 8 | 36 | 18 ÷ 2 = 9.
+q| O dobro de 25 é: | 50 | 45 | 27 | 2 × 25 = 50.
+q| Receita com 4 xícaras. Metade leva: | 2 | 8 | 3 | 4 ÷ 2 = 2.
+## 3 mat Arredondar para calcular rápido
+x| Arredondar é trocar por um número redondo perto.
+x| No mercado, isso mostra se o dinheiro dá antes de chegar ao caixa.
+e| R$ 19 e R$ 31 viram 20 + 30 = 50. O total deve ser perto de R$ 50.
+q| 48 arredondado para a dezena é: | 50 | 40 | 60 | 48 está mais perto de 50.
+q| 72 arredondado para a dezena é: | 70 | 80 | 100 | 72 está mais perto de 70.
+q| 29 + 41 dá perto de: | 70 | 50 | 90 | 30 + 40 = 70.
+q| Arredondar dá: | um valor próximo | o valor exato | sempre zero | É uma estimativa.
+## 3 mat Problemas com vezes
+x| Quando a mesma quantidade se repete, multiplique.
+x| Preço de um vezes a quantidade dá o total.
+e| 4 litros de leite a R$ 6 cada: 4 × 6 = 24. São R$ 24.
+q| 3 passagens a R$ 5: | R$ 15 | R$ 8 | R$ 35 | 3 × 5 = 15.
+q| 6 caixas com 12 ovos têm: | 72 ovos | 18 ovos | 62 ovos | 6 × 12 = 72.
+q| 7 dias, 2 comprimidos por dia: | 14 | 9 | 16 | 7 × 2 = 14.
+q| 5 camisas a R$ 20: | R$ 100 | R$ 25 | R$ 120 | 5 × 20 = 100.
+## 3 mat Problemas de dois passos
+x| Alguns problemas pedem duas contas. Faça uma de cada vez e anote o primeiro resultado.
+x| Pergunte: o que preciso saber antes?
+e| Comprei 3 pães de R$ 2 e paguei com R$ 10. 3 × 2 = 6. 10 - 6 = 4 de troco.
+q| 2 cafés de R$ 4, pago com R$ 20. O troco é: | R$ 12 | R$ 16 | R$ 8 | 2 × 4 = 8 e 20 - 8 = 12.
+q| Tinha 30, gastei 12 e ganhei 5. Fiquei com: | 23 | 13 | 47 | 30 - 12 = 18 e 18 + 5 = 23.
+q| 3 caixas com 6 ovos, 2 quebraram. Sobraram: | 16 | 18 | 11 | 3 × 6 = 18 e 18 - 2 = 16.
+q| R$ 40 divididos por 4 pessoas, mais R$ 3 de cada. Cada uma paga: | R$ 13 | R$ 10 | R$ 11 | 40 ÷ 4 = 10 e 10 + 3 = 13.
+## 3 mat Pesar: quilo e gramas
+x| 1 quilo tem 1.000 gramas. Meio quilo tem 500 gramas.
+x| Um quarto de quilo tem 250 gramas.
+e| 500 + 500 = 1000 gramas, que é 1 quilo.
+q| Meio quilo de carne são: | 500 g | 50 g | 1.500 g | Metade de 1.000.
+q| 2 quilos são: | 2.000 g | 200 g | 20 g | 1000 + 1000 = 2000.
+q| Quantos pacotes de 250 g fazem 1 kg? | 4 | 2 | 5 | 250 × 4 = 1000.
+q| O queijo custa R$ 40 o quilo. Meio quilo custa: | R$ 20 | R$ 40 | R$ 10 | 40 ÷ 2 = 20.
+## 3 mat Ler gráfico de barras
+x| No gráfico de barras, a barra mais alta mostra a maior quantidade.
+x| Leia o título, o nome de cada barra e o número.
+e| Vendas: segunda 10, terça 25, quarta 15. A barra mais alta é a de terça.
+q| No exemplo, qual dia vendeu menos? | Segunda | Terça | Quarta | 10 é o menor.
+q| Quanto vendeu nos três dias? | 50 | 40 | 45 | 10 + 25 + 15 = 50.
+q| Terça vendeu quanto a mais que quarta? | 10 | 15 | 5 | 25 - 15 = 10.
+q| A barra mais baixa mostra: | a menor quantidade | a maior | o título | Altura é quantidade.
+## 3 cie O solo e a horta
+x| Terra boa tem ar, água, restos de plantas e bichinhos. É isso que alimenta a planta.
+x| Dá para plantar em vaso com furo embaixo, para a água não apodrecer a raiz.
+e| Cebolinha em vaso: sol, pouca água por vez e terra fofa.
+q| Para que serve o furo do vaso? | Sair a água que sobra | Entrar luz | Enfeitar | Água parada apodrece a raiz.
+q| O que melhora a terra? | Casca e folhas compostadas | Plástico | Óleo de fritura | O composto vira adubo.
+q| A planta tira do solo: | água e sais | carne | luz | A raiz absorve água e sais.
+q| Onde dá para plantar cebolinha? | Em vaso ao sol | No armário escuro | Na geladeira | Ela precisa de luz.
+## 3 cie Animais com osso e sem osso
+x| Vertebrados têm coluna de ossos ou cartilagem: peixe, sapo, cobra, galinha, cachorro.
+x| Invertebrados não têm: minhoca, inseto, aranha, caracol.
+e| Passe a mão nas costas: os ossinhos são a coluna.
+q| Qual tem coluna? | Cachorro | Minhoca | Formiga | O cachorro é vertebrado.
+q| Qual não tem ossos? | Minhoca | Sapo | Peixe | Ela é invertebrada.
+q| A galinha é: | vertebrada | invertebrada | uma planta | Tem coluna.
+q| O ser humano é: | vertebrado | invertebrado | inseto | Temos coluna.
+## 3 cie O ar que respiramos
+x| O ar não se vê, mas ocupa espaço. Encha um saco e feche: há ar dentro.
+x| Precisamos do oxigênio do ar. Fumaça e poeira fazem mal ao pulmão.
+e| Queimar lixo solta fumaça tóxica e prejudica os vizinhos.
+q| De que gás precisamos ao respirar? | Oxigênio | Fumaça | Gás de cozinha | O corpo usa oxigênio.
+q| O ar ocupa espaço? | Sim | Não | Só com vento | O saco cheio mostra isso.
+q| Queimar lixo: | faz mal | limpa o ar | é obrigatório | A fumaça é tóxica.
+q| Vento é: | ar em movimento | água no céu | luz | O ar se move de um lugar a outro.
+## 3 cie Energia elétrica com cuidado
+x| Eletricidade ajuda, mas dá choque. Mão molhada e fio descascado são perigo.
+x| Muitos aparelhos na mesma tomada esquentam o fio e podem causar incêndio.
+e| Para trocar a lâmpada, desligue antes a chave de luz.
+q| Antes de trocar a lâmpada, eu: | desligo a chave | molho a mão | abro a torneira | Sem energia não há choque.
+q| Fio descascado: | precisa de conserto | não tem problema | só no verão | Pode dar choque.
+q| Muitos aparelhos em uma tomada podem: | causar incêndio | gastar menos | esfriar a casa | O fio esquenta.
+q| Se alguém está levando choque, primeiro: | desligo a energia | puxo a pessoa com a mão | jogo água | Tocar passa o choque para você.
+## 3 his A chegada dos portugueses
+x| Em 22 de abril de 1500, os navios de Pedro Álvares Cabral chegaram ao litoral da Bahia.
+x| A terra já era habitada por muitos povos indígenas. Por isso muita gente prefere dizer chegada, e não descobrimento.
+e| Pero Vaz de Caminha escreveu uma carta ao rei contando o que viu.
+q| Em que ano foi? | 1500 | 1822 | 1889 | 22 de abril de 1500.
+q| Quem já morava aqui? | Povos indígenas | Ninguém | Italianos | Havia milhões de pessoas.
+q| Quem comandava os navios? | Cabral | Caminha | Dom Pedro | Pedro Álvares Cabral.
+q| Quem escreveu a carta ao rei? | Pero Vaz de Caminha | Tiradentes | Zumbi | A carta descreve a terra e as pessoas.
+## 3 his Os africanos e a formação do Brasil
+x| Milhões de africanos foram trazidos à força e escravizados. Trabalharam em engenhos, minas e cidades.
+x| Resistiram e formaram quilombos. Sua cultura está na comida, na música, na língua e na religião.
+e| Palavras como moleque, cafuné e samba vieram de línguas africanas.
+q| Como os africanos vieram para o Brasil colonial? | À força | A passeio | Para estudar | Foram escravizados.
+q| O que era um quilombo? | Comunidade de resistência | Navio | Moeda | Ali viviam pessoas que fugiram da escravidão.
+q| Qual palavra tem origem africana? | cafuné | mandioca | computador | Mandioca é indígena.
+q| O Quilombo dos Palmares teve como líder: | Zumbi | Cabral | Caminha | Zumbi é símbolo de resistência.
+## 3 geo Do campo à mesa
+x| O alimento passa por várias mãos: quem planta, quem transporta, quem vende.
+x| Comprar na época da fruta costuma sair mais barato e mais fresco.
+e| Feijão: lavoura, caminhão, armazém, mercado, panela.
+q| Quem vem primeiro? | O agricultor | O mercado | O caminhão | Tudo começa na plantação.
+q| Fruta da época costuma ser: | mais barata | mais cara | sem gosto | Há mais oferta.
+q| Quem leva da lavoura à cidade? | O transporte | O carteiro | O professor | Caminhões levam os alimentos.
+q| Pequenos produtores vendem direto: | na feira | no banco | no cinema | A feira aproxima quem planta de quem come.
+## 3 geo Paisagem natural e paisagem mudada
+x| Paisagem é tudo que vemos em um lugar. Rio, morro e mata são naturais. Ponte, prédio e estrada foram feitos por pessoas.
+x| Quase todo lugar mistura os dois.
+e| Na praia: mar e areia são naturais. O calçadão foi construído.
+q| Qual é natural? | Morro | Ponte | Prédio | O morro não foi construído.
+q| Qual foi feito por pessoas? | Estrada | Rio | Mar | Estrada é construção.
+q| Cortar a mata para fazer ruas: | muda a paisagem | não muda nada | cria montanhas | A ação humana transforma.
+q| Paisagem é: | tudo o que vemos no lugar | só o que é bonito | só o mapa | Inclui o natural e o construído.
+## 3 geo Problemas do bairro e a quem pedir
+x| Buraco, lixo e lâmpada queimada na rua são, em geral, assunto da prefeitura.
+x| Anote o número do protocolo. Ele prova que você reclamou.
+e| Lâmpada do poste queimada: ligue para a prefeitura e guarde o protocolo.
+q| Buraco na rua do bairro: falo com | a prefeitura | o presidente | a escola | O município cuida das ruas.
+q| Para que serve o protocolo? | Provar o pedido | Pagar conta | Votar | Com ele se acompanha a resposta.
+q| Lixo não recolhido é com: | a prefeitura | o hospital | o correio | A coleta é do município.
+q| Pedido com vários vizinhos: | tem mais força | é proibido | não vale | A união ajuda a cobrar.
+## 4 por Sujeito: de quem se fala
+x| Sujeito é de quem a frase fala. Pergunte ao verbo: quem?
+x| O resto conta o que aconteceu.
+e| Maria vendeu bolo. Quem vendeu? Maria.
+q| "Os meninos correram." Quem correu? | Os meninos | Correram | Ninguém | É o sujeito.
+q| "O ônibus atrasou." O sujeito é: | O ônibus | atrasou | O | O que atrasou? O ônibus.
+q| Qual está certa? | As contas chegaram | As contas chegou | A contas chegaram | Sujeito no plural, verbo no plural.
+q| "Chegou a encomenda." O sujeito é: | a encomenda | chegou | não há | Pode vir depois do verbo.
+## 4 por Ontem, hoje, amanhã no verbo
+x| O verbo muda com o tempo: comprei, compro, comprarei.
+x| Cuidado: compraram já passou, comprarão ainda vai acontecer.
+e| Ontem eles viajaram. Amanhã eles viajarão.
+q| Qual mostra futuro? | viajarão | viajaram | viajam | ÃO no fim é futuro.
+q| Ontem eu ___ cedo. | acordei | acordarei | acordo | Ontem pede passado.
+q| Amanhã nós ___ a conta. | pagaremos | pagamos ontem | paguei | Amanhã pede futuro.
+q| "Eles venderam a casa" quer dizer que: | já venderam | ainda vão vender | nunca vendem | AM no fim é passado.
+## 4 por Sinônimos para não repetir
+x| Sinônimos têm sentido parecido: casa e lar, começar e iniciar.
+x| Usar outra palavra ou um pronome deixa o texto melhor.
+e| O médico chegou. O médico falou. Melhor: O médico chegou. Ele falou.
+q| Um sinônimo de contente é: | feliz | triste | cansado | Sentido parecido.
+q| Um sinônimo de iniciar é: | começar | terminar | parar | Os dois são dar início.
+q| Como melhorar "Ana saiu. Ana voltou."? | Ana saiu. Depois ela voltou. | Ana Ana saiu. | Saiu voltou. | Ela evita repetir.
+q| Um sinônimo de veloz é: | rápido | lento | pesado | Veloz é rápido.
+## 4 por Dividir o texto em parágrafos
+x| Parágrafo é um grupo de frases sobre uma ideia. Mudou a ideia, mude de parágrafo.
+x| Comece com um pequeno espaço na linha.
+e| Um parágrafo fala do problema. O outro fala da solução.
+q| Quando mudar de parágrafo? | Quando muda a ideia | A cada palavra | Nunca | Cada ideia em seu lugar.
+q| O parágrafo começa com: | um espaço | um til | um número | É o recuo.
+q| Um parágrafo é feito de: | frases | capítulos | livros | Frases sobre a mesma ideia.
+q| Texto sem parágrafo fica: | cansativo | mais claro | mais curto | O leitor se perde.
+## 4 por Ler um contrato simples
+x| Procure: quem são as partes, o que foi combinado, valor, prazo e multa.
+x| Não assine com espaço em branco nem com pressa. Peça cópia.
+e| Aluguel: R$ 900 por mês, vence dia 5, contrato de 12 meses.
+q| No exemplo, que dia vence? | Dia 5 | Dia 12 | Dia 9 | Está escrito vence dia 5.
+q| Quanto tempo dura? | 12 meses | 5 meses | 9 meses | O prazo é 12 meses.
+q| Contrato com espaço em branco: | não assino | assino logo | rasgo a cópia | Alguém pode preencher depois.
+q| Multa é: | valor por descumprir | desconto | presente | É a cobrança por quebrar o combinado.
+## 4 por Reconhecer mensagem de golpe
+x| Golpe costuma ter pressa, prêmio ou ameaça, e pede senha, código ou depósito.
+x| Banco não pede senha por mensagem. Desligue e ligue você para o número do cartão.
+e| "Mãe, troquei de número, me faz um Pix agora." Ligue para o número antigo antes.
+q| Mensagem pede sua senha. Você: | não responde | manda logo | manda metade | Senha não se passa.
+q| Filho com número novo pede dinheiro. Você: | liga para o número antigo | faz o Pix | manda o código | Confirme pela voz.
+q| Sinal comum de golpe: | muita pressa | letra grande | bom dia | A pressa impede pensar.
+q| "Você ganhou um carro, pague a taxa" é: | suspeito | certo | do governo | Prêmio não pede pagamento antes.
+## 4 por Poema, verso e estrofe
+x| Poema é escrito em linhas curtas, os versos. Um grupo de versos é a estrofe.
+x| Pode ter rima ou não. Muitas vezes usa comparação para mostrar sentimento.
+e| Um verso é uma linha. Quatro versos juntos formam uma estrofe de quatro linhas.
+q| Cada linha do poema é um: | verso | parágrafo | capítulo | Linha é verso.
+q| Um grupo de versos é: | estrofe | frase | rima | Estrofe reúne versos.
+q| Todo poema precisa de rima? | Não | Sim | Só os longos | Há poemas sem rima.
+q| "Seu riso é um sol" quer dizer que o riso: | alegra e ilumina | queima | nasce cedo | É uma comparação.
+## 4 por Contar um caso: começo, meio e fim
+x| Uma história tem personagem, lugar, um problema e um fim.
+x| Use palavras de ordem: primeiro, depois, de repente, por fim.
+e| Primeiro perdi a chave. Depois procurei no quintal. Por fim, estava no bolso.
+q| Qual palavra abre o fim? | por fim | primeiro | era uma vez | Por fim encerra.
+q| No exemplo, qual era o problema? | A chave perdida | O quintal | O bolso | É o que precisa ser resolvido.
+q| Quem vive a história é: | o personagem | o título | o ponto | Personagem age na história.
+q| Qual ordem é boa? | Começo, meio, fim | Fim, começo, meio | Meio, fim, começo | Assim o leitor entende.
+## 4 por S, SS, Ç: quando o som é o mesmo
+x| SS só aparece entre vogais: passo, osso. Ç nunca começa palavra e só vem antes de A, O, U.
+x| S sozinho no começo ou depois de consoante: sapo, cansado.
+e| Massa, moça, bolsa.
+q| Qual está certa? | pássaro | pásaro | páçaro | SS entre vogais.
+q| Qual está certa? | cansado | canssado | cançado | Depois de N, um S só.
+q| Qual está certa? | cabeça | cabessa | cabesa | Cabeça é com Ç.
+q| Qual está certa? | assunto | asunto | açunto | SS entre vogais.
+## 4 mat Multiplicar por dois algarismos
+x| Separe o número: 23 × 12 é 23 vezes 10 mais 23 vezes 2.
+x| Depois some os dois resultados.
+e| 23 × 10 = 230. 23 × 2 = 46. 230 + 46 = 276.
+q| 14 × 11 é: | 154 | 144 | 25 | 14 × 10 = 140 e 140 + 14 = 154.
+q| 25 × 12 é: | 300 | 250 | 325 | 25 × 10 = 250 e 250 + 50 = 300.
+q| 15 dias a R$ 80 por dia: | R$ 1.200 | R$ 1.000 | R$ 95 | 15 × 80 = 1200.
+q| 30 × 20 é: | 600 | 60 | 6.000 | 30 × 20 = 600.
+## 4 mat Dividir por 10 e por 100
+x| Dividir por 10 tira um zero do fim. Dividir por 100 tira dois.
+x| Se não há zero, a vírgula anda para a esquerda.
+e| 350 ÷ 10 = 35. 800 ÷ 100 = 8. 45 ÷ 10 = 4,5.
+q| 900 ÷ 10 é: | 90 | 9 | 9.000 | 900 ÷ 10 = 90.
+q| R$ 700 em 100 partes iguais dá: | R$ 7 | R$ 70 | R$ 17 | 700 ÷ 100 = 7.
+q| 25 ÷ 10 é: | 2,5 | 250 | 0,25 | 25 ÷ 10 = 2,5.
+q| Compra de R$ 600 em 10 vezes sem juros: parcela de | R$ 60 | R$ 6 | R$ 100 | 600 ÷ 10 = 60.
+## 4 mat Frações iguais com nomes diferentes
+x| 1/2 e 2/4 são a mesma quantidade. Meia pizza é igual a dois quartos.
+x| Multiplique ou divida em cima e embaixo pelo mesmo número.
+e| 1/2: vezes 2 em cima e embaixo dá 2/4.
+q| Qual é igual a 1/2? | 2/4 | 1/4 | 2/3 | Dois quartos são metade.
+q| Qual é igual a 1/3? | 2/6 | 2/3 | 3/6 | Vezes 2 em cima e embaixo.
+q| Qual é maior? | 1/2 | 1/4 | 1/8 | Menos partes, pedaço maior.
+q| Pizza de 8 fatias. Metade são: | 4 fatias | 2 fatias | 6 fatias | 8 ÷ 2 = 4.
+## 4 mat Porcentagem fácil: 50%, 25% e 10%
+x| 50% é metade. 25% é a quarta parte. 10% é dividir por 10.
+x| Com essas três você entende quase todo desconto.
+e| Desconto de 10% em R$ 80: 80 ÷ 10 = 8. Paga 80 - 8 = 72.
+q| 50% de 60 é: | 30 | 50 | 10 | 60 ÷ 2 = 30.
+q| 10% de 200 é: | 20 | 10 | 2 | 200 ÷ 10 = 20.
+q| 25% de 40 é: | 10 | 25 | 15 | 40 ÷ 4 = 10.
+q| Sapato de R$ 100 com 10% de desconto sai por: | R$ 90 | R$ 10 | R$ 110 | 100 - 10 = 90.
+## 4 mat Média: juntar e repartir
+x| Some tudo e divida pela quantidade de números.
+x| A média mostra o valor de cada um se tudo fosse igual.
+e| Contas de luz: 80, 100 e 90. 80 + 100 + 90 = 270. 270 ÷ 3 = 90.
+q| A média de 4 e 8 é: | 6 | 12 | 4 | 4 + 8 = 12 e 12 ÷ 2 = 6.
+q| A média de 10, 20 e 30 é: | 20 | 60 | 30 | 10 + 20 + 30 = 60 e 60 ÷ 3 = 20.
+q| Gastei R$ 50 e R$ 70 em duas semanas. Média: | R$ 60 | R$ 120 | R$ 20 | 50 + 70 = 120 e 120 ÷ 2 = 60.
+q| Para achar a média, primeiro: | somo tudo | multiplico | tiro o menor | Depois divido.
+## 4 mat Litros e mililitros
+x| 1 litro tem 1.000 mililitros. Meio litro tem 500 ml.
+x| Remédio líquido usa ml: meça com a seringa ou o copinho, não com colher de casa.
+e| 4 copos de 250 ml: 4 × 250 = 1000 ml, que é 1 litro.
+q| 2 litros são: | 2.000 ml | 200 ml | 20 ml | 2 × 1000 = 2000.
+q| Quantos copos de 200 ml enchem 1 litro? | 5 | 2 | 4 | 5 × 200 = 1000.
+q| Para medir 5 ml de remédio uso: | seringa ou copinho | colher da sopa | xícara | O medidor dá a dose certa.
+q| Meio litro são: | 500 ml | 50 ml | 5.000 ml | 1000 ÷ 2 = 500.
+## 4 mat Chance: certo, possível, impossível
+x| Alguns fatos são certos, outros possíveis, outros impossíveis.
+x| Ao jogar uma moeda, cara e coroa têm a mesma chance.
+e| Tirar 7 em um dado comum é impossível: ele vai de 1 a 6.
+q| Tirar 8 em um dado comum é: | impossível | certo | provável | O maior é 6.
+q| Na moeda, a chance de cara é: | 1 em 2 | 1 em 6 | certeza | São dois lados.
+q| Saco com 9 bolas azuis e 1 vermelha. É mais fácil tirar: | azul | vermelha | verde | Há mais azuis.
+q| Depois de segunda vir terça é: | certo | impossível | duvidoso | Sempre acontece.
+## 4 mat Planejar o dinheiro do mês
+x| Anote o que entra e o que sai. Entrou menos saiu mostra o que sobra.
+x| Pague primeiro o essencial: casa, comida, luz, água e remédio.
+e| Entra R$ 1.500 e sai R$ 1.350: 1500 - 1350 = 150. Sobram R$ 150.
+q| Entra R$ 2.000 e sai R$ 1.700. Sobram: | R$ 300 | R$ 3.700 | R$ 700 | 2000 - 1700 = 300.
+q| O que vem primeiro? | Comida e casa | Enfeite | Aposta | É o essencial.
+q| Se sai mais do que entra, há: | dívida | sobra | lucro | Falta dinheiro.
+q| Guardando R$ 50 por mês, em 12 meses tenho: | R$ 600 | R$ 62 | R$ 500 | 50 × 12 = 600.
+## 4 mat Parcela ou à vista
+x| Multiplique a parcela pelo número de vezes. Compare com o preço à vista.
+x| A diferença é o que você paga a mais.
+e| 10 vezes de R$ 60: 10 × 60 = 600. À vista R$ 500. Paga 600 - 500 = 100 a mais.
+q| 5 vezes de R$ 40 dão: | R$ 200 | R$ 45 | R$ 240 | 5 × 40 = 200.
+q| À vista R$ 300, ou 4 vezes de R$ 90. A prazo paga a mais: | R$ 60 | R$ 90 | R$ 30 | 4 × 90 = 360 e 360 - 300 = 60.
+q| 12 vezes de R$ 25 dão: | R$ 300 | R$ 250 | R$ 37 | 12 × 25 = 300.
+q| Para saber se compensa, comparo: | o total com o preço à vista | só a parcela | a cor | A parcela baixa pode esconder juros.
+## 4 cie Cadeia alimentar simples
+x| A planta faz seu alimento com luz. Um animal come a planta. Outro come esse animal.
+x| Se um some, os outros sentem.
+e| Capim, gafanhoto, sapo, cobra.
+q| Quem começa a cadeia? | A planta | A cobra | O sapo | Ela produz o próprio alimento.
+q| No exemplo, quem come o gafanhoto? | O sapo | O capim | Ninguém | O sapo vem depois.
+q| Se acabarem os sapos, os gafanhotos tendem a: | aumentar | sumir | virar sapos | Falta quem os coma.
+q| Fungos e bactérias: | decompõem os restos | fazem luz | comem só cobra | Devolvem nutrientes ao solo.
+## 4 cie Micróbios bons e ruins
+x| Micróbios são seres tão pequenos que só o microscópio mostra. Alguns fazem pão e iogurte. Outros causam doença.
+x| Lavar as mãos com sabão tira muitos deles.
+e| O fermento do pão é um fungo vivo.
+q| Que ajuda a ver micróbios? | Microscópio | Óculos escuros | Termômetro | Ele aumenta muito a imagem.
+q| Todo micróbio faz mal? | Não | Sim | Só os do pão | Muitos ajudam.
+q| Gripe é causada por: | vírus | vento | sorvete | O vírus da gripe.
+q| Antibiótico serve para: | bactéria, com receita | vírus da gripe | dor de cabeça | Não age contra vírus.
+## 4 cie Força, peso e máquinas simples
+x| Força empurra ou puxa. Máquina simples ajuda a fazer menos esforço: alavanca, rampa, roda, roldana.
+x| Carrinho de mão junta roda e alavanca.
+e| É mais fácil subir uma caixa pela rampa do que levantar direto.
+q| Qual é uma máquina simples? | Rampa | Televisão | Lâmpada | Ela diminui o esforço.
+q| O abridor de garrafa é: | uma alavanca | uma roda | um motor | Ele apoia e levanta.
+q| O que puxa as coisas para baixo? | Gravidade | Vento | Luz | É a atração da Terra.
+q| A roldana do poço ajuda a: | puxar o balde | esquentar água | iluminar | Muda a direção da força.
+## 4 cie Remédio do jeito certo
+x| Siga a receita: qual remédio, quanto, de quanto em quanto tempo e por quantos dias.
+x| Não use remédio de outra pessoa e não pare por conta própria. Dúvida? Pergunte ao farmacêutico ou ao médico.
+e| De 8 em 8 horas: 6h, 14h e 22h.
+q| De 12 em 12 horas, começando às 8h, o próximo é: | 20h | 16h | 12h | 8 mais 12 horas dá 20h.
+q| O vizinho melhorou com um remédio. Posso tomar? | Não, sem orientação | Sim | Só metade | Pode fazer mal a você.
+q| Melhorei no terceiro dia de antibiótico. Devo: | seguir o que foi receitado | parar sozinho | dobrar a dose | Só mude com orientação.
+q| Quem tira dúvida na farmácia? | O farmacêutico | O caixa | Outro cliente | É o profissional formado para isso.
+## 4 his O fim da escravidão no Brasil
+x| Em 13 de maio de 1888, a Lei Áurea acabou legalmente com a escravidão. O Brasil foi o último país independente das Américas a fazer isso.
+x| Houve muita luta de negros livres e escravizados. Depois da lei, não receberam terra nem estudo, e a desigualdade continuou.
+e| Luiz Gama, advogado negro, ajudou a libertar centenas de pessoas na Justiça.
+q| Em que ano foi a Lei Áurea? | 1888 | 1822 | 1500 | 13 de maio de 1888.
+q| Quem foi Luiz Gama? | Abolicionista | Rei | Navegador | Libertou pessoas pela Justiça.
+q| Depois da lei, os libertos receberam terra? | Não | Sim, todos | Só no Sul | Faltou apoio.
+q| A abolição veio só da princesa? | Não, houve muita luta | Sim | Foi por acaso | Muitos lutaram por anos.
+## 4 his Direitos e deveres
+x| A Constituição de 1988 é a lei principal do país. Garante saúde, educação, trabalho e voto.
+x| Dever é a nossa parte: respeitar os outros, pagar impostos, cuidar do que é de todos.
+e| O SUS atende todos, sem cobrar no balcão.
+q| Qual é a lei principal do Brasil? | A Constituição | O regulamento do prédio | A receita | Todas as outras seguem ela.
+q| A Constituição atual é de: | 1988 | 1888 | 1500 | Foi feita depois da ditadura.
+q| Qual é um direito? | Educação | Furar fila | Sujar a rua | A educação é garantida.
+q| Qual é um dever? | Respeitar os outros | Ganhar presente | Ter carro | É a parte de cada um.
+## 4 geo As cinco regiões do Brasil
+x| São Norte, Nordeste, Centro-Oeste, Sudeste e Sul. Ao todo, 26 estados e o Distrito Federal.
+x| O Norte é a maior em tamanho. O Sudeste tem mais moradores.
+e| Bahia fica no Nordeste. São Paulo, no Sudeste. Paraná, no Sul.
+q| Quantas regiões há? | 5 | 4 | 26 | Norte, Nordeste, Centro-Oeste, Sudeste e Sul.
+q| A Bahia fica no: | Nordeste | Sul | Norte | É um dos nove estados do Nordeste.
+q| Qual região tem mais moradores? | Sudeste | Norte | Centro-Oeste | Inclui São Paulo, Rio e Minas.
+q| Quantos estados há, sem o Distrito Federal? | 26 | 27 | 20 | São 26 mais o DF.
+## 4 geo Quem governa: prefeito, governador e presidente
+x| Prefeito cuida da cidade. Governador, do estado. Presidente, do país.
+x| Vereadores, deputados e senadores fazem leis e fiscalizam.
+e| Rua e creche: prefeitura. Polícia Militar: estado. Aposentadoria do INSS: governo federal.
+q| Quem governa o estado? | O governador | O prefeito | O vereador | Cada estado elege o seu.
+q| O vereador trabalha: | na cidade | no país | em outro país | Faz leis municipais.
+q| O INSS é: | federal | municipal | particular | É do governo do país.
+q| Quem fiscaliza o prefeito? | Os vereadores | O carteiro | O gerente do banco | É função da Câmara Municipal.
+## 4 geo Os vizinhos do Brasil
+x| O Brasil faz fronteira com quase todos os países da América do Sul. Só Chile e Equador ficam de fora.
+x| Quase todos os vizinhos falam espanhol. A leste está o Oceano Atlântico.
+e| Argentina, Uruguai e Paraguai ficam ao sul. Colômbia e Venezuela, ao norte.
+q| Qual não faz fronteira com o Brasil? | Chile | Argentina | Peru | Chile e Equador não fazem.
+q| Que oceano banha o Brasil? | Atlântico | Pacífico | Índico | Fica a leste.
+q| Que língua se fala na Argentina? | Espanhol | Português | Inglês | É a língua oficial.
+q| Em que parte da América fica o Brasil? | Do Sul | Do Norte | Central | América do Sul.
