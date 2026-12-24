@@ -14,10 +14,13 @@ for l in L:
                 n += 1; a = re.sub(NUM, lambda k: val(k[0]), m[1]).replace('×', '*').replace('÷', '/')
                 if abs(eval(a) - float(val(m[2]))) > 1e-9: raise SystemExit('ERRO: '+m[0])
 print('contas conferidas:', n)
-VS, VP = '0015', '0006'
+VS, VP = '0016', '0006'
 agora = datetime.datetime.now(zoneinfo.ZoneInfo('America/Sao_Paulo'))
 def bloco(d, h, v, xs): return [(d, h, v, t, x) for t, x in xs]
-LOG = bloco('23/12/2026', '21:55', '0015-0006', [
+LOG = bloco('23/12/2026', '22:00', '0016-0006', [
+    ('Pedido', 'Pedido: trocar o nome para Estuda Legal'),
+    ('Site', 'Nome Estuda Legal no site, app e link')])
+LOG += bloco('23/12/2026', '21:55', '0015-0006', [
     ('Pedido', 'Pedido: logo no estilo do Nobusão'),
     ('Site', 'Logo EL no topo, ícones e link')])
 LOG += bloco('23/12/2026', '21:50', '0014-0006', [

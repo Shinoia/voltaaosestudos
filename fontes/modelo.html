@@ -8,19 +8,20 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/png" href="icones/lousa-192.png">
 <link rel="apple-touch-icon" href="icones/lousa-180.png">
-<title>Volta aos Estudos</title>
+<title>Estuda Legal</title>
+<meta name="apple-mobile-web-app-title" content="Estuda Legal">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Volta aos Estudos">
+<meta property="og:site_name" content="Estuda Legal">
 <meta property="og:locale" content="pt_BR">
-<meta property="og:title" content="Volta aos Estudos — termine os estudos no seu tempo">
+<meta property="og:title" content="Estuda Legal — termine os estudos no seu tempo">
 <meta property="og:description" content="Curso gratuito da 5ª série ao fim do ensino médio. Lições curtas, simulados e redação com nota.">
 <meta property="og:url" content="https://shinoia.github.io/voltaaosestudos/">
-<meta property="og:image" content="https://shinoia.github.io/voltaaosestudos/og-logo.jpg">
-<meta property="og:image:secure_url" content="https://shinoia.github.io/voltaaosestudos/og-logo.jpg">
+<meta property="og:image" content="https://shinoia.github.io/voltaaosestudos/og-logo-2.jpg">
+<meta property="og:image:secure_url" content="https://shinoia.github.io/voltaaosestudos/og-logo-2.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Volta aos Estudos: curso gratuito da 5ª série ao fim do ensino médio">
+<meta property="og:image:alt" content="Estuda Legal: curso gratuito da 5ª série ao fim do ensino médio">
 <meta name="twitter:card" content="summary_large_image">
 <style>
 /*FONTE*/
@@ -93,7 +94,7 @@ html[data-ler] .lendo{outline:4px solid var(--foco);outline-offset:4px}
 </head>
 <body>
 <a class="pular" href="#tela">Pular para o conteúdo</a>
-<header><div class="w"><b><img src="logo.svg" alt="" width="40" height="40">Volta aos Estudos</b><div><button id="bacess" type="button">Acessibilidade</button><button id="bconta" type="button">Entrar</button></div></div></header>
+<header><div class="w"><b><img src="logo.svg" alt="" width="40" height="40">Estuda Legal</b><div><button id="bacess" type="button">Acessibilidade</button><button id="bconta" type="button">Entrar</button></div></div></header>
 <main class="w" id="tela" tabindex="-1" style="outline:0"></main>
 <footer><div class="w"><span id="salvo" role="status"></span><br>Si v/*VS3*/ - Pla v<span id="vp">/*VP3*/</span><br><button id="sobre" type="button">Sobre o curso</button><button id="cont" type="button">Contato</button><button id="priv" type="button">Privacidade</button></div></footer>
 <script>
@@ -174,7 +175,7 @@ function limpa(titulo,refaz){
   if(!conta&&!DEMO&&!LIVRE[titulo]){titulo="Entrar";setTimeout(entrar,0)}
   if(voz)voz.cancel();tela.innerHTML="";window.scrollTo(0,0);
   pilha.push(refaz||inicio);if(!voltando){try{history.pushState(pilha.length,"")}catch(e){}}
-  document.title=(titulo?titulo+" | ":"")+"Volta aos Estudos";
+  document.title=(titulo?titulo+" | ":"")+"Estuda Legal";
   setTimeout(function(){var h=tela.querySelector("h1");if(h){h.tabIndex=-1;h.focus()}},0)}
 window.onpopstate=function(){pilha.pop();var f=pilha.pop();if(f){voltando=true;f();voltando=false}};
 function lista(s,m){var r=[],i;for(i=0;i<LICOES.length;i++)if((!s||LICOES[i].s==s)&&(!m||LICOES[i].m==m))r.push(LICOES[i]);return r}
