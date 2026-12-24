@@ -4,11 +4,16 @@ sv=subprocess.Popen(['node','servidor.js']); time.sleep(1.5); U='http://localhos
 AXE=open('/home/claude/node_modules/axe-core/axe.min.js').read()
 try:
   with sync_playwright() as p:
+    mudou=1
     try: b=p.chromium.launch()
     except Exception: b=p.chromium.launch(executable_path=glob.glob('/opt/pw-browsers/chromium-*/chrome-linux*/chrome')[0])
-    er=[]
+    er=[]; busc=[]
+    def wiki(rt):
+        busc.append(rt.request.url)
+        pg=[{'index':1,'title':'Jacobina','extract':'Jacobina é um município brasileiro do interior e centro-norte do estado da Bahia, com muitas serras.'},{'index':3,'title':'Clube Jacobino','extract':'O Clube Jacobino (em francês: Club des Jacobins) foi um grupo político da Revolução Francesa. O clube deve seu nome a um convento.'}] if 'jacobino' in rt.request.url else [{'index':1,'title':'Hipotenusa','extract':'Hipotenusa é o lado mais longo de um triângulo retângulo, oposto ao ângulo reto. Outra frase aqui.'}] if 'hipotenusa' in rt.request.url.lower() else []
+        rt.fulfill(status=200,headers={'Access-Control-Allow-Origin':'*'},content_type='application/json',body=json.dumps({'query':{'pages':pg}}) if pg else '{}')
     def nova():
-        g=b.new_context(viewport={'width':360,'height':740}).new_page(); g.on('pageerror',lambda e:er.append(str(e))); g.goto(U); return g
+        g=b.new_context(viewport={'width':360,'height':740}).new_page(); g.on('pageerror',lambda e:er.append(str(e))); g.route('**/*wikipedia.org/**',wiki); g.goto(U); return g
     g=nova(); print('sem login:',g.locator('h1').inner_text()); g.screenshot(path='/home/claude/7.png',full_page=True); w=b.new_page(viewport={'width':1900,'height':950}); w.goto(U); w.evaluate('contato()'); w.screenshot(path='/home/claude/c1.png')
     for t in ['apresenta()','entrar()','criar()','contato()','acessivel()','icone()','privacidade()']:
         w.evaluate(t); f=w.evaluate('[].filter.call(tela.querySelectorAll("*"),function(e){var r=e.getBoundingClientRect();return r.width&&(r.left<0||r.right>innerWidth)}).length')
@@ -77,7 +82,25 @@ try:
         q.locator('.aj input').fill(w); q.locator('.aj > button.p').click(); print(repr(w),'->',q.locator('.aj [role=status]').inner_text().replace('\n',' | ')[:170])
     q.locator('.aj input').fill('hipotenusa'); q.locator('.aj input').press('Enter'); q.screenshot(path='/home/claude/vis/aj.png'); print('ajuda não responde a pergunta:',q.locator('button.ok').count()==0)
     q.locator('.aj button:has-text("Ver como faz a conta")').click(); print('conta:',q.locator('.aj h3').all_inner_texts(), 'passos',q.locator('.pas li').count())
-    q.locator('.aj input').fill('jacobino'); q.locator('.aj > button.p').click(); h.click('text=Pedir explicação'); print('contato:',h.locator('#msg').input_value()[:90])
+    for w in ['jacobino','por que o céu é azul?','6 x 4','47 : 5','quanto é 10 - 2,5?','zzqqx']:
+        q.locator('.aj input').fill(w); q.locator('.aj > button.p').click(); h.wait_for_timeout(250); print('dúvida',repr(w),'->',q.locator('.aj [role=status]').inner_text().replace('\n',' | ')[:230])
+    h.evaluate('window._api=API;API=""')
+    for w in ['jacobino','por que o céu é azul?','hipotenusa']:
+        q.locator('.aj input').fill(w); q.locator('.aj > button.p').click(); h.wait_for_timeout(250); print('sem planilha',repr(w),'->',q.locator('.aj [role=status]').inner_text().replace('\n',' | ')[-230:])
+    h.evaluate('API=_api;inicio()'); h.click('text=Tirar dúvida'); h.locator('.aj input').fill('O que é mitocôndria?'); h.locator('.aj > button.p').click(); h.wait_for_timeout(300); h.screenshot(path='/home/claude/vis/duv.png',full_page=True)
+    h.evaluate('D.st={};licao(lista(1,"mat")[0])'); [x.locator('button').first.click() for x in h.locator('.q').all()]; print('1ª série não conta:',h.evaluate('JSON.stringify(D.st)')); h.screenshot(path='/home/claude/vis/b1.png',full_page=True)
+    h.evaluate('licao(lista(5,"mat")[0])'); h.click('text=Quero me aprofundar'); h.screenshot(path='/home/claude/vis/fu.png',full_page=True)
+    print('fundo:',h.evaluate('''function(){var n=0,r=[];LICOES.forEach(function(l){if(l.s<5)return;licao(l);var b=[].filter.call(tela.querySelectorAll("button"),function(x){return x.textContent.indexOf("Quero me aprofundar")>=0})[0];if(!b){r.push(id(l));return}b.click();n++;if(!/Desafio: /.test(tela.textContent)||document.documentElement.scrollWidth>innerWidth)r.push(l.t)});return[n,r]}'''))
+    for alvo,n in [('1',4),('4',2)]:
+        h.evaluate('D.feitas={};D.testou=0;D.inicio=0;teste(0)'); h.click('text=Começar o teste'); e=0
+        while h.locator('text=Continuar').count():
+            bom=(alvo=='4' and e>=1)
+            for i in range(4):
+                p=h.locator('.q p').nth(i).inner_text()[3:]; c=h.evaluate('p=>{for(var i=0;i<LICOES.length;i++)for(var j=0;j<4;j++)if(LICOES[i].q[j][0]===p)return LICOES[i].q[j][1]}',p)
+                bs=h.locator('.q').nth(i).locator('button').all(); c=c if any(x.inner_text()==c for x in bs) else print('REPETIDA',p,c,[x.inner_text() for x in bs]); [x for x in bs if (x.inner_text()==c)==bom or (bom and c is None) and x.inner_text() not in ('Ouvir','Preciso de ajuda')][0].click()
+            h.click('text=Continuar'); e+=1
+        print('teste desce, etapas',e,'|',h.locator('h1').inner_text(),'|',h.locator('main p').first.inner_text())
+    h.evaluate('D.inicio=1;inicio()'); h.screenshot(path='/home/claude/vis/ini.png',full_page=True)
     print('ajuda em tudo:',h.evaluate('''function(){var r=[],tot=0;function v(n){var a=tela.querySelectorAll(".ajb");for(var i=0;i<a.length;i++)a[i].click();tot+=a.length;if(tela.querySelectorAll(".q").length>a.length)r.push(n);if(document.documentElement.scrollWidth>innerWidth)r.push(["largo",n])}
       LICOES.forEach(function(l){licao(l);v(l.t)});VEST.forEach(function(x){umVest(x);v(x.id)});for(var t in TREINO){treinar(t);v(t)};mais(LICOES[20]);v("mais");reforco("mat",0);v("reforco");return [tot,r.slice(0,6)]}'''))
     print('todas as explicações:',h.evaluate('''function(){var n=0,r=[];limpa("Contato",contato);AJUDA.forEach(function(a){tela.innerHTML="";explica(a,el("div","","aj"));n++;if(document.documentElement.scrollWidth>innerWidth||/undefined/.test(tela.textContent))r.push(a[0])});return [n,r]}'''))
@@ -90,7 +113,7 @@ try:
     for i in range(7): h.fill('#txt',f'Este é o trecho {i}. A cidade precisa de mais ônibus e isso ajuda quem trabalha longe de casa todos os dias.'); h.locator('button.p').last.click()
     print('texto juntado:',h.input_value('#txt').count('trecho'),'partes'); h.click('text=Receber minha nota'); h.wait_for_selector('text=Sua nota'); print(h.locator('h2',has_text='Sua nota').inner_text()); h.screenshot(path='/home/claude/4b.png',full_page=True)
     h.evaluate('parcial("A cidade precisa de ônibus. "+"palavra ".repeat(160),el("div"))'); print(h.locator('h2',has_text='Nota da estrutura').inner_text())
-    T=['alfa()','alfaNivel(0)','alfaLicao(1)','alfaLicao(100)','alfaPasso(1,[exA(ALFA.l[1].i[0],1,1)],0,0)','alfaPasso(17,[{t:"escrever",x:ALFA.l[17].i[0],i:17}],0,0)','contato()','contas()','contas("dividir",4705,23)','teste(0)','teste(5,0)','resultado(7,9,12)','icone()','apresenta()','redacao()','passo(3)','temas(true)','guia(1,3)','inicio()','entrar()','criar()','minha()','acessivel()','progresso()','serie(5)','licao(LICOES[0])','simulados()','simulado(0)','simulado(1)','serie(10)','tema(0)','prova(1)','privacidade()','vestibular()','umVest(VEST[0])']
+    T=['alfa()','alfaNivel(0)','alfaLicao(1)','alfaLicao(100)','alfaPasso(1,[exA(ALFA.l[1].i[0],1,1)],0,0)','alfaPasso(17,[{t:"escrever",x:ALFA.l[17].i[0],i:17}],0,0)','contato()','contas()','contas("dividir",4705,23)','teste(0)','teste(5,0)','resultado(7,9,12)','icone()','apresenta()','redacao()','passo(3)','temas(true)','guia(1,3)','inicio()','entrar()','criar()','minha()','acessivel()','progresso()','serie(5)','licao(LICOES[0])','tirar()','serie(1)','treinos()','aprofunda(lista(5,"mat")[0],el("div","","folha"));tela.lastChild.querySelector(".ajb").click()','simulados()','simulado(0)','simulado(1)','serie(10)','tema(0)','prova(1)','privacidade()','vestibular()','umVest(VEST[0])']
     h.evaluate(AXE+';0'); bad={}
     for modo in ['','noite','contraste','dalt']:
         h.evaluate('m=>{["noite","contraste","dalt"].forEach(function(k){liga(k,false)});if(m)liga(m,true)}',modo)

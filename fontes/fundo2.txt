@@ -1,0 +1,564 @@
+## 9 bio Células simples e complexas
+p| A mitocôndria e o cloroplasto têm DNA próprio. A explicação mais aceita é que já foram bactérias, que passaram a viver dentro de células maiores.
+p| Antibióticos atacam partes que só a bactéria tem, como a parede dela ou o seu ribossomo. Por isso matam a bactéria e poupam as nossas células.
+d| Célula muscular tem muita mitocôndria porque: | gasta muita energia | faz fotossíntese | não tem núcleo | É a mitocôndria que produz energia.
+## 9 bio Fotossíntese e respiração
+p| A luz é usada numa primeira etapa, que quebra a água e solta oxigênio. Na segunda, a planta usa o gás carbônico para montar o açúcar. Esse açúcar vira amido, madeira e fruto.
+p| De dia, com boa luz, a planta faz mais fotossíntese do que respira. Dormir com um vaso no quarto não faz mal: o que ela respira é muito pouco.
+d| O oxigênio que a planta solta vem: | da água | do gás carbônico | da terra | A luz quebra a molécula de água.
+## 9 bio Relações entre os seres vivos
+p| No comensalismo, um ganha e o outro nem ganha nem perde: a orquídea usa a árvore só como apoio. No parasitismo, como no cipó-chumbo, a planta suga a outra.
+p| Só cerca de 10% da energia passa de um nível para o próximo. O resto é gasto ou vira calor. Por isso comer vegetais alimenta mais gente com a mesma terra.
+d| Orquídea sobre o galho, sem tirar nada da árvore, é: | comensalismo | parasitismo | predação | Uma ganha apoio e a outra não perde.
+## 9 bio Do que o corpo é feito
+p| Proteína é uma corrente de aminoácidos. Há 20 tipos, e alguns só vêm da comida. Arroz com feijão junta os que faltam em cada um.
+p| Enzima é uma proteína que acelera reações, e cada uma tem seu serviço. Febre muito alta e prolongada é perigosa porque atrapalha o trabalho delas.
+d| Cada enzima age numa reação porque: | tem forma que encaixa | é muito grande | é feita de gordura | É como chave e fechadura.
+## 9 bio Como as células se dividem
+p| Na meiose, os cromossomos do pai e da mãe trocam pedaços. Por isso irmãos são diferentes, mesmo com os mesmos pais.
+p| Se a separação dá errado, o bebê pode ter um cromossomo a mais. Na síndrome de Down há três cópias do cromossomo 21, e não duas.
+d| Irmãos são diferentes porque: | a meiose mistura os genes | a mitose falha | têm pais trocados | A cada óvulo e espermatozoide, a mistura é outra.
+## 9 fis Velocidade e aceleração
+p| Quando a aceleração é constante, a velocidade cresce por igual. No gráfico de velocidade por tempo, a área embaixo da linha é a distância andada.
+p| Frear também é acelerar, só que ao contrário. A distância de frenagem cresce com o quadrado da velocidade: no dobro da velocidade, precisa de 4 vezes mais pista.
+d| Um carro a 90 km/h anda, por segundo: | 25 metros | 90 metros | 9 metros | 90 ÷ 3,6 = 25.
+## 9 fis As leis de Newton
+p| A ação e a reação nunca se anulam, porque estão em corpos diferentes. Você empurra o chão para trás, e o chão empurra você para a frente. É assim que se anda.
+p| Quando as forças em um corpo se equilibram, ele fica parado ou segue em velocidade constante. O paraquedista desce em velocidade constante quando o ar empata com o peso.
+d| Paraquedista em velocidade constante. A força do ar é: | igual ao peso | zero | maior que o peso | Sem força sobrando, a velocidade não muda.
+## 9 fis Trabalho e energia
+p| Energia da altura é massa × gravidade × altura. Uma caixa de 5 kg a 2 metros tem 5 × 10 × 2 = 100 joules.
+p| Energia do movimento cresce com o quadrado da velocidade. Um carro a 80 km/h tem 4 vezes mais energia do que a 40. Por isso a batida é tão pior.
+d| Se a velocidade triplica, a energia do movimento fica: | 9 vezes maior | 3 vezes maior | igual | 3 × 3 = 9.
+## 9 fis Queda e gravidade
+p| A distância da queda, sem contar o ar, é metade de 10 vezes o tempo ao quadrado. Em 2 segundos: 5 × 2 × 2 = 20 metros.
+p| Na Lua, a gravidade é cerca de seis vezes menor. A massa de uma pessoa continua a mesma, mas o peso cai. Na Estação Espacial, tudo flutua porque está caindo junto em volta da Terra.
+d| Uma pessoa de 60 kg na Lua tem massa de: | 60 kg | 10 kg | 0 kg | A massa não muda com o lugar. O peso muda.
+## 9 fis Pressão e por que o navio boia
+p| No macaco hidráulico, uma força pequena numa área pequena vira força grande numa área grande. O líquido transmite a pressão por igual. O freio do carro usa isso.
+p| O navio é de ferro, mas é oco. Contando o ar de dentro, ele é menos denso que a água. O empuxo é igual ao peso da água que ele empurra para o lado.
+d| O navio boia porque, com o ar de dentro, é: | menos denso que a água | mais leve que uma pena | feito de madeira | A média do conjunto é menor que a da água.
+## 9 geo Fusos horários e coordenadas
+p| Para calcular: ache quantos fusos há entre os lugares e some para leste ou tire para oeste. De Brasília a Londres são 3 fusos: 12 horas aqui são 15 lá, fora do horário de verão.
+p| No oceano Pacífico fica a Linha Internacional da Data. Quem a cruza muda de dia. Por isso o Ano-Novo chega primeiro às ilhas do Pacífico e à Nova Zelândia.
+d| Entre dois lugares há 45 graus de longitude. A diferença é de: | 3 horas | 45 horas | 4 horas e meia | 45 ÷ 15 = 3.
+## 9 geo Climas e relevo do Brasil
+p| O climograma mostra chuva em barras e temperatura em linha. Barras altas só no verão indicam clima tropical. Barras altas o ano todo indicam equatorial.
+p| As serras do litoral seguram o ar úmido do mar. Ele sobe, esfria e chove. Por isso a Serra do Mar é tão chuvosa. No Nordeste, isso ajuda a deixar o interior mais seco.
+d| Climograma com muita chuva o ano todo e calor constante é: | equatorial | semiárido | subtropical | É o clima da Amazônia.
+## 9 geo Água e solo
+p| Cada bacia tem um rio principal e seus afluentes. O São Francisco nasce em Minas, atravessa o sertão e abastece milhões de pessoas. Parte da água foi levada por canais, a transposição.
+p| Tirar a mata da beira faz a terra cair no rio, que fica raso: é o assoreamento. Aí qualquer chuva forte vira enchente.
+d| Assoreamento é: | o rio ficar raso com a terra que cai | a água evaporar | a água subir a serra | A mata da beira evita isso.
+## 9 geo Placas, vulcões e terremotos
+p| Quando duas placas batem, a mais pesada mergulha embaixo da outra. Isso forma montanhas, como os Andes, e vulcões. Quando se afastam, sobe magma e nasce chão novo no fundo do mar.
+p| Terremoto no fundo do mar pode criar tsunami, uma onda gigante. A escala de magnitude não cresce por igual: um grau a mais solta cerca de 32 vezes mais energia.
+d| Os Andes se formaram pelo: | encontro de placas | vento | acúmulo de gelo | Uma placa mergulha sob a América do Sul.
+## 9 geo Projeções: todo mapa deforma
+p| Há três famílias de mapa: cilíndrica, boa perto do Equador; cônica, boa para latitudes médias; e plana, boa para os polos. Escolhe-se pelo uso.
+p| O mapa também mostra poder. Colocar a Europa no centro e o norte em cima é costume, não regra da natureza. Existem mapas com o sul para cima, igualmente certos.
+d| O norte em cima no mapa é: | um costume | uma lei da natureza | um erro | Quem fez os primeiros mapas usados no mundo escolheu assim.
+## 9 his Cidadania na Antiguidade
+p| Em Esparta, a vida girava em torno da guerra, e poucos mandavam. Em Atenas, havia sorteio para muitos cargos e pagamento para o pobre poder participar.
+p| Em Roma, os plebeus chegaram a parar de trabalhar e de lutar para exigir direitos. Ganharam os tribunos da plebe, que podiam barrar decisões contra o povo.
+d| O pagamento para participar da política em Atenas servia para: | o pobre poder participar | enriquecer o rei | comprar votos | Quem trabalhava perdia o dia.
+## 9 his Renascimento e Reforma
+p| Os renascentistas buscavam ideias da Grécia e de Roma. Na pintura, usaram a perspectiva, que dá profundidade. Copérnico e Galileu defenderam que a Terra gira em torno do Sol.
+p| Lutero traduziu a Bíblia para o alemão, para que o povo pudesse ler. Isso incentivou a alfabetização. Reis apoiaram a Reforma também para diminuir o poder do papa e tomar terras da Igreja.
+d| Traduzir a Bíblia para a língua do povo ajudou a: | espalhar a leitura | proibir livros | fechar escolas | As pessoas queriam ler por conta própria.
+## 9 his Absolutismo e Iluminismo
+p| Luís 14, da França, é o exemplo mais famoso de rei absoluto. O mercantilismo era a economia desses reinos: juntar ouro, vender mais do que comprar e explorar colônias.
+p| Rousseau defendeu a vontade do povo. Voltaire, a liberdade de expressão. Essas ideias inspiraram a independência dos Estados Unidos e a Revolução Francesa. Mas muitos iluministas não incluíam mulheres e escravizados.
+d| Dividir o poder em três serve para: | um controlar o outro | deixar o rei mais forte | acabar com as leis | Assim ninguém manda sozinho.
+## 9 his África antes da colonização
+p| Na África já se fundia ferro há mais de 2 mil anos. Povos bantos, de onde vieram muitos africanos trazidos ao Brasil, dominavam a metalurgia e a agricultura.
+p| Palavras como moleque, quitanda, cafuné e samba vêm de línguas africanas. A história também era guardada por griôs, mestres que contavam de memória a vida do povo.
+d| Os griôs guardavam a história: | pela fala e pela memória | só em livros | em mapas | É a tradição oral.
+## 9 his Maias, astecas e incas
+p| Os astecas criavam ilhas de plantio no lago, as chinampas, com várias colheitas por ano. Os incas não tinham escrita como a nossa: registravam números em cordas com nós, os quipus.
+p| Poucos espanhóis venceram impérios enormes porque tiveram três ajudas: doenças novas, como a varíola, armas de ferro e cavalos, e a aliança com povos inimigos dos astecas e incas.
+d| O que mais matou indígenas na chegada dos europeus? | as doenças | o frio | os terremotos | Eles não tinham defesa contra a varíola e o sarampo.
+## 9 ing Estratégias de leitura
+p| Skimming é passar os olhos para pegar a ideia geral. Scanning é procurar um dado certo, como data ou número. Comece pelo primeiro e use o segundo para responder.
+p| Prefixos ajudam: un- e dis- viram ao contrário (unhappy, disagree). Re- é de novo (rewrite). Sufixo -less é sem (homeless) e -ful é cheio de (helpful).
+d| "Homeless" quer dizer: | sem casa | casa cheia | em casa | -less quer dizer sem.
+## 9 ing Passado com did
+p| Com o verbo to be não se usa did: Were you tired? She wasn't there. Did é para os outros verbos.
+p| Para perguntar com what, where e when, ponha antes do did: Where did you go? What did she buy? A resposta usa o verbo no passado: I went to the market.
+d| "Onde você foi?" é: | Where did you go? | Where did you went? | Where you go? | Com did, o verbo volta à forma simples.
+## 9 ing Palavras de notícias
+p| Títulos de jornal em inglês usam o presente para fatos recentes: Government raises taxes, governo aumentou impostos. Também cortam artigos e palavras pequenas.
+p| Mais palavras: election (eleição), poll (pesquisa), strike (greve), flood (enchente), drought (seca), climate change (mudança do clima), trade (comércio).
+d| "Teachers go on strike" quer dizer que os professores: | entraram em greve | foram ao boliche | acertaram | Strike, em notícia de trabalho, é greve.
+## 9 ing In, on, at
+p| Expressões prontas: at home (em casa), at work (no trabalho), at night (à noite), in the morning (de manhã), on foot (a pé), on time (na hora).
+p| Outras palavras de lugar: under (embaixo), behind (atrás), between (entre), next to (ao lado), in front of (na frente de).
+d| Complete: I was born ... 1970. | in | on | at | Para ano, use in.
+## 9 ing There is e there are
+p| No passado, use there was e there were: There were many people, havia muitas pessoas. No futuro, there will be.
+p| Não use have para existir. "Tem um cachorro na rua" é There is a dog in the street. Have é só para posse: I have a dog.
+d| "Havia uma escola aqui" é: | There was a school here | Had a school here | There were a school here | Uma só, no passado: there was.
+## 9 mat Conjuntos
+p| Os números também formam conjuntos. Naturais: 0, 1, 2. Inteiros: incluem os negativos. Racionais: incluem as frações. Reais: incluem também números como a raiz de 2 e o pi.
+p| Para resolver problema de pesquisa, comece pela parte do meio, quem está nos dois. Depois tire esse número de cada grupo. Por último, some tudo.
+d| De 50 pessoas, 30 leem jornal, 25 leem revista e 10 leem os dois. Não leem nenhum: | 5 | 10 | 15 | 30 + 25 - 10 = 45. Depois 50 - 45 = 5.
+## 9 mat Função do primeiro grau
+p| Para achar a regra com dois pontos, veja quanto y sobe a cada x. Com 2 horas custa 90 e com 5 horas, 180. Subiu 90 em 3 horas: 90 ÷ 3 = 30 por hora. O fixo é 90 - 60 = 30.
+p| Comparar dois planos é achar onde as retas se cruzam. Antes do cruzamento, um é melhor. Depois, o outro.
+d| f(x) = -4x + 20 vale zero quando x é: | 5 | 4 | 20 | 20 ÷ 4 = 5.
+## 9 mat Função do segundo grau
+p| O vértice resolve problema de máximo: maior área, maior lucro, altura da bola. Ache o x do vértice e depois ponha esse valor na função.
+p| Exemplo: 40 metros de tela para um cercado retangular. A área é x vezes (20 - x). O maior valor vem no meio: lados de 10 por 10, com 100 metros quadrados.
+d| A bola segue f(x) = -x² + 6x. A altura maior acontece em x igual a: | 3 | 6 | 9 | -6 dividido por -2 dá 3. A altura é 9.
+## 9 mat Progressão aritmética (PA)
+p| Para somar de 1 a 100, junte pontas: 1 + 100 = 101, 2 + 99 = 101. São 50 pares: 50 × 101 = 5.050.
+p| A PA cresce em linha reta, como a função do primeiro grau. Se você sabe dois termos, acha a razão: do 3º ao 8º foram 5 passos. Se subiu 20, a razão é 20 ÷ 5 = 4.
+d| Um teatro tem 20 lugares na 1ª fila e 2 a mais em cada fila. A 15ª fila tem: | 48 | 50 | 30 | 20 + 14 × 2 = 48.
+## 9 mat Aumentos e descontos seguidos
+p| Multiplique os fatores. Dois aumentos de 10%: 1,1 × 1,1 = 1,21. Dá 21%, e não 20%. Dois descontos de 50%: 0,5 × 0,5 = 0,25. Sobra 25% do preço, não zero.
+p| Para achar o preço antes do aumento, divida. Custa 120 depois de subir 20%: 120 ÷ 1,2 = 100.
+d| Um salário subiu 25% e foi para 2.500. Antes era: | 2.000 | 1.875 | 2.250 | 2.500 ÷ 1,25 = 2.000.
+## 9 mat Ler gráficos e tabelas
+p| Gráfico acumulado só sobe, porque soma tudo desde o início. Não quer dizer que o número do dia aumentou. Leia a legenda com cuidado.
+p| Para comparar mudanças, use porcentagem. Subir de 10 para 20 é dobrar, 100%. Subir de 100 para 110 também são 10 a mais, mas é só 10%.
+d| Um gráfico acumulado de vendas ficou plano em maio. Isso quer dizer que em maio: | não houve venda | vendeu muito | as vendas caíram pela metade | Se a soma não subiu, nada foi acrescentado.
+## 9 por Jeitos de falar o português
+p| A língua muda no tempo: "vossa mercê" virou "vosmecê" e depois "você". O que hoje parece errado pode ser comum amanhã.
+p| Julgar alguém pelo jeito de falar é preconceito linguístico. A pessoa que fala "nós vai" segue regras do seu grupo. A escola ensina outra forma, para usar quando precisar.
+d| Zombar do sotaque de alguém é: | preconceito linguístico | correção gramatical | variação | Sotaque não é erro.
+## 9 por Para que serve cada texto
+p| Tipo é o jeito de construir: narrar, descrever, argumentar, explicar, dar instrução. Gênero é a forma usada na vida: carta, bula, meme, crônica. Um gênero pode misturar tipos.
+p| A crônica parte de uma cena do dia a dia e faz pensar. O artigo de opinião defende uma ideia e é assinado. O editorial traz a opinião do jornal.
+d| Texto assinado que defende um ponto de vista num jornal é: | artigo de opinião | notícia | receita | A notícia informa sem defender opinião.
+## 9 por Literatura: do começo ao Arcadismo
+p| O Barroco usa contrastes, como luz e sombra, pecado e perdão. Na arte, Aleijadinho fez igrejas e estátuas em Minas no século 18.
+p| Os poetas árcades de Minas se envolveram na Inconfidência. Gonzaga foi preso e mandado para a África. Escreveu Marília de Dirceu para a noiva. O lema era fugir da cidade e viver com simplicidade.
+d| Texto cheio de contrários, como pecado e perdão, lembra o: | Barroco | Arcadismo | Realismo | O conflito é a marca do Barroco.
+## 9 por Como as palavras se formam
+p| Radical é a parte que carrega o sentido e se repete na família: terra, terreno, enterrar, terráqueo. Achar o radical ajuda até na escrita.
+p| Há palavras novas o tempo todo: deletar, printar, sextou. Outras são encurtadas: foto, moto, zap. E há siglas que viram palavra, como ONG.
+d| Qual palavra tem o mesmo radical de "pedra"? | pedreiro | perder | poder | Pedra, pedreiro, pedregulho, apedrejar.
+## 9 por Ortografia que cai na prova
+p| Nome que vem de adjetivo usa EZ ou EZA com Z: belo, beleza; rápido, rapidez. Origem e título usam ÊS ou ESA com S: português, portuguesa, princesa.
+p| Verbo que vem de palavra com S no fim mantém o S: análise, analisar; aviso, avisar. Os outros costumam levar Z: real, realizar; final, finalizar.
+d| Qual está certa? | pobreza e francesa | pobresa e franceza | pobreza e franceza | Pobre é adjetivo: Z. Francesa é origem: S.
+## 9 por Charge, tirinha e propaganda
+p| Charge critica um fato do momento e fica difícil de entender depois. Cartum faz humor com situações de qualquer época. Tirinha conta uma historinha com personagens fixos.
+p| Na propaganda, repare no que ela promete sem dizer: felicidade, status, juventude. A campanha social usa as mesmas técnicas para mudar um comportamento.
+d| Para entender uma charge antiga, é preciso: | conhecer o fato da época | saber desenhar | saber inglês | Ela comenta um acontecimento.
+## 9 qui A tabela periódica
+p| Na coluna, o número de elétrons de fora é parecido. Por isso sódio e potássio reagem de modo parecido. Os da última coluna, como hélio e neônio, já estão completos e quase não reagem.
+p| O número de massa é a soma de prótons e nêutrons. Átomos do mesmo elemento com nêutrons diferentes são isótopos, como o carbono 12 e o carbono 14.
+d| Um átomo tem 17 prótons e 18 nêutrons. O número de massa é: | 35 | 17 | 18 | 17 + 18 = 35.
+## 9 qui Ligações químicas
+p| Os átomos se ligam para ficar mais estáveis, em geral com 8 elétrons na camada de fora. O sódio tem 1 sobrando, e o cloro tem falta de 1. Um doa, o outro recebe.
+p| A molécula de água tem um lado mais positivo e outro mais negativo. Por isso dissolve sal e açúcar, e não dissolve óleo. A regra é: semelhante dissolve semelhante.
+d| O óleo não se mistura com a água porque: | não tem lados com carga como ela | é mais quente | é um gás | A água é polar e o óleo não é.
+## 9 qui Reações e balanceamento
+p| Tipos comuns: síntese, em que dois viram um; decomposição, em que um vira vários; e troca. Queimar é combinar com oxigênio: gás de cozinha com oxigênio dá gás carbônico e água.
+p| Com pouco oxigênio, a queima é incompleta e solta monóxido de carbono, um gás sem cheiro que mata. Chama amarela e fuligem na panela são sinais. Mantenha o lugar ventilado.
+d| Chama do fogão amarela e panela preta indicam: | queima incompleta | gás de boa qualidade | água na panela | Falta oxigênio. Peça a regulagem do fogão.
+## 9 qui Separar misturas
+p| Líquidos que se misturam, como água e álcool, são separados pela destilação, porque fervem em temperaturas diferentes. Os que não se misturam, como água e óleo, saem pelo funil de decantação.
+p| Extrair é usar um líquido que puxa só o que se quer. Fazer café é isso: a água quente tira do pó a cor, o cheiro e a cafeína.
+d| Para separar água e álcool, usa-se: | destilação | filtro de papel | ímã | O álcool ferve antes, a 78 graus.
+## 9 qui A história do átomo
+p| Rutherford atirou partículas numa folha de ouro. Quase todas passaram direto. Poucas voltaram. Ele concluiu que o átomo tem um centro pequeno e pesado, e muito vazio.
+p| Modelo não é o átomo de verdade. É um desenho que explica o que se observa. Quando surge um resultado que ele não explica, os cientistas fazem outro.
+d| Poucas partículas voltarem mostrou que: | o núcleo é pequeno | o ouro é líquido | o átomo é maciço | A maioria passou pelo espaço vazio.
+## 9 soc O que é filosofia
+p| Sócrates dizia que só sabia que nada sabia. Ele não estava se diminuindo: queria mostrar que reconhecer a dúvida é o começo do saber. Foi condenado à morte por incomodar.
+p| A caverna de Platão serve para hoje: quem vê só um tipo de notícia pode confundir sombras com a realidade. Sair dela dá trabalho e pode doer nos olhos.
+d| Na caverna de Platão, as sombras representam: | a aparência tomada como verdade | a noite | a verdade completa | Quem só vê sombras não conhece o real.
+## 9 soc O que é sociologia
+p| Durkheim chamou de fato social aquilo que vem de fora e nos pressiona: a moda, a língua, as leis. Experimente ir de pijama a um casamento e sentirá a força dele.
+p| Weber olhou para o sentido que cada um dá ao que faz. Marx olhou para o conflito entre quem tem e quem trabalha. Os três ajudam a ver ângulos diferentes.
+d| A vergonha de ir de pijama a um casamento mostra a força: | do fato social | da genética | do clima | É uma regra do grupo que pressiona a pessoa.
+## 9 soc Cultura e respeito
+p| Cultura não é instrução. Quem não foi à escola tem cultura: sabe receitas, remédios, músicas, histórias. Ninguém vive sem cultura.
+p| Ela muda e se mistura. A feijoada, o forró e o português do Brasil nasceram de encontros. Relativizar não é aceitar tudo: dá para respeitar um povo e ainda defender os direitos humanos.
+d| "Fulano não tem cultura porque não estudou." A frase está: | errada, pois todos têm cultura | certa | certa só na cidade | Cultura é o jeito de viver de um grupo.
+## 9 soc Razão ou experiência?
+p| Descartes duvidou de tudo para achar uma certeza. Percebeu que, se duvidava, pensava, e se pensava, existia. Foi o ponto firme de onde recomeçou.
+p| A ciência usa os dois caminhos. Observa, levanta uma hipótese, testa e confere as contas. Se o teste dá errado, a ideia muda. É isso que separa ciência de palpite.
+d| Testar uma ideia com experiências antes de aceitar é próprio: | da ciência | do mito | do boato | A hipótese precisa passar pelo teste.
+## 9 soc Papéis e grupos sociais
+p| Papéis podem brigar entre si. A mãe que trabalha à noite e tem reunião na escola vive um conflito de papéis. Não é falha dela: são cobranças que se chocam.
+p| Grupo primário tem laço próximo, como família e amigos. Secundário é mais formal, como empresa e sindicato. Preconceito é a ideia. Discriminação é a ação.
+d| Não contratar alguém por causa da idade é: | discriminação | estereótipo apenas | papel social | A ideia virou ação.
+## 10 bio Vírus, bactérias, fungos e protozoários
+p| O vírus muda com facilidade. Por isso a vacina da gripe é refeita todo ano. A bactéria também muda, e o uso errado de antibiótico deixa vivas as mais fortes.
+p| O modo de pegar indica a prevenção. Pelo ar: máscara e janela aberta. Pela água: tratamento. Por mosquito: acabar com o criadouro. Pelo sexo: camisinha.
+d| Parar o antibiótico quando melhora pode: | deixar vivas as bactérias resistentes | curar mais rápido | matar o vírus | Siga o tempo da receita.
+## 10 bio Nervos e hormônios
+p| Reflexo é resposta sem pensar: você tira a mão do fogo antes de sentir a dor. A ordem sai da medula, na coluna, e não espera o cérebro.
+p| Tipo 1 de diabetes: o corpo para de fazer insulina. Tipo 2: ela não funciona direito, e tem ligação com peso, idade e família. Muita sede e urina em excesso são sinais para fazer exame.
+d| Tirar a mão do fogo sem pensar é um ato comandado: | pela medula | pelo estômago | pelo coração | O caminho curto protege mais rápido.
+## 10 bio As plantas
+p| Há dois tipos de vaso. O xilema sobe com água e sais. O floema desce com o açúcar feito nas folhas. A água sobe porque evapora nas folhas e puxa a de baixo.
+p| O pólen vai de uma flor a outra pelo vento, abelha, morcego ou beija-flor. Sem abelhas, muitas frutas e verduras produziriam menos. Veneno em excesso mata as abelhas.
+d| A falta de abelhas prejudica: | a produção de frutos | a chuva | as raízes | Elas levam o pólen entre as flores.
+## 10 bio Como o corpo se defende
+p| Na primeira vez, a defesa demora dias. Ficam células de memória. Na segunda, o ataque é rápido, e às vezes a pessoa nem percebe. Dose de reforço reacende essa memória.
+p| Alergia é a defesa atacando algo sem perigo, como pó ou amendoim. Doença autoimune é ela atacando o próprio corpo. O HIV destrói células de defesa, mas o tratamento controla o vírus.
+d| Alergia acontece quando a defesa: | reage a algo que não é perigoso | não existe | mata o vírus | É uma reação exagerada.
+## 10 bio Os grupos de animais
+p| Peixes, anfíbios e répteis mudam de temperatura com o ambiente. Por isso o lagarto toma sol de manhã. Aves e mamíferos gastam energia para ficar sempre quentes.
+p| O ovo com casca permitiu aos répteis viver longe da água. Anfíbios ainda precisam dela para pôr ovos. É por isso que o sapo volta para a lagoa.
+d| O lagarto fica no sol de manhã para: | aquecer o corpo | fazer fotossíntese | se esconder | Ele não produz calor suficiente sozinho.
+## 10 fis Calor e dilatação
+p| Cada material precisa de uma quantidade diferente de calor para esquentar. A areia esquenta depressa, e a água devagar. Por isso, de dia, a areia queima e o mar está fresco.
+p| Água é exceção: ao congelar, ela aumenta. Por isso a garrafa cheia estoura no congelador, e o gelo boia. Isso protege os peixes nos lagos frios.
+d| A garrafa cheia de água estoura no congelador porque: | a água aumenta ao virar gelo | o vidro derrete | entra ar | O gelo ocupa mais espaço.
+## 10 fis Luz, espelhos e lentes
+p| A luz branca é mistura de cores. O arco-íris aparece quando a gota separa essas cores. Uma blusa é vermelha porque devolve o vermelho e absorve o resto.
+p| Astigmatismo deixa a imagem borrada e se corrige com lente cilíndrica. Vista cansada chega perto dos 40 anos, porque o olho perde a força de focar de perto.
+d| Uma blusa preta esquenta mais ao sol porque: | absorve quase toda a luz | reflete tudo | é mais grossa | A luz absorvida vira calor.
+## 10 fis Ondas e som
+p| O eco é o som que bate e volta. O ultrassom usa isso para ver o bebê, com som agudo demais para nós. O morcego faz igual para voar no escuro.
+p| Luz, rádio, micro-ondas e raio X são ondas do mesmo tipo e andam até no vácuo. O que muda é a frequência. Som acima de 85 decibéis por muito tempo estraga a audição.
+d| O exame de ultrassom forma a imagem com: | o som que bate e volta | raio X | calor | É o princípio do eco.
+## 10 fis Mudanças de estado
+p| Em lugar alto, a pressão do ar é menor e a água ferve antes dos 100 graus. Em La Paz, na Bolívia, ferve perto de 87. A comida demora mais para cozinhar.
+p| O suor refresca porque, para evaporar, a água tira calor da pele. O vento ajuda. Em dia muito úmido, o suor quase não evapora e o calor parece pior.
+d| O suor refresca o corpo porque: | tira calor ao evaporar | é gelado | tampa os poros | Vaporizar precisa de calor, que sai da pele.
+## 10 fis Gases e máquinas térmicas
+p| Em recipiente fechado, a pressão cresce junto com a temperatura. Por isso se calibra o pneu frio: rodando, ele esquenta e a pressão sobe.
+p| Nenhuma máquina transforma todo o calor em movimento. Se recebe 1.000 joules e aproveita 300, o rendimento é 30%. O resto aquece o ambiente.
+d| Motor recebe 2.000 joules e faz 500 de trabalho. O rendimento é: | 25% | 50% | 75% | 500 ÷ 2.000 = 0,25.
+## 10 geo Cidades e problemas urbanos
+p| Conurbação é quando cidades vizinhas se encostam. Ilha de calor é o centro ficar mais quente que a borda, por causa de asfalto, prédio e pouca árvore.
+p| Asfalto não deixa a água entrar no chão, e aí vem a enchente. Gentrificação é quando o bairro melhora, encarece e os moradores antigos precisam sair.
+d| O bairro foi reformado, o aluguel subiu e os antigos saíram. Isso é: | gentrificação | conurbação | êxodo rural | A melhoria expulsou quem já morava ali.
+## 10 geo O campo brasileiro
+p| A Revolução Verde, dos anos 1960 em diante, trouxe semente, adubo e veneno. Aumentou a produção, mas endividou pequenos e contaminou água e solo.
+p| A concentração vem de longe: capitanias, sesmarias e Lei de Terras. A Constituição diz que a terra deve cumprir função social. É a base da reforma agrária.
+d| Pela Constituição, a propriedade rural deve: | cumprir função social | ser só do Estado | ficar parada | Precisa produzir e respeitar trabalho e ambiente.
+## 10 geo População do Brasil
+p| Bônus demográfico é a fase com muita gente em idade de trabalhar e poucas crianças e idosos. É boa hora para investir em educação. No Brasil, essa fase está acabando.
+p| Com mais idosos, crescem a procura por cuidadores, saúde e lugares sem degrau. Também cresce o direito de estudar em qualquer idade.
+d| Base estreita na pirâmide etária mostra: | poucos nascimentos | muitos bebês | muita migração | A base são as crianças.
+## 10 geo Indústria e transporte no Brasil
+p| A indústria cresceu com o dinheiro do café, a energia e os imigrantes. Depois, governos deram desconto de imposto para fábricas irem a outros estados, a chamada guerra fiscal.
+p| Caminhão chega a qualquer lugar, mas gasta mais e polui mais. Um trem leva a carga de mais de cem caminhões. Transporte caro encarece o alimento no mercado.
+d| O frete caro afeta quem não tem carro porque: | aumenta o preço dos produtos | aumenta a chuva | baixa os salários por lei | O custo vai para o preço final.
+## 10 geo Fontes de energia do Brasil
+p| A eletricidade daqui é mais limpa que a média do mundo. Mas em transporte ainda usamos muito diesel e gasolina. Em ano seco, termelétricas são ligadas.
+p| Placa solar no telhado abate a conta de luz. O bagaço da cana, queimado na usina, também vira eletricidade. É a biomassa.
+d| Queimar bagaço de cana para gerar luz é usar: | biomassa | energia nuclear | energia eólica | É matéria de planta.
+## 10 his Independências na América
+p| Na América espanhola, quem liderou foram os criollos, filhos de espanhóis nascidos aqui. Queriam comércio livre e cargos. A vida de indígenas e negros mudou pouco.
+p| O Haiti pagou caro: a França exigiu uma indenização enorme para reconhecer o país. A dívida durou mais de cem anos e ajuda a explicar a pobreza de lá.
+d| Os criollos eram: | filhos de espanhóis nascidos na América | escravizados libertos | reis da Espanha | Tinham dinheiro, mas não os melhores cargos.
+## 10 his Revoltas no Brasil Império
+p| As causas eram parecidas: pobreza, impostos e falta de voz. Na Cabanagem, os pobres chegaram a tomar o governo do Pará. Morreu cerca de um terço da população da província.
+p| A Farroupilha foi diferente: comandada por fazendeiros do Sul, contra o imposto do charque. Durou dez anos e terminou em acordo. Os lanceiros negros, que lutaram por liberdade, foram traídos.
+d| O que a Farroupilha tinha de diferente da Cabanagem? | era liderada por fazendeiros | era de operários | foi na Amazônia | A elite do Sul lutava contra impostos.
+## 10 his Imperialismo
+p| Chamavam de "missão civilizadora" a ideia de que os europeus levariam progresso. Na prática, tomavam terra e forçavam o trabalho. No Congo, sob o rei da Bélgica, milhões morreram.
+p| Na China, a Inglaterra fez guerra para poder vender ópio. Na Índia, destruiu a produção de tecidos para vender os seus. Gandhi liderou depois a independência sem violência, em 1947.
+d| A "missão civilizadora" servia para: | justificar a dominação | ensinar de graça | devolver terras | Escondia o interesse econômico.
+## 10 his A luta pela abolição
+p| Mulheres também lutaram. Maria Firmina dos Reis, professora negra do Maranhão, publicou Úrsula em 1859, um dos primeiros romances contra a escravidão no Brasil.
+p| Em 1888, a maioria dos negros já era livre, por fuga, compra ou acordo. A lei tinha só dois artigos e não previa nenhuma ajuda. Por isso o movimento negro valoriza o 20 de novembro.
+d| O movimento negro destaca o 20 de novembro porque: | valoriza a luta dos próprios negros | é feriado antigo de Portugal | é o dia da Lei Áurea | Lembra Zumbi e Palmares.
+## 10 his De Napoleão às novas nações
+p| Napoleão proibiu os países da Europa de comerciar com a Inglaterra. Portugal não obedeceu e foi invadido. Ele perdeu na Rússia, vencido também pelo frio, e caiu de vez em Waterloo, em 1815.
+p| Depois, os reis tentaram voltar ao que era antes. O povo respondeu com ondas de revolta em 1830 e 1848. Nasceram o nacionalismo e as ideias socialistas, com Marx e Engels.
+d| A corte portuguesa veio ao Brasil porque Portugal: | não obedeceu ao bloqueio de Napoleão | ganhou a guerra | queria férias | A invasão aconteceu em 1807.
+## 10 ing Present perfect
+p| Quando se diz a data, use o passado simples: I visited Bahia in 2010. Sem data, vale o present perfect: I have visited Bahia.
+p| Just é "acabou de": She has just left. Already é já. Yet é ainda ou já, no fim: I haven't finished yet, ainda não terminei.
+d| "Ela acabou de chegar" é: | She has just arrived | She arrived yesterday | She is arriving | Just mostra algo de agora há pouco.
+## 10 ing Palavras de ligação
+p| Outras úteis: besides (além disso), despite (apesar de), unless (a menos que), whereas (enquanto, ao passo que), thus (assim).
+p| Elas mostram a lógica do texto. Depois de however e but costuma vir a opinião verdadeira de quem escreve. É um bom lugar para procurar a resposta.
+d| "Despite the rain, we walked" quer dizer: | apesar da chuva, caminhamos | por causa da chuva, caminhamos | sem chuva, caminhamos | Despite é apesar de.
+## 10 ing Voz passiva em inglês
+p| O tempo aparece no verbo to be: is made (é feito), was made (foi feito), will be made (será feito), is being made (está sendo feito).
+p| Usa-se quando não importa quem fez: The road was closed. Também em avisos: Smoking is not allowed, é proibido fumar.
+d| "The letters will be sent tomorrow" quer dizer que as cartas: | serão enviadas amanhã | foram enviadas | estão perdidas | Will be mostra o futuro.
+## 10 ing Much, many, some, any
+p| Little é pouco para o que não se conta: little time. Few é para o que se conta: few people. A little e a few têm sentido melhor: um pouco, alguns.
+p| No oferecer e no pedir, use some mesmo em pergunta: Would you like some coffee? Too much é demais: too much salt, sal demais.
+d| "Few people came" quer dizer que: | veio pouca gente | veio muita gente | ninguém veio | Few é poucos.
+## 10 ing Who, which, that
+p| Where e when também ligam: The city where I was born, a cidade onde nasci. Whose é cujo: The woman whose son is a doctor.
+p| Às vezes a palavrinha some: The book I bought é o mesmo que The book that I bought. Isso confunde na leitura. Ponha o "que" de volta na cabeça.
+d| "The man I saw" quer dizer: | o homem que eu vi | o homem me viu | eu sou o homem | O that ficou escondido.
+## 10 mat Progressão geométrica (PG)
+p| Termo de posição n: primeiro vezes a razão elevada a n menos 1. Na PG 3, 6, 12, o 6º termo é 3 × 32 = 96.
+p| Se a razão é menor que 1, ela diminui: 80, 40, 20, 10. É assim com remédio no sangue: a cada certo tempo, sobra metade.
+d| Uma bactéria dobra a cada hora. De 5, em 4 horas viram: | 80 | 40 | 20 | 5 × 16 = 80.
+## 10 mat Seno, cosseno e tangente
+p| Vale decorar três ângulos. 30 graus: seno 0,5. 45 graus: seno e cosseno iguais, perto de 0,71. 60 graus: cosseno 0,5.
+p| Para medir um prédio: fique a 20 metros e veja o ângulo até o topo. Se for 45 graus, a tangente é 1, e a altura é 20 × 1 = 20 metros.
+d| Uma escada de 6 metros faz 30 graus com o chão. Ela alcança: | 3 metros | 6 metros | 12 metros | 6 × 0,5 = 3.
+## 10 mat Sistemas de equações
+p| Na substituição, isole uma letra. Se x + y = 12 e x = 2y, troque: 2y + y é 3y, igual a 12. Então y é 4 e x é 8.
+p| No gráfico, cada equação é uma reta, e a resposta é o ponto onde se cruzam. Se forem paralelas, não há resposta.
+d| Num sítio há galinhas e porcos: 10 cabeças e 28 pés. Os porcos são: | 4 | 6 | 7 | Se fossem 10 galinhas, seriam 20 pés. Faltam 8: 8 ÷ 2 = 4 porcos.
+## 10 mat Contagem: quantas maneiras?
+p| Placa com 3 letras e 4 números: multiplique as opções de cada lugar. Senha de 4 algarismos: 10 × 10 × 10 × 10 = 10.000.
+p| Para dupla entre 5 pessoas: 5 × 4 = 20. Mas Ana e Bia é a mesma dupla que Bia e Ana. Divida por 2: 20 ÷ 2 = 10.
+d| De quantos modos 4 pessoas formam uma fila? | 24 | 16 | 4 | 4 × 3 × 2 × 1 = 24.
+## 10 mat Probabilidade no dia a dia
+p| "Ou" soma as chances, se não podem acontecer juntas. No dado, sair 1 ou 2 é 1/6 mais 1/6, que dá 2/6, ou um terço.
+p| Sem repor, o total muda. Caixa com 3 bombons e 2 balas. Tirar dois bombons: 3/5 vezes 2/4, que dá 6/20, ou 30%.
+d| A chance de chover é 30%. A chance de não chover é: | 70% | 30% | 50% | 100 - 30 = 70.
+## 10 mat Matrizes: tabelas de números
+p| Para multiplicar matrizes, junte linha com coluna. Quantidades 2 e 3, preços 5 e 4: 2 × 5 + 3 × 4 = 22. É o total da compra.
+p| Imagem de celular é uma matriz: cada ponto da tela tem um número para a cor. Filtros de foto fazem contas nessa tabela.
+d| Compra de 4 pães a 2 reais e 3 sucos a 5 reais dá: | 23 reais | 14 reais | 35 reais | 4 × 2 + 3 × 5 = 23.
+## 10 por Romantismo
+p| O romance saía aos pedaços no jornal, como novela. A Moreninha, de Joaquim Manuel de Macedo, fez sucesso assim. O público eram principalmente mulheres da cidade.
+p| O indígena aparecia como herói europeu, corajoso e idealizado, longe do real. O negro quase não aparecia. Maria Firmina dos Reis foi exceção ao dar voz a personagens negros.
+d| O indígena do Romantismo era: | idealizado como herói | mostrado como era | ignorado sempre | O objetivo era criar um símbolo do país.
+## 10 por Realismo e Machado de Assis
+p| Em Memórias Póstumas de Brás Cubas, quem conta é um morto. Sem medo de julgamento, ele mostra o próprio egoísmo. Machado conversa com o leitor e usa ironia.
+p| No Naturalismo, o personagem parece mandado pelo corpo e pelo lugar, como numa experiência. O Cortiço mostra moradia pobre e exploração no Rio.
+d| Narrador morto que ri dos próprios defeitos aparece em: | Memórias Póstumas de Brás Cubas | Iracema | O Cortiço | É de Machado de Assis, de 1881.
+## 10 por Orações subordinadas
+p| As adverbiais têm vários sentidos: causa (porque), condição (se), tempo (quando), concessão (embora), finalidade (para que), comparação (como).
+p| Para achar a adjetiva, troque o "que" por "o qual". "O livro que li" vira "o livro o qual li". Se couber, ela descreve o nome que vem antes.
+d| Em "Embora chovesse, saímos", a primeira parte mostra: | um obstáculo que não impediu | a causa | o tempo exato | É a ideia de concessão.
+## 10 por Texto bem amarrado: coesão
+p| Há palavras que apontam para trás e outras para a frente. "Comprei pão e leite. Isso basta" aponta para trás. "Só quero isto: paz" aponta para a frente.
+p| Na revisão, circule cada "ele", "isso" e "que". Pergunte: dá para saber a quem se refere? Se houver dúvida, repita o nome.
+d| "Ana falou com Bia que ela passou." O problema é: | não se sabe quem passou | falta verbo | falta crase | "Ela" pode ser Ana ou Bia.
+## 10 por Pontuação que muda o sentido
+p| Ponto e vírgula é pausa maior que a vírgula. Separa itens longos de uma lista ou partes que já têm vírgula.
+p| "Só ela sabe a verdade" e "Ela só sabe a verdade" mudam pela posição. A pontuação e a ordem trabalham juntas. Leia em voz alta para sentir.
+d| "Matar o rei não é crime" e "Matar o rei não, é crime". A segunda: | proíbe matar | permite matar | é igual à primeira | A vírgula mudou o lugar do não.
+## 10 por Concordância que confunde
+p| "É proibido entrada" sem artigo fica assim. Com artigo muda: "É proibida a entrada". O mesmo com necessário e bom.
+p| "Obrigado" combina com quem fala: mulher diz obrigada. "Bastante" vai para o plural quando dá para trocar por muitos: bastantes pessoas. "Menos" nunca muda: menos gente, menos horas.
+d| Qual está certa? | Havia menos pessoas. | Havia menas pessoas. | Haviam menos pessoas. | Menos não muda, e haver fica no singular.
+## 10 qui Mol: contando átomos
+p| Para achar quantos mols, divida a massa pela massa de 1 mol. 36 gramas de água: 36 ÷ 18 = 2 mols.
+p| O balanceamento é uma receita em mols. Em 2 H₂ + O₂ → 2 H₂O, 2 mols de hidrogênio fazem 2 mols de água. Em gramas: 4 de hidrogênio mais 32 de oxigênio dão 36 de água.
+d| A massa de 1 mol de CO₂, com C valendo 12 e O valendo 16, é: | 44 gramas | 28 gramas | 60 gramas | 12 + 16 + 16 = 44.
+## 10 qui Soluções e concentração
+p| Porcentagem também mostra concentração. Álcool 70% tem 70 partes de álcool em 100. Ele mata mais micróbios que o 96%, porque a água ajuda o álcool a agir.
+p| Solução saturada é a que não dissolve mais nada. O que sobra desce. Esquentar costuma ajudar a dissolver mais, como o açúcar no café quente.
+d| 200 ml de suco com 20 g de açúcar. Pondo água até 400 ml, há por litro: | 50 g | 100 g | 20 g | 20 g em 0,4 litro: 20 ÷ 0,4 = 50.
+## 10 qui Calor e velocidade das reações
+p| Para reagir, as partículas precisam bater com força e no jeito certo. O calor aumenta as batidas. O catalisador abre um caminho mais fácil.
+p| Energia de ativação é o empurrão inicial. O papel não queima sozinho: precisa do fósforo. Depois, a própria queima solta calor e continua.
+d| O fósforo aceso no papel fornece: | a energia para começar | o oxigênio | o catalisador | É a energia de ativação.
+## 10 qui Pilhas e ferrugem
+p| Na pilha, um metal perde elétrons e o outro ganha. O caminho pelo fio acende a lâmpada. Quando a reação acaba, a pilha acaba. A recarregável faz a reação voltar.
+p| O zinco protege o ferro porque perde elétrons antes dele. É o metal de sacrifício. Navios e canos usam isso. Pilha no lixo comum solta metais que envenenam a água.
+d| O portão galvanizado tem zinco porque ele: | se gasta no lugar do ferro | é mais bonito | conduz calor | Ele oxida primeiro e protege.
+## 10 qui Equilíbrio químico
+p| Aumentar um reagente empurra para os produtos. Tirar o produto também. Aumentar o calor favorece o lado que absorve calor.
+p| Seu sangue usa isso. O gás carbônico fica em equilíbrio com um ácido. Ao respirar mais rápido, você solta gás, e o sangue fica menos ácido.
+d| Num equilíbrio, retirar o produto faz a reação: | formar mais produto | parar | voltar para trás | O sistema tenta repor o que saiu.
+## 10 soc Ética e moral
+p| Teste as duas ideias num dilema. Mentir para poupar alguém: para Kant é errado, pois a regra não serve para todos. Para o utilitarista, depende do bem que traz.
+p| Aristóteles via outro caminho: a virtude está no meio. Coragem fica entre o medo demais e a imprudência. A gente se torna justo praticando a justiça.
+d| Para Aristóteles, a coragem fica entre: | covardia e imprudência | riqueza e pobreza | dia e noite | A virtude é o equilíbrio.
+## 10 soc Estado e poder
+p| Weber disse que só o Estado pode usar a força de modo legítimo. Isso não quer dizer sem limite: a lei controla a polícia e o governo.
+p| Os poderes se vigiam. O presidente pode vetar uma lei, o Congresso pode derrubar o veto, e o Supremo pode dizer que a lei fere a Constituição.
+d| Quem pode derrubar o veto do presidente? | o Congresso | o prefeito | a polícia | Faz parte do controle entre os poderes.
+## 10 soc Trabalho e classes sociais
+p| No toyotismo, a fábrica produz só o que foi pedido, com equipes que fazem várias tarefas. Isso baixa o estoque e aumenta a cobrança sobre cada um.
+p| No Brasil, muita gente trabalha sem registro. Sem contribuir, fica sem auxílio-doença e sem aposentadoria por contribuição. Dá para contribuir por conta própria no INSS.
+d| Produzir só o que foi encomendado é marca do: | toyotismo | feudalismo | fordismo | O fordismo produzia em massa e guardava estoque.
+## 10 soc Democracia e participação
+p| Jovens de 16 e 17 anos, pessoas com mais de 70 e analfabetos podem votar se quiserem. O voto é secreto: ninguém pode exigir prova de em quem você votou.
+p| Um projeto de lei pode nascer do povo, com assinaturas de 1% dos eleitores do país. A Lei da Ficha Limpa começou assim. A Lei de Acesso à Informação deixa pedir dados do governo.
+d| Para uma pessoa de 72 anos, votar é: | opcional | obrigatório | proibido | A partir dos 70 anos o voto é facultativo.
+## 10 soc Cultura popular e patrimônio
+p| O registro ajuda a proteger, mas quem mantém viva a festa é a comunidade. Se os jovens não aprendem, ela some, mesmo com papel do governo.
+p| Cuidado com a palavra folclore usada para diminuir. Religião de matriz africana é religião. O acarajé das baianas, a capoeira e o samba de roda são saberes reconhecidos.
+d| O que mais mantém vivo um patrimônio imaterial? | a comunidade praticar e ensinar | guardar num cofre | proibir mudanças | Ele vive nas pessoas.
+## 11 bio Genética de Mendel
+p| Mendel cruzou ervilhas e contou os resultados. Dois pés Aa davam cerca de 3 com a característica dominante para cada 1 recessivo. É a proporção 3 para 1.
+p| Alguns genes ficam no cromossomo X. O homem tem um X só. Por isso daltonismo e hemofilia aparecem mais neles: basta uma cópia do gene.
+d| Pai aa e mãe Aa. A chance de um filho aa é: | 50% | 25% | 100% | Metade dos óvulos leva o a.
+## 11 bio DNA e biotecnologia
+p| Todas as células do corpo têm o mesmo DNA. A do olho e a da pele são diferentes porque usam partes diferentes da receita.
+p| O CRISPR é uma ferramenta que corta e troca pedaços do DNA. Já serve para tratar a anemia falciforme. Também levanta debate: até onde é certo mexer em embriões?
+d| Um lado do DNA é ATCG. O outro lado é: | TAGC | ATCG | GCTA | A com T, C com G.
+## 11 bio Desequilíbrio ambiental
+p| O mosquito da dengue também aumenta com o desequilíbrio: cidade quente, água parada e poucos predadores. Mexer na natureza mexe na saúde.
+p| Corredor ecológico liga pedaços de mata, para os bichos circularem e terem filhos com outros grupos. Sem isso, a população isolada enfraquece.
+d| Corredor ecológico serve para: | ligar matas separadas | passar carros | plantar soja | Os animais se movem e se misturam.
+## 11 bio Provas da evolução
+p| Órgão que perdeu a função também conta a história: o apêndice e o osso no fim da coluna lembram ancestrais. O embrião humano chega a ter cauda por um tempo.
+p| Quando um grupo é separado por rio ou montanha, cada lado muda por conta própria. Depois de muito tempo, já não conseguem ter filhos juntos: surgiram duas espécies.
+d| Uma nova espécie costuma surgir depois de: | longo isolamento do grupo | um susto | uma vacina | Separados, os grupos acumulam mudanças.
+## 11 bio Tipos de sangue
+p| Quem tem sangue A tem defesa contra B, e vice-versa. O tem defesa contra os dois. Por isso receber sangue errado é grave.
+p| Mãe Rh negativo com bebê positivo precisa de cuidado: o corpo dela pode criar defesa contra o próximo bebê. Uma injeção no pré-natal evita isso.
+d| Pai O e mãe AB podem ter filho: | A ou B | O | AB | O pai manda O. A mãe manda A ou B.
+## 11 fis Eletricidade: a lei de Ohm
+p| Fio comprido e fino tem mais resistência. Por isso extensão longa e fina esquenta com aparelho potente. O fio do chuveiro precisa ser grosso.
+p| Na posição inverno, o chuveiro usa um pedaço menor da resistência. Com menos resistência, passa mais corrente, e a água sai mais quente.
+d| Na posição inverno, a resistência do chuveiro fica: | menor | maior | igual | Com menos resistência, passa mais corrente.
+## 11 fis A conta de luz
+p| Geladeira liga e desliga. Por isso olhe o consumo por mês no selo, não só a potência. O ferro gasta menos se você juntar a roupa e passar de uma vez.
+p| Bandeira verde: sem acréscimo. Amarela e vermelha: cada 100 kWh custa mais, porque gerar ficou caro. Família de baixa renda pode pedir a tarifa social.
+d| TV de 100 W ligada 5 horas por dia, em 30 dias, gasta: | 15 kWh | 500 kWh | 150 kWh | 0,1 × 5 × 30 = 15.
+## 11 fis Magnetismo e física moderna
+p| Fio com corrente vira ímã. Enrolado num prego, ele puxa clipes: é o eletroímã. Campainha, motor e guindaste de ferro-velho usam isso.
+p| O transformador muda a voltagem. A energia viaja em voltagem altíssima para perder pouco calor no caminho. Perto da casa, ela é baixada para 127 ou 220.
+d| A energia viaja em alta voltagem para: | perder menos no caminho | dar choque | acender mais rápido | Com corrente menor, o fio esquenta menos.
+## 11 fis Série e paralelo
+p| Em paralelo, a resistência total fica menor que a menor delas. Duas iguais de 10 ohms valem 5. Cada aparelho a mais abre outro caminho e a corrente total cresce.
+p| Benjamim com muitos aparelhos é perigoso: tudo passa por uma tomada só. O disjuntor cai para proteger. Se ele cai sempre, chame um eletricista, não troque por um maior.
+d| O disjuntor cai toda hora. O certo é: | chamar um eletricista | pôr um disjuntor maior | amarrar com fita | Um maior deixaria o fio esquentar até pegar fogo.
+## 11 fis Choque e segurança elétrica
+p| O DR é um aparelho que desliga em milésimos de segundo quando a corrente escapa. É obrigatório em áreas molhadas nas instalações novas. O fusível e o disjuntor protegem o fio. O DR protege você.
+p| Não use celular na tomada durante o banho nem deitado em cama molhada de suor. Pipa perto de fio mata. Fio caído na rua: fique longe e ligue para a companhia.
+d| O aparelho que protege a pessoa contra choque é o: | DR | interruptor | benjamim | Ele percebe a corrente que escapa.
+## 11 geo Blocos econômicos
+p| Há graus de união. Zona de livre comércio: tira impostos entre os membros. União aduaneira: cobra o mesmo imposto de quem é de fora. Mercado comum: circulam também pessoas e trabalho.
+p| Protecionismo é o contrário: subir imposto do produto de fora para defender a indústria do país. Ajuda empregos daqui, mas pode encarecer as compras.
+d| Aumentar o imposto do sapato importado para defender fábricas daqui é: | protecionismo | livre comércio | globalização | Protege a produção nacional.
+## 11 geo Poder e conflitos no mundo
+p| Petróleo e água dão poder. O Oriente Médio tem grande parte do petróleo do mundo. Rios que cruzam países, como o Nilo e o Jordão, causam disputa.
+p| Terrorismo é atacar civis para espalhar medo. Guerra comercial usa impostos. Guerra cibernética ataca computadores e sistemas. Hoje o poder também está em dados e chips.
+d| O veto no Conselho de Segurança permite que um país: | barre sozinho uma decisão | saia da ONU | crie leis no Brasil | Cinco países têm esse poder.
+## 11 geo Acordos e desenvolvimento sustentável
+p| Os países pobres dizem que os ricos poluíram mais e devem pagar mais. É a ideia de responsabilidades comuns, mas diferentes.
+p| Crédito de carbono funciona assim: quem reduz a poluição ganha créditos e vende a quem polui. Críticos dizem que alguns pagam para continuar poluindo.
+d| Cobrar mais de quem poluiu mais segue a ideia de: | responsabilidades comuns, mas diferentes | livre comércio | sorteio | Todos agem, cada um na sua medida.
+## 11 geo Migrações no mundo
+p| Refugiado sai para salvar a vida e não pode ser mandado de volta ao perigo. Migrante econômico busca trabalho. No Brasil, os dois têm direito a SUS e escola.
+p| Fuga de cérebros é quando gente formada deixa o país por melhores condições. O país gastou para formar e perde o profissional.
+d| Médicos formados aqui que vão morar fora são exemplo de: | fuga de cérebros | refúgio | êxodo rural | O país perde profissionais qualificados.
+## 11 geo O mundo depois da Guerra Fria
+p| O fim da União Soviética criou 15 países, entre eles Rússia, Ucrânia e Cazaquistão. Alguns conflitos de hoje vêm dessa separação.
+p| Os atentados de 11 de setembro de 2001 levaram os Estados Unidos a guerras no Afeganistão e no Iraque. Em 2008, uma crise nos bancos de lá atingiu o mundo inteiro.
+d| Quantos países surgiram com o fim da União Soviética? | 15 | 2 | 50 | Entre eles, Rússia e Ucrânia.
+## 11 his A Primeira República
+p| Canudos reuniu milhares de sertanejos pobres em volta de Antônio Conselheiro. O governo mandou quatro expedições e destruiu o povoado, em 1897. Euclides da Cunha contou em Os Sertões.
+p| Nas cidades, operários pararam São Paulo na greve de 1917, por salário e jornada menor. Na Revolta da Vacina, em 1904, pesaram a falta de explicação e a derrubada de casas pobres.
+d| Na Revolta da Vacina, o povo reagiu também contra: | a derrubada de casas pobres | a falta de vacina | o fim do carnaval | A reforma do Rio expulsou moradores do centro.
+## 11 his O Brasil de 1945 a 1964
+p| Vargas voltou eleito em 1951 e criou a Petrobras com a campanha "O petróleo é nosso". Pressionado, matou-se em 1954. Jânio Quadros, eleito em 1960, renunciou em sete meses.
+p| Era o tempo da Guerra Fria. As reformas de Jango foram chamadas de comunistas pelos adversários. Ligas camponesas pediam terra. Paulo Freire alfabetizava adultos em Angicos em 40 horas.
+d| As reformas de base incluíam: | dividir terras sem uso | construir Brasília | trazer o rei de volta | A reforma agrária era uma delas.
+## 11 his A redemocratização
+p| A Constituição de 1988 teve participação popular: movimentos levaram milhões de assinaturas. Ela garantiu SUS, direitos dos indígenas, crime de racismo sem fiança e voto do analfabeto.
+p| O Plano Real trocou a moeda e segurou a inflação, que tinha passado de 2.000% em 1993. Nos anos 2000, programas como o Bolsa Família ajudaram a reduzir a fome.
+d| O SUS nasceu com: | a Constituição de 1988 | a ditadura | o Plano Real | Saúde virou direito de todos.
+## 11 his Crise de 1929 e regimes totalitários
+p| O presidente Roosevelt respondeu nos Estados Unidos com o New Deal: o governo fez obras e criou empregos. Mostrou que o Estado podia agir na economia.
+p| O medo e a pobreza abriram espaço para quem prometia solução fácil e apontava culpados. Reconhecer esses sinais é uma lição da História: ódio a um grupo, mentira repetida e ataque à imprensa.
+d| O New Deal combateu a crise com: | obras e empregos do governo | guerra imediata | fechamento de escolas | O Estado investiu para girar a economia.
+## 11 his Lutas por direitos no século 20
+p| As mulheres votaram primeiro na Nova Zelândia, em 1893. No Brasil, a luta de Bertha Lutz e outras levou ao voto em 1932. Em 1962, a casada deixou de precisar da licença do marido para trabalhar.
+p| No Brasil, o Movimento Negro Unificado nasceu em 1978, nas escadarias do Theatro Municipal de São Paulo. Dele vieram a criminalização do racismo e o ensino de história afro-brasileira.
+d| Até 1962, no Brasil, a mulher casada precisava: | de licença do marido para trabalhar | votar duas vezes | morar com os pais | O Estatuto da Mulher Casada mudou isso.
+## 11 ing Inglês do ENEM
+p| Olhe quem fala e onde o texto saiu. Trecho de campanha quer mudar comportamento. Letra de música mostra sentimento ou crítica. Depoimento conta experiência.
+p| Resposta errada costuma ter palavra que está no texto, mas com outra ideia. Volte à frase e confira o sentido, não só a palavra.
+d| Um cartaz diz "Think before you share". Ele pede para: | pensar antes de compartilhar | dividir o lanche | parar de pensar | É campanha contra notícia falsa.
+## 11 ing Must, may e might
+p| Must também mostra conclusão: She must be tired, ela deve estar cansada. Mustn't é proibido. Don't have to é "não precisa", o que é bem diferente.
+p| May soa mais provável que might. No aviso, may contain nuts quer dizer: pode conter castanhas. Importante para quem tem alergia.
+d| "You don't have to pay" quer dizer: | você não precisa pagar | é proibido pagar | você deve pagar | Não é obrigação.
+## 11 ing Verbos com duas palavras
+p| Mais alguns: go on (continuar), put off (adiar), run out of (ficar sem), take off (tirar, decolar), get along (se dar bem), look after (cuidar de).
+p| O sentido vem do conjunto, não de cada palavra. Olhe a frase toda. Em "We ran out of milk", ninguém correu: o leite acabou.
+d| "She looks after her mother" quer dizer que ela: | cuida da mãe | procura a mãe | olha para trás | Look after é cuidar.
+## 11 ing Humor e opinião em inglês
+p| Trocadilho usa palavra com dois sentidos. "I'm reading a book on anti-gravity. It's impossible to put down." Put down é largar e também pôr no chão.
+p| Para opinar com cuidado: I'm not sure, but... Para reforçar: definitely, com certeza. Para discordar com educação: I see your point, but...
+d| "I see your point, but..." anuncia: | uma discordância educada | um elogio | um tchau | Depois do but vem a opinião contrária.
+## 11 ing Inglês para o trabalho
+p| No currículo: experience, education, languages. Na entrevista: Tell me about yourself, fale de você. Responda curto: I am a cook. I have ten years of experience.
+p| Em e-mail: Dear Mr. Silva, prezado senhor. Best regards, atenciosamente. Attached is my resume: segue meu currículo. Deadline é prazo final.
+d| "The deadline is Friday" quer dizer que: | o prazo acaba na sexta | sexta é feriado | a linha caiu | Deadline é prazo final.
+## 11 mat Volume dos sólidos
+p| Prisma e cilindro: área da base vezes altura. É como empilhar folhas iguais. Esfera: quatro terços de 3,14 vezes o raio ao cubo.
+p| Dobrar todas as medidas multiplica o volume por 8, porque 2 × 2 × 2 = 8. Uma panela com o dobro do tamanho em tudo cabe 8 vezes mais.
+d| Uma lata cilíndrica tem raio 10 cm e altura 20 cm. O volume, com 3,14, é: | 6.280 cm³ | 628 cm³ | 2.000 cm³ | 3,14 × 100 × 20 = 6.280.
+## 11 mat Média, mediana e moda
+p| Desvio mostra se os números estão juntos ou espalhados. Notas 7, 7, 7 e notas 4, 7, 10 têm a mesma média, mas a segunda turma é bem mais desigual.
+p| Com quantidade par de números, a mediana é a média dos dois do meio. Em 2, 4, 6, 10: 4 + 6 = 10 e 10 ÷ 2 = 5.
+d| Entre dois times com a mesma média de gols, o mais regular tem desvio: | menor | maior | zero sempre | Números mais juntos mostram regularidade.
+## 11 mat Logaritmo e exponencial
+p| Na escala de log, subir 1 é multiplicar por 10. Suco com pH 3 é 10 vezes mais ácido que um com pH 4, e 100 vezes mais que um com pH 5.
+p| Serve para achar o tempo no juro composto. Pergunta-se: 1,1 elevado a quanto dá 2? Perto de 7,3. A 10% ao mês, a dívida dobra em pouco mais de 7 meses.
+d| Quanto é o log de 0,01 na base 10? | -2 | 2 | 0,1 | 10⁻² é 0,01.
+## 11 mat Reta no plano
+p| Retas paralelas têm a mesma inclinação. Nas perpendiculares, que formam 90 graus, multiplicar as inclinações dá -1.
+p| Equação da reta com dois pontos: ache a inclinação e depois o b. De (0, 3) a (2, 7): sobe 4 e anda 2, então 4 ÷ 2 = 2. A reta é y = 2x + 3.
+d| A reta y = 3x + 1 é paralela a: | y = 3x - 5 | y = -3x + 1 | y = x + 3 | A inclinação é a mesma: 3.
+## 11 mat Juro composto e financiamento
+p| No sistema Price, a parcela é igual todo mês, e no começo quase tudo é juro. No SAC, a parcela começa maior e vai caindo, e no total paga-se menos juro.
+p| Adiantar parcelas do fim corta os juros delas. É direito seu, pelo Código de Defesa do Consumidor. Olhe também o CET, que soma juros, taxas e seguros.
+d| Para comparar dois empréstimos de verdade, olhe: | o CET | a cor do cartão | só a parcela | Ele inclui juros, taxas e seguros.
+## 11 mat Círculo e circunferência
+p| Um pedaço do círculo é calculado pela fração da volta. Fatia de 90 graus é um quarto: a área é a do círculo dividida por 4.
+p| Uma pizza de 40 cm tem 4 vezes a área de uma de 20 cm, e não o dobro. Duas pequenas não valem uma grande.
+d| Uma roda com 60 cm de diâmetro, em uma volta, anda perto de: | 188 cm | 60 cm | 120 cm | 3,14 × 60 = 188,4.
+## 11 por Modernismo no Brasil
+p| A Antropofagia, de Oswald, propunha "devorar" a cultura de fora e fazer algo nosso. Tarsila do Amaral pintou o Abaporu nessa época. A poesia ganhou verso livre, sem rima obrigatória.
+p| Macunaíma, de Mário de Andrade, mistura lendas e falas do país todo. Na segunda fase, Drummond, Cecília Meireles e Vinicius trataram de guerra, tempo e amor.
+d| "Devorar" ideias estrangeiras e criar algo brasileiro é a proposta da: | Antropofagia | Inconfidência | Contrarreforma | É de Oswald de Andrade, em 1928.
+## 11 por Literatura de 1945 até hoje
+p| João Cabral de Melo Neto escreveu Morte e Vida Severina, sobre um retirante do sertão. A linguagem é seca e exata. Virou teatro com música de Chico Buarque.
+p| A poesia concreta usa o espaço da folha: a palavra vira desenho. A literatura de periferia e os slams, batalhas de poesia falada, trazem novas vozes hoje.
+d| Poema em que as palavras formam um desenho é: | concreto | barroco | árcade | O lugar da palavra na folha faz parte do sentido.
+## 11 por Redação do ENEM
+p| São 5 competências de 200 pontos: escrita formal, compreensão do tema, argumentos, ligação entre as partes e proposta de solução. Zera quem foge do tema ou escreve menos de 8 linhas.
+p| Repertório é trazer algo de fora: lei, livro, filme, fato histórico. Só vale se ajudar o argumento. Constituição de 1988 e Paulo Freire servem para muitos temas de educação.
+d| Citar um livro na redação só ajuda quando: | tem ligação com o argumento | é famoso | é em inglês | Repertório solto não soma pontos.
+## 11 por Ler nas entrelinhas
+p| Pressuposto vem marcado na frase. "Ana parou de fumar" garante que ela fumava. Subentendido depende da situação. "Que calor!" pode ser pedido para abrir a janela.
+p| Repare em palavras como até, só, ainda e já. "Até Pedro passou" sugere que não se esperava isso dele.
+d| "O posto voltou a atender" deixa claro que ele: | tinha parado de atender | nunca abriu | vai fechar | Voltar pressupõe uma parada antes.
+## 11 por Funções da linguagem
+p| Um texto pode ter várias funções. O que importa é a principal. Pergunte em que ele se apoia: assunto (referencial), quem fala (emotiva), quem ouve (apelativa), a forma (poética).
+p| Marcas ajudam. Primeira pessoa e exclamação: emotiva. Ordem e "você": apelativa. Terceira pessoa e dados: referencial.
+d| "Vacine seu filho neste sábado!" tem função principal: | apelativa | emotiva | fática | Dirige-se a quem lê para convencer.
+## 11 por Um texto conversa com outro
+p| Alusão é uma referência leve, sem dizer de onde vem. Quem conhece, percebe. Estilização imita o jeito de um autor com respeito. Quanto mais a gente lê, mais conversas reconhece.
+p| Citar sem dizer a fonte é plágio, mesmo mudando algumas palavras. Em trabalho escolar, diga quem escreveu, o nome da obra e o ano.
+d| Copiar um texto da internet sem dizer de quem é: | plágio | paródia | paráfrase permitida | Falta dar o crédito ao autor.
+## 11 qui Ácidos, bases e pH
+p| Indicador muda de cor conforme o pH. Suco de repolho roxo fica rosado com limão e esverdeado com sabão. Dá para testar em casa.
+p| Chuva ácida vem da fumaça de carros e fábricas, que forma ácidos na água das nuvens. Estraga mármore, metal e lavoura. Calcário corrige a terra ácida.
+d| De pH 6 para pH 4, a acidez fica: | 100 vezes maior | 2 vezes maior | menor | Cada ponto vale 10: 10 × 10 = 100.
+## 11 qui Química do carbono
+p| O nome conta a história. Met é 1 carbono, et 2, prop 3, but 4. O final -ano indica ligação simples. O gás de cozinha é mistura de propano e butano.
+p| Isômeros têm os mesmos átomos em arrumação diferente, e por isso são substâncias diferentes. Álcool tem OH, ácido tem COOH, e éster dá cheiro de fruta.
+d| Butano tem quantos carbonos? | 4 | 2 | 1 | But indica quatro.
+## 11 qui Petróleo, plástico e combustíveis
+p| Na torre de destilação, os mais leves saem em cima: gás, gasolina, querosene, diesel. O que sobra embaixo vira asfalto.
+p| O plástico se quebra em pedacinhos, os microplásticos, já achados em peixe, água e sangue humano. Reduzir e reusar vem antes de reciclar.
+d| O asfalto é a parte do petróleo que: | sobra no fundo da torre | sai primeiro | é gás | É a mais pesada.
+## 11 qui Gorduras e sabão
+p| Gordura de bicho costuma ser sólida, porque é saturada. Óleo de planta é líquido, porque tem ligações duplas. A gordura trans é óleo endurecido na fábrica e faz mal ao coração.
+p| O detergente funciona como o sabão. O sabão perde força em água com muito cálcio, a água dura, e forma aquela borra. Biodegradável é o que a natureza consegue desfazer.
+d| O óleo de soja é líquido na temperatura do ambiente porque: | tem ligações duplas | tem água | é saturado | Elas impedem as moléculas de se arrumarem.
+## 11 qui Radioatividade
+p| Há três radiações principais. Alfa: pesada, o papel segura. Beta: o alumínio segura. Gama: atravessa o corpo e pede chumbo ou concreto.
+p| Meia-vida na conta: 80 gramas com meia-vida de 10 anos. Em 10 anos, 40. Em 20, 20. Em 30, 10. O exame de raio X usa dose pequena, e o benefício compensa quando há indicação.
+d| Restam 25% de um material. Passaram quantas meias-vidas? | 2 | 4 | 1 | De 100 para 50, e de 50 para 25.
+## 11 soc Direitos e cidadania
+p| Aluno adulto tem direito à EJA gratuita. Se faltar vaga, procure a secretaria de educação, o Conselho Tutelar para menores, ou a Defensoria Pública, que é advogado de graça.
+p| Direitos difusos são de todos ao mesmo tempo, como o ar limpo. O Código de Defesa do Consumidor, o Estatuto da Pessoa Idosa e o da Criança e do Adolescente detalham direitos da Constituição.
+d| Quem não pode pagar advogado procura: | a Defensoria Pública | a prefeitura apenas | o banco | O atendimento é gratuito.
+## 11 soc Racismo, gênero e desigualdade
+p| Interseccionalidade é quando desigualdades se somam. A mulher negra enfrenta racismo e machismo juntos. Por isso, em média, tem o menor salário.
+p| Injúria racial, a ofensa a uma pessoa, foi igualada ao racismo em 2023 e não prescreve. Guarde provas e testemunhas e registre ocorrência.
+d| Racismo e machismo atingindo a mesma pessoa é tema da: | interseccionalidade | globalização | alienação | As desigualdades se cruzam.
+## 11 soc Mídia, consumo e internet
+p| Obsolescência programada é o produto feito para durar pouco ou parecer velho logo. Assim compramos de novo. O descarte vira montanha de lixo.
+p| Golpe usa pressa, medo e prêmio. Banco não pede senha por mensagem. Confira o pedido de dinheiro ligando para a pessoa. Imagem e voz também podem ser falsas, feitas por computador.
+d| Mensagem do "filho" com número novo pedindo Pix. O certo é: | ligar para o número antigo | pagar logo | passar a senha | Confirme por outro caminho antes de tudo.
+## 11 soc Liberdade e responsabilidade
+p| Para Sartre, primeiro existimos e depois nos fazemos pelas escolhas. Dizer "eu sou assim mesmo" para fugir da responsabilidade ele chamava de má-fé.
+p| Mas escolha tem limite real: dinheiro, lei, saúde. Outros filósofos lembram que só há liberdade de verdade quando existem condições. Educação é uma delas.
+d| Dizer "não tive escolha" para fugir do que fez é, para Sartre: | má-fé | virtude | ciência | É negar a própria liberdade.
+## 11 soc Movimentos sociais
+p| Movimento precisa de três coisas: um problema comum, organização e um objetivo. Usa passeata, ocupação, boicote, arte e internet. Muitas leis nasceram assim.
+p| A luta por creche, por posto de saúde e contra a carestia, nos anos 1970, foi puxada por mulheres da periferia. Elas começaram em clubes de mães e igrejas.
+d| Deixar de comprar de uma empresa para protestar é: | boicote | greve | plebiscito | O consumidor usa o próprio dinheiro como pressão.

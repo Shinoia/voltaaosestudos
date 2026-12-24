@@ -3,15 +3,32 @@ B = '/home/claude/site/'
 from ajuda import ler_ajuda, junta
 AJ = ler_ajuda(B+'ajuda.txt'); completas = junta(B+'ajuda2.txt', AJ)
 js = ''.join(open(B+f, encoding='utf8').read() for f in ['licoes.js', 'licoes2.js', 'licoes3.js', 'licoes4.js', 'licoes5.js', 'licoes6.js', 'alfa.js', 'vest.js'])
+def ler(f):
+    r, a = [], None
+    for x in open(B+f, encoding='utf8').read().splitlines():
+        if x.startswith('## '): s, m, t = x[3:].split(' ', 2); a = dict(s=int(s), m=m, t=t.strip(), x=[], q=[], p=[], d=None, e=''); r.append(a)
+        elif re.match(r'[xeqpd]\| ', x):
+            k, v = x[0], x[3:].strip()
+            if k in 'qd':
+                v = [y.strip() for y in v.split(' | ')]; assert len(v) == 5 and len(set(v[1:4])) == 3, v
+            if k in 'xqp': a[k].append(v)
+            else: a[k] = v
+        else: assert not x.strip(), x
+    return r
+BASE = [{k: a[k] for k in 'smtxeq'} for a in ler('base.txt')]; assert len(BASE) == 80
+js += '\nLICOES=' + json.dumps(BASE, ensure_ascii=False, separators=(',', ':')) + '.concat(LICOES);'
 L = json.loads(subprocess.run(['node', '-'], input=js+';console.log(JSON.stringify(LICOES))', capture_output=True, text=True, check=True).stdout)
-assert len(L) == 255
+assert len(L) == 335
+FU = {(a['s'], a['m'], a['t']): a for a in ler('fundo1.txt') + ler('fundo2.txt')}; assert len(FU) == 255
+for l in L:
+    if l['s'] > 4: a = FU[l['s'], l['m'], l['t']]; assert len(a['p']) == 2 and a['d']; l['fu'] = [a['p'], a['d']]
 NUM = r'-?\d+(?:[.,]\d+)?'; n = 0
 val = lambda s: s.replace('.', '').replace(',', '.')
 for l in L:
     assert len(l['q']) == 4, l['t']
     for q in l['q']: assert len(q) == 5 and len(set(q[1:4])) == 3, q
     if l['m'] in ('mat', 'fis', 'qui'):
-        for t in l['x'] + [l['e']] + [q[4] for q in l['q']]:
+        for t in l['x'] + [l['e']] + [q[4] for q in l['q']] + (l['fu'][0] + [l['fu'][1][4]] if 'fu' in l else []):
             for m in re.finditer(rf'({NUM}(?: [-+×÷] {NUM})+) = ({NUM})', t):
                 n += 1; a = re.sub(NUM, lambda k: val(k[0]), m[1]).replace('×', '*').replace('÷', '/')
                 if abs(eval(a) - float(val(m[2]))) > 1e-9: raise SystemExit('ERRO: '+m[0])
@@ -21,10 +38,17 @@ for a in AJ:
             n += 1; x = re.sub(NUM, lambda k: val(k[0]), m[1]).replace('×', '*').replace('÷', '/')
             if abs(eval(x) - float(val(m[2].rstrip('.')))) > 1e-9: raise SystemExit('ERRO ajuda: '+a[0]+': '+m[0])
 print('contas conferidas:', n, 'explicações completas:', completas)
-VS, VP = '0021', '0006'
+VS, VP = '0022', '0007'
 agora = datetime.datetime.now(zoneinfo.ZoneInfo('America/Sao_Paulo'))
 def bloco(d, h, v, xs): return [(d, h, v, t, x) for t, x in xs]
 LOG = bloco(agora.strftime('%d/%m/%Y'), agora.strftime('%H:%M'), VS+'-'+VP, [
+    ('Pedido', 'Pedido: 1ª à 4ª série, aprofundar lições, tirar dúvidas'),
+    ('Criado', 'Criadas 80 lições da 1ª à 4ª série'),
+    ('Criado', 'Parte aprofundada e desafio em 255 lições'),
+    ('Site', 'Tirar dúvida responde na hora, pesquisando na internet'),
+    ('Site', 'Teste inicial indica também as primeiras séries'),
+    ('Planilha', 'Dúvida de estudo não vai mais por e-mail')])
+LOG += bloco('24/12/2026', '17:25', '0021-0006', [
     ('Pedido', 'Pedido: usar o domínio estudalegal.com.br'),
     ('Site', 'Site publicado em estudalegal.com.br, com cadeado')])
 LOG += bloco('24/12/2026', '01:15', '0020-0006', [
@@ -117,7 +141,10 @@ MAN = [
     ('CONTATO', 'Mensagens do site, a mais nova no topo. Você recebe um e-mail a cada uma.'),
     ('AVISOS', 'Com SIM na coluna Mostrar, o aviso aparece no site em até 5 minutos.'),
     ('Ler e escrever', 'Curso de alfabetização do Nobusão, com 140 lições em sete níveis, figuras e voz.'),
-    ('Preciso de ajuda', 'O aluno digita a palavra e vê explicação, desenho e passos. Palavra nova chega pelo CONTATO.'),
+    ('Primeiras séries', 'São 80 lições da 1ª à 4ª. Não contam para a indicação da prova.'),
+    ('Tirar dúvida', 'O aluno pergunta e vê a resposta na hora, pesquisada na internet, sem e-mail.'),
+    ('Preciso de ajuda', 'A mesma busca, dentro de cada pergunta, com desenho e passos quando houver.'),
+    ('Quero me aprofundar', 'Botão em cada lição da 5ª em diante. Abre mais conteúdo e um desafio.'),
     ('Teste inicial', 'Quatro perguntas por etapa. Indica a série para começar, sem valer nota.'),
     ('Conta armada', 'Mostra a conta um passo por vez. A pessoa pode escolher os números.'),
     ('Ícone no celular', 'Ensina a colocar o site na tela inicial, como um aplicativo.'),
@@ -144,7 +171,7 @@ for w in (400, 700):
     b = base64.b64encode(open(glob.glob(f'/home/claude/node_modules/@fontsource/atkinson-hyperlegible/files/*-latin-{w}-normal.woff2')[0], 'rb').read()).decode()
     fonte += f'@font-face{{font-family:"Atkinson Hyperlegible";font-weight:{w};font-display:swap;src:url(data:font/woff2;base64,{b}) format("woff2")}}\n'
 h = open(B+'modelo.html', encoding='utf8').read()
-for a, b in [('/*AJUDA*/', 'var AJUDA='+json.dumps(AJ, ensure_ascii=False, separators=(',', ':'))+';'), ('/*FONTE*/', fonte), ('/*LICOES*/', js), ('/*VS3*/', VS[-3:]), ('/*VP3*/', VP[-3:])]: h = h.replace(a, b)
+for a, b in [('/*FUNDO*/', 'var FUNDO='+json.dumps({str(l['s'])+l['m']+l['t']: l['fu'] for l in L if 'fu' in l}, ensure_ascii=False, separators=(',', ':'))+';'), ('/*AJUDA*/', 'var AJUDA='+json.dumps(AJ, ensure_ascii=False, separators=(',', ':'))+';'), ('/*FONTE*/', fonte), ('/*LICOES*/', js), ('/*VS3*/', VS[-3:]), ('/*VP3*/', VP[-3:])]: h = h.replace(a, b)
 open(B+'index.html', 'w', encoding='utf8').write(h)
 open(B+'demonstracao.html', 'w', encoding='utf8').write(h.replace('var DEMO=false', 'var DEMO=true'))
 g = open(B+'Codigo.modelo.gs', encoding='utf8').read()
