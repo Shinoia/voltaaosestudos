@@ -101,7 +101,7 @@ html[data-ler] .lendo{outline:4px solid var(--foco);outline-offset:4px}
 <a class="pular" href="#tela">Pular para o conteúdo</a>
 <header><div class="w"><b><img src="logo.svg" alt="" width="40" height="40">Estuda Legal</b><div><button id="bacess" type="button">Acessibilidade</button><button id="bconta" type="button">Entrar</button></div></div></header>
 <main class="w" id="tela" tabindex="-1" style="outline:0"></main>
-<footer><div class="w"><span id="salvo" role="status"></span><br>Si v024 - Pla v<span id="vp">008</span><br><button id="sobre" type="button">Sobre o curso</button><button id="cont" type="button">Contato</button><button id="priv" type="button">Privacidade</button> <a class="hub" href="https://estudaevai.com.br/">Mais sites</a></div></footer>
+<footer><div class="w"><span id="salvo" role="status"></span><br>Si v025 - Pla v<span id="vp">008</span><br><button id="sobre" type="button">Sobre o curso</button><button id="cont" type="button">Contato</button><button id="priv" type="button">Privacidade</button> <a class="hub" href="https://estudaevai.com.br/">Mais sites</a></div></footer>
 <script>
 // Cada pergunta: [pergunta, resposta certa, errada, errada, explicação]. O site embaralha as respostas.
 var LICOES = [
@@ -1710,9 +1710,11 @@ window.onpopstate=function(){pilha.pop();var f=pilha.pop();if(f){voltando=true;f
 function lista(s,m){var r=[],i;for(i=0;i<LICOES.length;i++)if((!s||LICOES[i].s==s)&&(!m||LICOES[i].m==m))r.push(LICOES[i]);return r}
 function quantas(a){var n=0,i;for(i=0;i<a.length;i++)if(D.feitas[id(a[i])])n++;return n}
 function ordem(){var r=[],s,i,j,a;for(s=1;s<=11;s++)for(i=0;i<20;i++)for(j=0;j<NIV[nv(s)].length;j++){a=lista(s,NIV[nv(s)][j]);if(a[i])r.push(a[i])}return r}
-function proxima(){var o=ordem(),i;for(i=0;i<o.length;i++)if(o[i].s>=(D.inicio||5)&&!D.feitas[id(o[i])])return o[i];for(i=0;i<o.length;i++)if(o[i].s>4&&!D.feitas[id(o[i])])return o[i];return null}
+/* sem teste nem escolha: conta nova começa na 1ª; quem já fez lição da 5ª em diante segue de lá */
+function primeira(){if(D.inicio)return D.inicio;for(var i=0;i<LICOES.length;i++)if(LICOES[i].s>4&&D.feitas[id(LICOES[i])])return 5;return 1}
+function proxima(){var o=ordem(),i,k=primeira();for(i=0;i<o.length;i++)if(o[i].s>=k&&!D.feitas[id(o[i])])return o[i];for(i=0;i<o.length;i++)if(o[i].s>4&&!D.feitas[id(o[i])])return o[i];return null}
 /* quem está revendo as primeiras séries continua nelas */
-function seguinte(l){if(l.s<(D.inicio||5)){var o=ordem(),i;for(i=0;i<o.length;i++)if(o[i].s>=l.s&&o[i].s<5&&!D.feitas[id(o[i])])return o[i]}return proxima()}
+function seguinte(l){if(l.s<primeira()){var o=ordem(),i;for(i=0;i<o.length;i++)if(o[i].s>=l.s&&o[i].s<5&&!D.feitas[id(o[i])])return o[i]}return proxima()}
 function barra(txt,a,b,pai){el("p",txt,"",pai);var x=el("div","","bar",pai);x.setAttribute("aria-hidden","true");el("i","","",x).style.width=Math.min(100,100*a/b)+"%"}
 function linha(r,v,pai){var d=el("div","","",pai);el("span",r+": ","",d);el("b",v,"",d)}
 function topo(){$("bconta").firstChild.nodeValue=conta?"Minha conta":"Entrar"}
