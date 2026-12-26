@@ -40,10 +40,13 @@ for a in AJ:
             n += 1; x = re.sub(NUM, lambda k: val(k[0]), m[1]).replace('×', '*').replace('÷', '/')
             if abs(eval(x) - float(val(m[2].rstrip('.')))) > 1e-9: raise SystemExit('ERRO ajuda: '+a[0]+': '+m[0])
 print('contas conferidas:', n, 'explicações completas:', completas)
-VS, VP = '0029', '0010'
+VS, VP = '0029', '0011'
 agora = datetime.datetime.now(zoneinfo.ZoneInfo('America/Sao_Paulo'))
 def bloco(d, h, v, xs): return [(d, h, v, t, x) for t, x in xs]
 LOG = bloco(agora.strftime('%d/%m/%Y'), agora.strftime('%H:%M'), VS+'-'+VP, [
+    ('Pedido', 'Pedido: e-mails saindo do domínio estudaevai.com.br'),
+    ('Planilha', 'Senha nova sai de estudalegal@estudaevai.com.br')])
+LOG += bloco('25/12/2026', '23:28', '0029-0010', [
     ('Pedido', 'Pedido: e-mail obrigatório ao criar conta'),
     ('Site', 'Criar conta agora exige e-mail')])
 LOG += bloco('25/12/2026', '23:20', '0028-0010', [
@@ -182,6 +185,7 @@ MAN = [
     ('Simulado', 'Do fundamental ou do médio, com todas as matérias. A correção aparece no final.'),
     ('Redação', 'Ensina em oito passos, ajuda a escrever e dá nota até 1.000.'),
     ('GEMINI_KEY', 'Chave da correção. Fica em Configurações do projeto, Propriedades do script.'),
+    ('RESEND_KEY', 'Chave do envio de e-mail (Resend). Fica em Configurações do projeto, Propriedades do script.'),
     ('REDAÇÕES', 'Guarda só as notas. São três correções por aluno a cada dia.'),
     ('NOMES', 'Nomes livres no Registro.br. Execute de novo para consultar os que faltam.'),
     ('Situação', 'Na KEY, BLOQUEADO impede a entrada. ATIVO libera a conta.'),

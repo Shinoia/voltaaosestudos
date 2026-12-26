@@ -58,6 +58,9 @@ function executar() {
   if (!ss.getSheetByName('AVISOS')) escreve_(aba_(ss, 'AVISOS'), 2, ['SIM', 'Encceja 2027', 'O Inep ainda não divulgou a data da inscrição. Em 2026, ela foi de 4 a 15 de maio. Quando a data sair, avisamos aqui.', 'https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/encceja']);
   CacheService.getScriptCache().remove('avisos');
   MailApp.getRemainingDailyQuota(); // pede a permissão de e-mail, usada no aviso de contato
+  const em = testaEmail_();
+  ss.toast(em, 'Estuda Legal', 10);
+  Logger.log(em);
   SpreadsheetApp.flush();
   nomes_(ss);
 }
@@ -170,7 +173,7 @@ function limiteEsqueci_(nome) {
   const c = CacheService.getScriptCache(), k = 'esq_' + String(nome).toLowerCase().slice(0, 40), g = 'esqg_' + Math.floor(Date.now() / 3600000);
   const n = Number(c.get(k) || 0), m = Number(c.get(g) || 0);
   if (n >= 3) return 'Muitos pedidos para esta conta. Tente de novo em 6 horas.';
-  if (m >= 30 || MailApp.getRemainingDailyQuota() < 5) return 'Muitos pedidos agora. Tente mais tarde.';
+  if (m >= 30 || (!chaveEmail_() && MailApp.getRemainingDailyQuota() < 5)) return 'Muitos pedidos agora. Tente mais tarde.';
   c.put(k, String(n + 1), 21600); c.put(g, String(m + 1), 3700);
   return '';
 }
@@ -183,12 +186,44 @@ function esqueci_(ss, d) {
   const u = acha_(ss, nick);
   if (u && u.perfil === 'USER' && !u.bloqueado && u.email === email) {
     const nova = senhaSorteada_();
-    MailApp.sendEmail(email, 'Estuda Legal: sua senha nova', 'Olá, ' + u.nome + '!\n\nVocê pediu uma senha nova.\n\nUsuário: ' + u.nick + '\nSenha nova: ' + nova +
-      '\n\nEntre em https://estudalegal.com.br com ela. Depois, se quiser, troque em Minha conta.\n\nNão foi você que pediu? Sua conta continua segura: a senha nova só chegou neste e-mail.', { name: 'Estuda Legal' });
+    mandaEmail_(email, 'Estuda Legal: sua senha nova', 'Olá, ' + u.nome + '!\n\nVocê pediu uma senha nova.\n\nUsuário: ' + u.nick + '\nSenha nova: ' + nova +
+      '\n\nEntre em https://estudalegal.com.br com ela. Depois, se quiser, troque em Minha conta.\n\nNão foi você que pediu? Sua conta continua segura: a senha nova só chegou neste e-mail.');
     u.sh.getRange(u.linha, 2).setNumberFormat('@').setValue(fecha_(nova));
     CacheService.getScriptCache().remove('erro_' + u.nick.toLowerCase().slice(0, 40));
   }
   return { ok: true, enviado: true };
+}
+
+// ================= ENVIO DE E-MAIL =================
+/* Os e-mails para visitantes saem de estudalegal@estudaevai.com.br, pelo Resend.
+   A chave fica em Configurações do projeto > Propriedades do script, com o nome RESEND_KEY. Nunca escreva a chave aqui no código.
+   Sem a chave, o envio continua saindo pela conta Google dona da planilha. */
+function chaveEmail_() { return String(PropertiesService.getScriptProperties().getProperty('RESEND_KEY') || '').trim(); }
+function mandaEmail_(para, assunto, corpo) {
+  const chave = chaveEmail_();
+  if (!chave) {
+    if (MailApp.getRemainingDailyQuota() < 1) throw new Error('Limite diário de e-mails atingido. Tente amanhã.');
+    MailApp.sendEmail(para, assunto, corpo, { name: 'Estuda Legal' });
+    return;
+  }
+  const r = UrlFetchApp.fetch('https://api.resend.com/emails', { method: 'post', contentType: 'application/json', headers: { Authorization: 'Bearer ' + chave }, muteHttpExceptions: true,
+    payload: JSON.stringify({ from: 'Estuda Legal <estudalegal@estudaevai.com.br>', to: [String(para)], reply_to: 'contato@estudaevai.com.br', subject: assunto, text: corpo }) });
+  const c = r.getResponseCode();
+  if (c >= 200 && c < 300) return;
+  console.error('Resend ' + c + ': ' + r.getContentText().slice(0, 300)); // aparece em Execuções
+  throw new Error(c === 429 ? 'Limite de e-mails atingido. Tente mais tarde.' : 'Não foi possível enviar o e-mail agora. Tente mais tarde.');
+}
+/** No Executar: manda um e-mail de teste para o dono da planilha, só uma vez para cada chave. */
+function testaEmail_() {
+  const p = PropertiesService.getScriptProperties(), chave = chaveEmail_();
+  if (!chave) return 'E-mail: falta a propriedade RESEND_KEY.';
+  if (p.getProperty('RESEND_TESTE') === chave.slice(-4)) return 'E-mail: OK.';
+  try {
+    const eu = Session.getEffectiveUser().getEmail();
+    mandaEmail_(eu, 'Estuda Legal: teste de e-mail', 'Funcionou! Os e-mails do Estuda Legal agora saem de estudalegal@estudaevai.com.br.');
+    p.setProperty('RESEND_TESTE', chave.slice(-4));
+    return 'E-mail: teste enviado para ' + eu + '.';
+  } catch (e) { return 'E-mail: ERRO. ' + e.message + ' Confira a RESEND_KEY.'; }
 }
 
 function apagar_(ss, d) {
