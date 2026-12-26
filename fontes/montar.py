@@ -40,10 +40,13 @@ for a in AJ:
             n += 1; x = re.sub(NUM, lambda k: val(k[0]), m[1]).replace('×', '*').replace('÷', '/')
             if abs(eval(x) - float(val(m[2].rstrip('.')))) > 1e-9: raise SystemExit('ERRO ajuda: '+a[0]+': '+m[0])
 print('contas conferidas:', n, 'explicações completas:', completas)
-VS, VP = '0029', '0011'
+VS, VP = '0029', '0012'
 agora = datetime.datetime.now(zoneinfo.ZoneInfo('America/Sao_Paulo'))
 def bloco(d, h, v, xs): return [(d, h, v, t, x) for t, x in xs]
 LOG = bloco(agora.strftime('%d/%m/%Y'), agora.strftime('%H:%M'), VS+'-'+VP, [
+    ('Pedido', 'Pedido: avisos de contato saindo do e-mail do site'),
+    ('Planilha', 'Mensagens do site chegam em contato@estudaevai.com.br')])
+LOG += bloco('25/12/2026', '23:55', '0029-0011', [
     ('Pedido', 'Pedido: e-mails saindo do domínio estudaevai.com.br'),
     ('Planilha', 'Senha nova sai de estudalegal@estudaevai.com.br')])
 LOG += bloco('25/12/2026', '23:28', '0029-0010', [
@@ -167,7 +170,7 @@ MAN = [
     ('Aproveitamento', 'Porcentagem de acertos nas últimas 40 respostas de cada matéria.'),
     ('Indicação da prova', 'Aparece com 90% de acertos e quase todas as lições feitas.'),
     ('Exercícios extras', 'Aparecem quando a matéria fica abaixo de 60% de acertos.'),
-    ('CONTATO', 'Mensagens do site, a mais nova no topo. Você recebe um e-mail a cada uma.'),
+    ('CONTATO', 'Mensagens do site, a mais nova no topo. O aviso chega em contato@estudaevai.com.br.'),
     ('AVISOS', 'Com SIM na coluna Mostrar, o aviso aparece no site em até 5 minutos.'),
     ('Ler e escrever', 'Curso de alfabetização do Nobusão, com 140 lições em sete níveis, figuras e voz.'),
     ('Primeiras séries', 'São 188 lições da 1ª à 4ª. Não contam para a indicação da prova.'),
