@@ -40,10 +40,13 @@ for a in AJ:
             n += 1; x = re.sub(NUM, lambda k: val(k[0]), m[1]).replace('×', '*').replace('÷', '/')
             if abs(eval(x) - float(val(m[2].rstrip('.')))) > 1e-9: raise SystemExit('ERRO ajuda: '+a[0]+': '+m[0])
 print('contas conferidas:', n, 'explicações completas:', completas)
-VS, VP = '0028', '0010'
+VS, VP = '0029', '0010'
 agora = datetime.datetime.now(zoneinfo.ZoneInfo('America/Sao_Paulo'))
 def bloco(d, h, v, xs): return [(d, h, v, t, x) for t, x in xs]
 LOG = bloco(agora.strftime('%d/%m/%Y'), agora.strftime('%H:%M'), VS+'-'+VP, [
+    ('Pedido', 'Pedido: e-mail obrigatório ao criar conta'),
+    ('Site', 'Criar conta agora exige e-mail')])
+LOG += bloco('25/12/2026', '23:20', '0028-0010', [
     ('Site', 'Aviso sobre senha retirado da Privacidade')])
 LOG += bloco('25/12/2026', '23:04', '0027-0010', [
     ('Pedido', 'Pedido: senhas embaralhadas e Esqueci a senha'),
@@ -151,7 +154,7 @@ LOG += bloco('22/12/2026', '17:01', '0001-0001', [
     ('Criado', 'Criadas 84 lições em seis matérias'),
     ('Planilha', 'Planilha criada com abas LOG e MANUAL')])
 MAN = [
-    ('Criar conta', 'Pede nome, usuário, celular, cidade e senha. Toda conta nova entra como USER.'),
+    ('Criar conta', 'Pede nome, usuário, celular, cidade, e-mail e senha. Conta nova entra como USER.'),
     ('Trocar a senha', 'Em Minha conta, a pessoa informa a senha atual e a nova.'),
     ('Senha esquecida', 'A pessoa recebe uma nova por e-mail. Sem e-mail, digite outra na KEY e avise.'),
     ('Senha embaralhada', 'Fica entre ## e ninguém lê. A digitada na KEY se embaralha no próximo login.'),

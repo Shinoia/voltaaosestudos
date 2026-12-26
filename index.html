@@ -101,7 +101,7 @@ html[data-ler] .lendo{outline:4px solid var(--foco);outline-offset:4px}
 <a class="pular" href="#tela">Pular para o conteúdo</a>
 <header><div class="w"><b><img src="logo.svg" alt="" width="40" height="40">Estuda Legal</b><div><button id="bacess" type="button">Acessibilidade</button><button id="bconta" type="button">Entrar</button></div></div></header>
 <main class="w" id="tela" tabindex="-1" style="outline:0"></main>
-<footer><div class="w"><span id="salvo" role="status"></span><br>Si v028 - Pla v<span id="vp">010</span><br><button id="sobre" type="button">Sobre o curso</button><button id="cont" type="button">Contato</button><button id="priv" type="button">Privacidade</button> <a class="hub" href="https://estudaevai.com.br/">Mais sites</a></div></footer>
+<footer><div class="w"><span id="salvo" role="status"></span><br>Si v029 - Pla v<span id="vp">010</span><br><button id="sobre" type="button">Sobre o curso</button><button id="cont" type="button">Contato</button><button id="priv" type="button">Privacidade</button> <a class="hub" href="https://estudaevai.com.br/">Mais sites</a></div></footer>
 <script>
 // Cada pergunta: [pergunta, resposta certa, errada, errada, explicação]. O site embaralha as respostas.
 var LICOES = [
@@ -2176,7 +2176,7 @@ function apresenta(){
   f=el("section","","folha",g);el("h3","Redação com nota","",f);el("p","Oito passos com exemplos, ajuda para montar o texto e correção com nota até 1.000.","",f);
   f=el("section","","folha",g);el("h3","Treino para a prova","",f);el("p","Contas novas toda vez, simulados e "+VEST.length+" questões reais do ENEM e da FUVEST, com a solução explicada.","",f);
   el("h2","Como funciona");
-  var p=["Crie sua conta. Só pede nome, usuário, celular, cidade e senha.","Faça lições curtas: uma explicação simples, um exemplo e quatro perguntas, corrigidas na hora.","Ficou com dúvida? Pergunte ali mesmo e veja a resposta na hora. Errou? O site explica e guarda a pergunta para revisar.","Quando você chega a 90% de acertos, ele indica a hora de tentar a prova oficial."];
+  var p=["Crie sua conta. Só pede nome, usuário, celular, cidade, e-mail e senha.","Faça lições curtas: uma explicação simples, um exemplo e quatro perguntas, corrigidas na hora.","Ficou com dúvida? Pergunte ali mesmo e veja a resposta na hora. Errou? O site explica e guarda a pergunta para revisar.","Quando você chega a 90% de acertos, ele indica a hora de tentar a prova oficial."];
   f=el("ol","","folha passos");for(i=0;i<4;i++)el("li",p[i],"",f);
   el("p","A letra pode ficar maior, o site lê as lições em voz alta e tem tradução em Libras. Toque em Acessibilidade, no alto da página.");
   el("h2","E o diploma?");el("p","Este site ajuda a estudar, mas não dá diploma. O certificado é gratuito e vem de dois caminhos:");
@@ -2215,12 +2215,12 @@ function esqueci(){
 function criar(){
   limpa("Criar conta",criar);bt("Voltar","",entrar);el("h1","Criar conta");el("p","É de graça.");
   var nm=campo("Seu nome","nome","text","name"),n=campo("Usuário","nick","text","username","Um nome curto para entrar. Use letras e números, sem espaço."),
-    c=campo("Celular com DDD","cel","tel","tel-national"),ci=campo("Sua cidade","cidade","text","address-level2","Exemplo: Guarulhos - SP."),em=campo("E-mail (se você tiver)","email","email","email","Se você esquecer a senha, mandamos uma nova para ele."),s=campo("Senha","senha","password","new-password","Pelo menos 8 letras ou números. Crie uma senha só para este site. Não use a do banco nem a do e-mail."),z=campo("Repita a senha","senha2","password","new-password");
+    c=campo("Celular com DDD","cel","tel","tel-national"),ci=campo("Sua cidade","cidade","text","address-level2","Exemplo: Guarulhos - SP."),em=campo("Seu e-mail","email","email","email","Se você esquecer a senha, mandamos uma nova para ele."),s=campo("Senha","senha","password","new-password","Pelo menos 8 letras ou números. Crie uma senha só para este site. Não use a do banco nem a do e-mail."),z=campo("Repita a senha","senha2","password","new-password");
   c.onblur=function(){var d=c.value.replace(/\D/g,"");if(d.length===11)c.value="("+d.slice(0,2)+")"+d.slice(2,5)+"."+d.slice(5,8)+"."+d.slice(8)};
   mostra([s,z]);var a=caixa("Li e aceito a página de Privacidade.");bt("Ler a Privacidade","",privacidade);el("br");
   acao("Criar conta",function(){
     if(nm.value.replace(/\s/g,"").length<2)return"Escreva seu nome.";if(!/^[A-Za-z0-9_]{3,20}$/.test(n.value))return"Usuário: de 3 a 20 letras ou números, sem espaço nem acento.";
-    if(!/^\d{10,11}$/.test(c.value.replace(/\D/g,"")))return"Confira o celular: DDD e número.";if(ci.value.trim().length<2)return"Escreva sua cidade.";if(em.value.trim()&&!/@.+\./.test(em.value))return"Confira o e-mail. Exemplo: maria@gmail.com";if(s.value.length<8)return"A senha precisa de pelo menos 8 letras ou números.";
+    if(!/^\d{10,11}$/.test(c.value.replace(/\D/g,"")))return"Confira o celular: DDD e número.";if(ci.value.trim().length<2)return"Escreva sua cidade.";if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(em.value.trim()))return"Escreva seu e-mail. Exemplo: maria@gmail.com";if(s.value.length<8)return"A senha precisa de pelo menos 8 letras ou números.";
     if(s.value.toLowerCase()!==z.value.toLowerCase())return"As duas senhas estão diferentes.";if(!a.checked)return"Falta marcar que aceita a Privacidade.";
     return{p:{acao:"criar",nome:nm.value,nick:n.value,celular:c.value,cidade:ci.value.trim(),email:em.value.trim(),senha:s.value,aceite:true},f:dentro}})}
 function minha(){
@@ -2253,7 +2253,7 @@ function aluno(l){
 function tabela(c,ls){var t=el("table","","",el("div","","rol")),r=el("tr","","",el("thead","","",t)),b=el("tbody","","",t),i,j;for(j=0;j<c.length;j++)el("th",c[j],"",r).scope="col";for(i=0;i<ls.length;i++){r=el("tr","","",b);for(j=0;j<c.length;j++)el("td",String(ls[i][j]),"",r)}}
 function privacidade(){
   limpa("Privacidade",privacidade);bt("Voltar","",function(){history.back()});el("h1","Privacidade");
-  var t=["Guardamos só o necessário: nome, usuário, celular, cidade, e-mail (se você informar) e o seu progresso nas lições.","O celular serve para ajudar quem esqueceu a senha. Não vendemos nem repassamos seus dados.","Os dados ficam em uma planilha do Google. Só você e quem administra o site veem seu progresso.","O rascunho da redação fica no seu aparelho. Quando você pede a nota, o texto vai para a inteligência artificial do Google, que corrige. O Google pode usar esse texto para melhorar os serviços dele. Por isso, não escreva dados pessoais na redação. Na planilha fica só a nota.","Sua dúvida de estudo é pesquisada em sites de educação, órgãos oficiais e universidades, pelo buscador Tavily, e respondida pela inteligência artificial do Google. Ela não vai por e-mail e não fica na planilha. Não escreva dados pessoais nela. A resposta pode ter erro: confira a fonte ou pergunte a um professor.","As mensagens de contato ficam na planilha e chegam por e-mail a quem administra o site.","Você pode apagar sua conta quando quiser, em Minha conta.","Se ligar a tradução em Libras, o site carrega o VLibras, do Governo Federal."];
+  var t=["Guardamos só o necessário: nome, usuário, celular, cidade, e-mail e o seu progresso nas lições.","O celular serve para ajudar quem esqueceu a senha. Não vendemos nem repassamos seus dados.","Os dados ficam em uma planilha do Google. Só você e quem administra o site veem seu progresso.","O rascunho da redação fica no seu aparelho. Quando você pede a nota, o texto vai para a inteligência artificial do Google, que corrige. O Google pode usar esse texto para melhorar os serviços dele. Por isso, não escreva dados pessoais na redação. Na planilha fica só a nota.","Sua dúvida de estudo é pesquisada em sites de educação, órgãos oficiais e universidades, pelo buscador Tavily, e respondida pela inteligência artificial do Google. Ela não vai por e-mail e não fica na planilha. Não escreva dados pessoais nela. A resposta pode ter erro: confira a fonte ou pergunte a um professor.","As mensagens de contato ficam na planilha e chegam por e-mail a quem administra o site.","Você pode apagar sua conta quando quiser, em Minha conta.","Se ligar a tradução em Libras, o site carrega o VLibras, do Governo Federal."];
   for(var i=0;i<t.length;i++)el("p",t[i])}
 
 /* ---- acessibilidade ---- */
