@@ -323,7 +323,7 @@ function desenho(d,pai){var s=el("span","","ico",pai);s.setAttribute("aria-hidde
 function quadro(t,sub,f,d,pai){var b=bt("","l",f,pai);desenho(d,b);el("span",t,"",b);el("small",sub,"",b)}
 function menu(t,sub,f,pai){var b=bt(t,"l",f,pai);el("small",sub,"",b);return b}
 var pilha=[],voltando=false;
-var LIVRE={"Contato":1,"Ícone no celular":1,"Apresentação":1,"Entrar":1,"Esqueci a senha":1,"Criar conta":1,"Privacidade":1,"Acessibilidade":1};
+var LIVRE={"Contato":1,"Ícone no celular":1,"Apresentação":1,"Experimentar":1,"Entrar":1,"Esqueci a senha":1,"Criar conta":1,"Privacidade":1,"Acessibilidade":1};
 function limpa(titulo,refaz){
   if(!conta&&!DEMO&&!LIVRE[titulo]){titulo="Entrar";setTimeout(entrar,0)}
   if(voz)voz.cancel();tela.innerHTML="";window.scrollTo(0,0);
@@ -429,8 +429,8 @@ function pergunta(q,i,vale,pronto){
     var c=t===q.c;for(var k=0;k<bs.length;k++){bs[k].disabled=true;if(bs[k].firstChild.nodeValue===q.c)bs[k].className="l ok"}
     if(!c)this.className="l no";
     el("b",c?"Certo! ":ANIMO[i%3]+"A resposta é: "+q.c+". ","",r);el("span",q.e,"",r);
-    marca(q,c,vale);pronto(c)},d);bs.push(b)}
-  for(var k=0;k<q.o.length;k++)op(q.o[k]);d.appendChild(r);ajuda(d,q.m||q.h,q.p+" . "+q.o.join(" . "),q.e);return d
+    if(!q.livre)marca(q,c,vale);pronto(c)},d);bs.push(b)}
+  for(var k=0;k<q.o.length;k++)op(q.o[k]);d.appendChild(r);if(!q.livre)ajuda(d,q.m||q.h,q.p+" . "+q.o.join(" . "),q.e);return d
 }
 function extras(l){var t=[],i,q=perguntas(l);if(TREINO[l.t])for(i=0;i<6;i++)t.push(doTreino(l.t));else for(i=0;i<q.length;i++)t.push(certoErrado(q[i]));return t}
 function fim(l,c){
@@ -784,10 +784,23 @@ var MOTIVOS=[
 ["Portas abertas","Com o certificado, dá para fazer curso técnico, concurso ou faculdade. O ENEM também não tem idade máxima."],
 ["Um sonho que ficou para trás","Muita gente parou para trabalhar ou cuidar da família. Concluir agora é por você."]];
 function link(t,u,pai){var a=el("a",t,"",pai);a.href=u;a.target="_blank";a.rel="noopener";return a}
+/* ---- experimentar sem conta: 5 perguntas que não estão nas lições; nada fica guardado ---- */
+var PROVA5=[
+["Básica","Qual palavra está escrita do jeito certo?","Cabeça","Cabessa","Cabesa","Entre vogais, o som de S forte pode ser escrito com Ç: cabeça."],
+["Básica","Uma feirante vendeu 3 dúzias de ovos. Quantos ovos ela vendeu?","36","30","33","Uma dúzia são 12. 12 + 12 + 12 = 36."],
+["Média","Um casaco de R$ 80 está com 25% de desconto. Quanto você paga?","R$ 60","R$ 55","R$ 20","25% é a quarta parte. 80 ÷ 4 = 20 de desconto. 80 - 20 = 60."],
+["Avançada","Um ônibus anda 150 km em 2 horas e meia. Qual é a velocidade média dele?","60 km/h","75 km/h","50 km/h","Velocidade é distância dividida pelo tempo. 150 ÷ 2,5 = 60."],
+["Avançada","Por que antibiótico não cura gripe?","Porque a gripe vem de um vírus","Porque a gripe vem de um fungo","Porque a gripe é uma alergia","Antibiótico age contra bactérias, e a gripe é causada por um vírus. A vacina ajuda a evitar."]];
+function experimenta(){
+  limpa("Experimentar",experimenta);bt("Voltar","",apresenta);el("h1","Experimente sem conta");el("p","São 5 perguntas: 2 básicas, 1 média e 2 avançadas. A resposta aparece na hora. Errar faz parte.");
+  var qs=[],i,q;for(i=0;i<5;i++){q=PROVA5[i];qs.push({livre:1,p:"("+q[0]+") "+q[1],o:mistura([q[2],q[3],q[4]]),c:q[2],e:q[5]})}
+  rodada(qs,false,function(c){el("h2","Você acertou "+c+" de 5");el("p","Com a conta, você tem "+LICOES.length+" lições, da 1ª série ao fim do ensino médio, e o seu progresso fica guardado. É grátis.");
+    bt("Criar minha conta","p",criar);bt("Tentar de novo","",experimenta)})
+}
 function apresenta(){
   limpa("Apresentação",apresenta);var c=el("section","","capa"),e=el("div","","etq",c),i,f,g;
   el("h1","Termine os estudos no seu tempo","",e);el("p","Curso gratuito para quem parou de estudar e quer voltar. Vai de aprender a ler até o fim do ensino médio.","",e);
-  if(conta||DEMO)bt("Ir para minhas aulas","p",inicio,c);else{bt("Criar minha conta","p",criar,c);bt("Já tenho conta","",entrar,c)}
+  if(conta||DEMO)bt("Ir para minhas aulas","p",inicio,c);else{bt("Criar minha conta","p",criar,c);bt("Experimentar sem conta","",experimenta,c);bt("Já tenho conta","",entrar,c)}
   avisos();
   el("h2","Por que concluir os estudos depois dos 60");g=el("div","","duas");
   for(i=0;i<MOTIVOS.length;i++){f=el("section","","folha",g);el("h3",MOTIVOS[i][0],"",f);el("p",MOTIVOS[i][1],"",f)}

@@ -6,4 +6,4 @@ Curso de ler e escrever (140 lições, vindo do Nobusão), 517 lições, 47 por 
 - `apps-script/Codigo.gs`: login, progresso e correção da redação, para colar no Apps Script da planilha.
 - `fontes/`: partes usadas para montar o site (`montar.py`) e os testes.
 
-Versão 0029-0012.
+Versão 0030-0012.

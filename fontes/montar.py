@@ -40,10 +40,13 @@ for a in AJ:
             n += 1; x = re.sub(NUM, lambda k: val(k[0]), m[1]).replace('×', '*').replace('÷', '/')
             if abs(eval(x) - float(val(m[2].rstrip('.')))) > 1e-9: raise SystemExit('ERRO ajuda: '+a[0]+': '+m[0])
 print('contas conferidas:', n, 'explicações completas:', completas)
-VS, VP = '0029', '0012'
+VS, VP = '0030', '0012'
 agora = datetime.datetime.now(zoneinfo.ZoneInfo('America/Sao_Paulo'))
 def bloco(d, h, v, xs): return [(d, h, v, t, x) for t, x in xs]
 LOG = bloco(agora.strftime('%d/%m/%Y'), agora.strftime('%H:%M'), VS+'-'+VP, [
+    ('Pedido', 'Pedido: experimentar o curso sem conta'),
+    ('Site', 'Cinco perguntas para experimentar sem conta')])
+LOG += bloco('26/12/2026', '00:36', '0029-0012', [
     ('Pedido', 'Pedido: avisos de contato saindo do e-mail do site'),
     ('Planilha', 'Mensagens do site chegam em contato@estudaevai.com.br')])
 LOG += bloco('25/12/2026', '23:55', '0029-0011', [
