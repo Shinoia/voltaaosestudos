@@ -20,7 +20,7 @@ try:
         if f: print('elemento fora do lugar em',t,f)
     w.evaluate('apresenta()'); w.screenshot(path='/home/claude/8.png',full_page=True); w.close(); g.evaluate('licao(LICOES[0])'); g.wait_for_timeout(80); print('tentou abrir aula:',g.locator('h1').inner_text(), g.locator('.q').count())
     g.click('#bconta'); g.click('button:has-text("Criar conta")')
-    g.fill('#nome','Márcia'); g.fill('#nick','marcia'); g.fill('#cel','11987654321'); g.fill('#senha','estudar2027'); g.fill('#senha2','estudar2027'); g.check('text=Li e aceito'); g.locator('button.p',has_text='Criar conta').click()
+    g.fill('#nome','Márcia'); g.fill('#nick','marcia'); g.fill('#cel','11987654321'); g.fill('#cidade','Guarulhos - SP'); g.fill('#senha','estudar2027'); g.fill('#senha2','estudar2027'); g.check('text=Li e aceito'); g.locator('button.p',has_text='Criar conta').click()
     g.wait_for_selector('.capa'); print(g.locator('.etq').inner_text().replace('\n',' | ')); g.screenshot(path='/home/claude/1.png',full_page=True)
     print('conta nova começa em:',g.evaluate('ANO[proxima().s]'),'| com lição da 5ª:',g.evaluate('(function(){var f=D.feitas,l=lista(5,"mat")[0];D.feitas={};D.feitas[id(l)]=1;var r=proxima().s;D.feitas=f;return r})()'))
     g.evaluate('D.inicio=5;guarda();inicio()')

@@ -5,7 +5,7 @@
 const VERSAO_PLANILHA = '/*VP*/';
 const LINHA_USUARIOS = 21; // contas criadas no site entram daqui para baixo
 const CAB = {
-  KEY: ['Usuário', 'Senha', 'Perfil', 'Nome', 'Celular', 'Criado em', 'Último acesso', 'Situação'],
+  KEY: ['Usuário', 'Senha', 'Perfil', 'Nome', 'Celular', 'Criado em', 'Último acesso', 'Situação', 'Cidade'],
   PROGRESSO: ['Usuário', 'Nome', 'Lições', 'Exercícios', 'Fundamental %', 'Médio %', 'Reforçar', 'Último acesso', 'Dados (não mexer)'],
   REDAÇÕES: ['Data', 'Usuário', 'Nome', 'Tema', 'Nota', 'Escrita', 'Tema e texto', 'Argumentos', 'Ligação', 'Solução'],
   CONTATO: ['Data', 'Nome', 'Responder para', 'Assunto', 'Mensagem', 'Usuário', 'Situação'],
@@ -32,6 +32,7 @@ function executar() {
   if (!props_().getProperty('SEGREDO')) props_().setProperty('SEGREDO', Utilities.getUuid() + Utilities.getUuid());
 
   const key = aba_(ss, 'KEY');
+  cidade_(key);
   if (key.getMaxRows() < LINHA_USUARIOS) key.insertRowsAfter(key.getMaxRows(), LINHA_USUARIOS - key.getMaxRows());
   [['TÉCNICA', 'SUPREME'], ['shino', 'ADMIN']].forEach(function (a, i) {
     if (!acha_(ss, a[0])) escreve_(key, 2 + i, [a[0], '', a[1], a[0], '', agora_(), '', 'ATIVO']); // a senha você digita na planilha
@@ -105,18 +106,20 @@ function agora_() { return Utilities.formatDate(new Date(), 'America/Sao_Paulo',
 
 // ---------- contas ----------
 function criar_(ss, d) {
-  const nick = String(d.nick || '').trim(), nome = limpa_(d.nome, 60), cel = String(d.celular || '').replace(/\D/g, ''), senha = String(d.senha || '');
+  const nick = String(d.nick || '').trim(), nome = limpa_(d.nome, 60), cidade = limpa_(d.cidade, 60), cel = String(d.celular || '').replace(/\D/g, ''), senha = String(d.senha || '');
   if (!/^[A-Za-z0-9_]{3,20}$/.test(nick)) return erro_('Usuário: de 3 a 20 letras ou números, sem espaço nem acento.');
   if (nome.length < 2) return erro_('Escreva seu nome.');
   if (!/^\d{10,11}$/.test(cel)) return erro_('Confira o celular: DDD e número.');
+  if (cidade.length < 2) return erro_('Escreva sua cidade.');
   if (/^\s*[=+@-]/.test(senha)) return erro_('A senha não pode começar com =, +, - ou @.');
   if (senha.length < 8 || senha.length > 60) return erro_('A senha precisa de pelo menos 8 letras ou números.');
   if (d.aceite !== true) return erro_('É preciso aceitar a Privacidade.');
   if (/^tecnica$/i.test(nick) || acha_(ss, nick)) return erro_('Esse usuário já existe. Escolha outro.');
   const sh = ss.getSheetByName('KEY');
   const c = cel.length === 11 ? '(' + cel.slice(0, 2) + ')' + cel.slice(2, 5) + '.' + cel.slice(5, 8) + '.' + cel.slice(8) : '(' + cel.slice(0, 2) + ')' + cel.slice(2);
+  cidade_(sh);
   sh.insertRowBefore(LINHA_USUARIOS);
-  escreve_(sh, LINHA_USUARIOS, [nick, senha.trim(), 'USER', nome, c, agora_(), agora_(), 'ATIVO']); // o perfil é sempre USER
+  escreve_(sh, LINHA_USUARIOS, [nick, senha.trim(), 'USER', nome, c, agora_(), agora_(), 'ATIVO', cidade]); // o perfil é sempre USER
   return dentro_(ss, acha_(ss, nick));
 }
 
@@ -175,10 +178,11 @@ function alunos_(ss, d) {
   if (u.perfil !== 'ADMIN' && u.perfil !== 'SUPREME') return erro_('Só para administradores.');
   const prog = {};
   linhas_(ss.getSheetByName('PROGRESSO'), 9).forEach(function (l) { prog[String(l[0]).toLowerCase()] = l; });
-  const lista = linhas_(ss.getSheetByName('KEY'), 8).filter(function (l) { return l[0] && l[2] === 'USER'; }).map(function (l) {
+  cidade_(ss.getSheetByName('KEY'));
+  const lista = linhas_(ss.getSheetByName('KEY'), 9).filter(function (l) { return l[0] && l[2] === 'USER'; }).map(function (l) {
     const p = prog[String(l[0]).toLowerCase()] || [];
     const pc = function (v) { return v === '' || v === undefined ? 'ainda sem dados' : v + '%'; };
-    return [l[3], l[0], p[2] || 0, p[3] || 0, pc(p[4]), pc(p[5]), p[6] || '', String(p[7] || l[6]), String(l[7] || 'ATIVO'), String(l[4])];
+    return [l[3], l[0], p[2] || 0, p[3] || 0, pc(p[4]), pc(p[5]), p[6] || '', String(p[7] || l[6]), String(l[7] || 'ATIVO'), String(l[4]), String(l[8] || '')];
   });
   return { ok: true, lista: lista };
 }
@@ -196,6 +200,7 @@ function gerir_(ss, d) {
     const nome = limpa_(d.nome, 60), cel = String(d.celular || '').replace(/[^0-9(). ]/g, '').slice(0, 20);
     if (nome.length < 2) return erro_('Escreva o nome.');
     poe(4, nome); poe(5, cel);
+    if (d.cidade !== undefined) { cidade_(a.sh); poe(9, limpa_(d.cidade, 60)); }
   } else if (d.op === 'senha') {
     const nova = String(d.nova || '');
     if (/^\s*[=+@-]/.test(nova)) return erro_('A senha não pode começar com =, +, - ou @.');
@@ -424,6 +429,15 @@ function token_(u) { return Utilities.base64Encode(Utilities.computeHmacSha256Si
 function sessao_(ss, d) { const u = acha_(ss, d.nick); return u && !u.bloqueado && u.senha && d.token && token_(u) === d.token ? u : null; }
 
 // ---------- visual das abas ----------
+/** A coluna Cidade (I) entrou na versão 0009. Cria em planilhas antigas. */
+function cidade_(key) {
+  if (key.getMaxColumns() < 9) key.insertColumnAfter(8);
+  if (String(key.getRange(1, 9).getValues()[0][0]) === 'Cidade') return;
+  escreve_(key, 1, CAB.KEY);
+  key.getRange(1, 1, 1, CAB.KEY.length).setFontSize(13).setFontWeight('bold');
+  key.setColumnWidth(9, 170);
+}
+
 function aba_(ss, nome) {
   let sh = ss.getSheetByName(nome);
   if (sh) return sh;

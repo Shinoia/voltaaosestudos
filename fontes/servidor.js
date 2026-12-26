@@ -6,7 +6,7 @@ class R { constructor(s, r, c, n, m) { Object.assign(this, { s, r, c, n, m }); }
   setValue(v) { return this.setValues([[v]]); } }
 ['setNumberFormat', 'setFontSize', 'setFontWeight', 'setHorizontalAlignment', 'setVerticalAlignment', 'setBorder', 'setWrapStrategy'].forEach(k => R.prototype[k] = function () { return this; });
 class S { constructor() { this.d = []; this.max = 1000; }
-  getRange(r, c, n = 1, m = 1) { return new R(this, r, c, n, m); } getMaxRows() { return this.max; } setFrozenRows() {} setColumnWidth() {}
+  getRange(r, c, n = 1, m = 1) { return new R(this, r, c, n, m); } getMaxRows() { return this.max; } setFrozenRows() {} setColumnWidth() {} getMaxColumns() { return 26; } insertColumnAfter() {}
   getLastRow() { let n = this.d.length; while (n && !(this.d[n - 1] || []).some(x => x !== '' && x !== undefined)) n--; return n; }
   insertRowBefore(l) { while (this.d.length < l - 1) this.d.push([]); this.d.splice(l - 1, 0, []); } insertRowsAfter() {} deleteColumns(c, n) { this.d.forEach(l => l.splice(c - 1, n)); } deleteRow(l) { this.d.splice(l - 1, 1); } }
 const ultimo = {}, ab = {}, ss = { getUrl: () => 'url', getSheetByName: n => ab[n] || null, insertSheet: n => ab[n] = new S() }, pr = {}, ca = {};

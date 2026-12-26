@@ -40,10 +40,14 @@ for a in AJ:
             n += 1; x = re.sub(NUM, lambda k: val(k[0]), m[1]).replace('×', '*').replace('÷', '/')
             if abs(eval(x) - float(val(m[2].rstrip('.')))) > 1e-9: raise SystemExit('ERRO ajuda: '+a[0]+': '+m[0])
 print('contas conferidas:', n, 'explicações completas:', completas)
-VS, VP = '0025', '0008'
+VS, VP = '0026', '0009'
 agora = datetime.datetime.now(zoneinfo.ZoneInfo('America/Sao_Paulo'))
 def bloco(d, h, v, xs): return [(d, h, v, t, x) for t, x in xs]
 LOG = bloco(agora.strftime('%d/%m/%Y'), agora.strftime('%H:%M'), VS+'-'+VP, [
+    ('Pedido', 'Pedido: cidade obrigatória nos sites de estudo'),
+    ('Site', 'Criar conta agora pede a cidade'),
+    ('Planilha', 'KEY ganhou a coluna Cidade')])
+LOG += bloco('24/12/2026', '22:41', '0025-0008', [
     ('Site', 'Conta nova começa na 1ª série, não na 5ª')])
 LOG += bloco('24/12/2026', '18:50', '0024-0008', [
     ('Pedido', 'Pedido: 47 lições em cada série, como no médio'),
@@ -140,7 +144,7 @@ LOG += bloco('22/12/2026', '17:01', '0001-0001', [
     ('Criado', 'Criadas 84 lições em seis matérias'),
     ('Planilha', 'Planilha criada com abas LOG e MANUAL')])
 MAN = [
-    ('Criar conta', 'Pede nome, usuário, celular e senha. Toda conta nova entra como USER.'),
+    ('Criar conta', 'Pede nome, usuário, celular, cidade e senha. Toda conta nova entra como USER.'),
     ('Trocar a senha', 'Em Minha conta, a pessoa informa a senha atual e a nova.'),
     ('Senha esquecida', 'Veja a senha na KEY ou digite outra e avise a pessoa.'),
     ('KEY', 'Contas do sistema. Administradores no topo e alunos a partir da linha 21.'),
