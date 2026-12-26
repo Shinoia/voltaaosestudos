@@ -2,10 +2,10 @@
  * VOLTA AOS ESTUDOS: login e progresso dos alunos.
  * Em EXECUTAR só aparece a função "executar". doGet e doPost são exigidas pelo Google: não rode.
  */
-const VERSAO_PLANILHA = '0009';
+const VERSAO_PLANILHA = '0010';
 const LINHA_USUARIOS = 21; // contas criadas no site entram daqui para baixo
 const CAB = {
-  KEY: ['Usuário', 'Senha', 'Perfil', 'Nome', 'Celular', 'Criado em', 'Último acesso', 'Situação', 'Cidade'],
+  KEY: ['Usuário', 'Senha', 'Perfil', 'Nome', 'Celular', 'Criado em', 'Último acesso', 'Situação', 'Cidade', 'E-mail'],
   PROGRESSO: ['Usuário', 'Nome', 'Lições', 'Exercícios', 'Fundamental %', 'Médio %', 'Reforçar', 'Último acesso', 'Dados (não mexer)'],
   REDAÇÕES: ['Data', 'Usuário', 'Nome', 'Tema', 'Nota', 'Escrita', 'Tema e texto', 'Argumentos', 'Ligação', 'Solução'],
   CONTATO: ['Data', 'Nome', 'Responder para', 'Assunto', 'Mensagem', 'Usuário', 'Situação'],
@@ -24,19 +24,22 @@ const FONTES = [
   ['usp.br', 'USP'], ['unicamp.br', 'Unicamp'], ['unesp.br', 'Unesp'], ['ufmg.br', 'UFMG'], ['ufrj.br', 'UFRJ'], ['ufrgs.br', 'UFRGS'], ['cienciahoje.org.br', 'Ciência Hoje'], ['scielo.br', 'SciELO'], ['agenciabrasil.ebc.com.br', 'Agência Brasil']];
 const MODELOS_IA = ['gemini-3.8-flash', 'gemini-3.5-flash', 'gemini-3.5-flash-lite', 'gemini-3.1-flash-lite', 'gemini-flash-latest', 'gemini-2.5-flash'];
 const CANDIDATOS = ["voltaaosestudos", "voltaestudar", "bravolta", "aulamansa", "estudocalmo", "volteiestudar", "agoraestudo", "voltafacil", "voltalivre", "voltajacomecou", "voltadepressa", "voltacomigo", "voltamais", "voltacerto", "voltalegal", "voltabom", "voltaideal", "voltaamigo", "voltaclaro", "voltanovo", "voltavivo", "voltatotal", "estudafacil", "estudalivre", "estudajacomecou", "estudadepressa", "estudacomigo", "estudamais", "estudacerto", "estudalegal", "estudabom", "estudaideal", "estudaamigo", "estudaclaro", "estudanovo", "estudavivo", "estudatotal", "aprendefacil", "aprendelivre", "aprendedepressa", "aprendecomigo", "aprendemais", "aprendecerto", "aprendelegal", "aprendebom", "aprendeideal", "aprendeamigo", "aprendeclaro", "aprendenovo", "aprendevivo", "aprendetotal", "aulafacil", "aulalivre", "aulajacomecou", "auladepressa", "aulacomigo", "aulamais", "aulacerto", "aulalegal", "aulabom", "aulaideal", "aulaamigo", "aulaclaro", "aulanovo", "aulavivo", "aulatotal", "licaofacil", "licaolivre", "licaojacomecou", "licaodepressa", "licaocomigo", "licaomais", "licaocerto", "licaolegal", "licaobom", "licaoideal", "licaoamigo", "licaoclaro", "licaonovo", "licaovivo", "licaototal", "cadernofacil", "cadernolivre", "cadernodepressa", "cadernocomigo", "cadernomais", "cadernocerto", "cadernolegal", "cadernobom", "cadernoideal", "cadernoamigo", "cadernoclaro", "cadernonovo", "cadernovivo", "cadernototal", "escolafacil", "escolalivre", "escolajacomecou", "escoladepressa", "escolacomigo", "escolamais", "escolacerto", "escolalegal", "escolabom", "escolaideal", "escolaamigo", "escolaclaro", "escolanovo", "escolavivo", "escolatotal", "saberfacil", "saberlivre", "saberjacomecou", "saberdepressa", "sabercomigo", "sabermais", "sabercerto", "saberlegal", "saberbom", "saberideal", "saberamigo", "saberclaro", "sabernovo", "sabervivo", "sabertotal", "lapisfacil", "lapislivre", "lapisjacomecou", "lapisdepressa", "lapiscomigo", "lapismais", "lapiscerto", "lapislegal", "lapisbom", "lapisideal", "lapisamigo", "lapisclaro", "lapisnovo", "lapisvivo", "lapistotal", "turmafacil", "turmalivre", "turmajacomecou", "turmadepressa", "turmacomigo", "turmamais", "turmacerto", "turmalegal", "turmabom", "turmaideal", "turmaamigo", "turmaclaro", "turmanovo", "turmavivo", "turmatotal", "provafacil", "provalivre", "provajacomecou", "provadepressa", "provacomigo", "provamais", "provacerto", "provalegal", "provabom", "provaideal", "provaamigo", "provaclaro", "provanovo", "provavivo", "provatotal", "diplomafacil", "diplomalivre", "diplomadepressa", "diplomacomigo", "diplomamais", "diplomacerto", "diplomalegal", "diplomabom", "diplomaideal", "diplomaamigo", "diplomaclaro", "diplomanovo", "diplomavivo", "diplomatotal"];
-const LOG_NOVO = [["25/12/2026", "22:45", "0026-0009", "Pedido", "Pedido: cidade obrigatória nos sites de estudo"], ["25/12/2026", "22:45", "0026-0009", "Site", "Criar conta agora pede a cidade"], ["25/12/2026", "22:45", "0026-0009", "Planilha", "KEY ganhou a coluna Cidade"], ["24/12/2026", "22:41", "0025-0008", "Site", "Conta nova começa na 1ª série, não na 5ª"], ["24/12/2026", "18:50", "0024-0008", "Pedido", "Pedido: 47 lições em cada série, como no médio"], ["24/12/2026", "18:50", "0024-0008", "Criado", "Criadas 182 lições da 1ª à 8ª série"], ["24/12/2026", "18:45", "0023-0008", "Pedido", "Pedido: trocar a Wikipédia por fontes mais confiáveis"], ["24/12/2026", "18:45", "0023-0008", "Site", "Wikipédia retirada da resposta das dúvidas"], ["24/12/2026", "18:45", "0023-0008", "Planilha", "Dúvida pesquisada em 29 sites confiáveis"], ["24/12/2026", "18:05", "0022-0007", "Pedido", "Pedido: 1ª à 4ª série, aprofundar lições, tirar dúvidas"], ["24/12/2026", "18:05", "0022-0007", "Criado", "Criadas 80 lições da 1ª à 4ª série"], ["24/12/2026", "18:05", "0022-0007", "Criado", "Parte aprofundada e desafio em 255 lições"], ["24/12/2026", "18:05", "0022-0007", "Site", "Tirar dúvida responde na hora, pesquisando na internet"], ["24/12/2026", "18:05", "0022-0007", "Site", "Teste inicial indica também as primeiras séries"], ["24/12/2026", "18:05", "0022-0007", "Planilha", "Dúvida de estudo não vai mais por e-mail"], ["24/12/2026", "17:25", "0021-0006", "Pedido", "Pedido: usar o domínio estudalegal.com.br"], ["24/12/2026", "17:25", "0021-0006", "Site", "Site publicado em estudalegal.com.br, com cadeado"], ["24/12/2026", "01:15", "0020-0006", "Site", "Link do rodapé agora se chama Mais sites"], ["24/12/2026", "01:00", "0019-0006", "Site", "Link HUB no rodapé leva ao Estuda e Vai"], ["23/12/2026", "22:29", "0018-0006", "Pedido", "Pedido: explicação da ajuda mais clara"], ["23/12/2026", "22:29", "0018-0006", "Site", "Ajuda com desenho, passo a passo e exemplo pronto"], ["23/12/2026", "22:12", "0017-0006", "Pedido", "Pedido da dona Márcia: ajuda com palavras difíceis"], ["23/12/2026", "22:12", "0017-0006", "Site", "Botão Preciso de ajuda explica palavras em cada pergunta"], ["23/12/2026", "22:00", "0016-0006", "Pedido", "Pedido: trocar o nome para Estuda Legal"], ["23/12/2026", "22:00", "0016-0006", "Site", "Nome Estuda Legal no site, app e link"], ["23/12/2026", "21:55", "0015-0006", "Pedido", "Pedido: logo no estilo do Nobusão"], ["23/12/2026", "21:55", "0015-0006", "Site", "Logo EL no topo, ícones e link"], ["23/12/2026", "21:50", "0014-0006", "Pedido", "Pedido: página 404, robots e sitemap"], ["23/12/2026", "21:50", "0014-0006", "Site", "Página 404 própria, robots e sitemap"], ["22/12/2026", "23:07", "0013-0006", "Pedido", "Pedido: trazer o curso Paulo Freire do Nobusão"], ["22/12/2026", "23:07", "0013-0006", "Criado", "Curso de ler e escrever com 140 lições e voz"], ["22/12/2026", "22:38", "0012-0006", "Pedido", "Pedido: visual novo no estilo lousa"], ["22/12/2026", "22:38", "0012-0006", "Site", "Visual lousa, quadros com ícones, ícone e cartão novos"], ["22/12/2026", "19:08", "0011-0006", "Site", "Corrigido campo solto na página de contato"], ["22/12/2026", "19:05", "0010-0006", "Site", "Cartão com imagem ao enviar o link"], ["22/12/2026", "18:09", "0009-0006", "Pedido", "Pedido: contato, teste inicial, contas, ícone e avisos"], ["22/12/2026", "18:09", "0009-0006", "Site", "Teste inicial indica a série de cada aluno"], ["22/12/2026", "18:09", "0009-0006", "Site", "Conta armada mostrada passo a passo"], ["22/12/2026", "18:09", "0009-0006", "Site", "Ícone na tela do celular e uso sem internet"], ["22/12/2026", "18:09", "0009-0006", "Criado", "Criadas mais 54 lições do ensino médio"], ["22/12/2026", "18:09", "0009-0006", "Planilha", "Aba CONTATO com aviso por e-mail"], ["22/12/2026", "18:09", "0009-0006", "Planilha", "Aba AVISOS aparece na página inicial do site"], ["22/12/2026", "18:09", "0009-0006", "Planilha", "Senhas da KEY ficam visíveis"], ["22/12/2026", "17:48", "0008-0005", "Pedido", "Pedido: página inicial com informações e motivos para estudar"], ["22/12/2026", "17:48", "0008-0005", "Site", "Página de apresentação com conteúdo, motivos, dúvidas e fontes"], ["22/12/2026", "17:37", "0007-0005", "Site", "Login do site ligado à planilha"], ["22/12/2026", "17:34", "0006-0005", "Pedido", "Pedido: boas-vindas com o nome da pessoa"], ["22/12/2026", "17:34", "0006-0005", "Site", "Página inicial dá boas-vindas com o nome do cadastro"], ["22/12/2026", "17:27", "0005-0005", "Pedido", "Pedido: redação ensinada com nota e aulas com login"], ["22/12/2026", "17:27", "0005-0005", "Site", "Redação passo a passo, escrita guiada e nota"], ["22/12/2026", "17:27", "0005-0005", "Site", "Aulas liberadas somente depois do login"], ["22/12/2026", "17:27", "0005-0005", "Site", "Painel para gerenciar alunos e rodapé no padrão novo"], ["22/12/2026", "17:27", "0005-0005", "Planilha", "Criadas abas REDAÇÕES e NOMES e coluna Situação"], ["22/12/2026", "17:24", "0004-0004", "Pedido", "Pedido: incluir até a conclusão do ensino médio"], ["22/12/2026", "17:24", "0004-0004", "Criado", "Criadas 87 lições do 1º ao 3º ano"], ["22/12/2026", "17:24", "0004-0004", "Criado", "Simulado do médio e mais 17 questões de vestibular"], ["22/12/2026", "17:24", "0004-0004", "Planilha", "PROGRESSO mostra fundamental, médio e matéria para reforçar"], ["22/12/2026", "17:19", "0003-0003", "Site", "Retirados LOG e crédito da página do site"], ["22/12/2026", "17:19", "0003-0003", "Pedido", "Pedido: visual bonito, acessibilidade, login e progresso"], ["22/12/2026", "17:19", "0003-0003", "Site", "Visual novo com capa de caderno e cores suaves"], ["22/12/2026", "17:19", "0003-0003", "Site", "Acessibilidade: contraste, daltônico, dislexia, voz, Libras e noturno"], ["22/12/2026", "17:19", "0003-0003", "Site", "Login, criação de conta e troca de senha"], ["22/12/2026", "17:19", "0003-0003", "Site", "Indicação da prova oficial com 90% de acertos"], ["22/12/2026", "17:19", "0003-0003", "Site", "Exercícios extras para quem precisa de mais prática"], ["22/12/2026", "17:19", "0003-0003", "Planilha", "Criadas abas KEY e PROGRESSO com senhas embaralhadas"], ["22/12/2026", "17:12", "0002-0002", "Pedido", "Pedido: curso intensivo com questões do ENEM e FUVEST"], ["22/12/2026", "17:12", "0002-0002", "Site", "Meta semanal de 220 exercícios e revisão dos erros"], ["22/12/2026", "17:12", "0002-0002", "Criado", "Criados simulado de 30 perguntas e página de redação"], ["22/12/2026", "17:12", "0002-0002", "Criado", "Criado treino de matemática com contas sempre novas"], ["22/12/2026", "17:12", "0002-0002", "Criado", "Incluídas 28 questões reais do ENEM e da FUVEST"], ["22/12/2026", "17:12", "0002-0002", "Criado", "Criada a 8ª série com 30 lições"], ["22/12/2026", "17:01", "0001-0001", "Pedido", "Pedido: site com todas as matérias da 5ª à 7ª"], ["22/12/2026", "17:01", "0001-0001", "Criado", "Criadas 84 lições em seis matérias"], ["22/12/2026", "17:01", "0001-0001", "Planilha", "Planilha criada com abas LOG e MANUAL"]];
-const MANUAL = [["Criar conta", "Pede nome, usuário, celular, cidade e senha. Toda conta nova entra como USER."], ["Trocar a senha", "Em Minha conta, a pessoa informa a senha atual e a nova."], ["Senha esquecida", "Veja a senha na KEY ou digite outra e avise a pessoa."], ["KEY", "Contas do sistema. Administradores no topo e alunos a partir da linha 21."], ["PROGRESSO", "Mostra lições, exercícios e aproveitamento de cada aluno. Não altere a coluna Dados."], ["Alunos", "ADMIN altera dados, senha e acesso. SUPREME também muda perfil e apaga contas."], ["Aproveitamento", "Porcentagem de acertos nas últimas 40 respostas de cada matéria."], ["Indicação da prova", "Aparece com 90% de acertos e quase todas as lições feitas."], ["Exercícios extras", "Aparecem quando a matéria fica abaixo de 60% de acertos."], ["CONTATO", "Mensagens do site, a mais nova no topo. Você recebe um e-mail a cada uma."], ["AVISOS", "Com SIM na coluna Mostrar, o aviso aparece no site em até 5 minutos."], ["Ler e escrever", "Curso de alfabetização do Nobusão, com 140 lições em sete níveis, figuras e voz."], ["Primeiras séries", "São 188 lições da 1ª à 4ª. Não contam para a indicação da prova."], ["Tirar dúvida", "O aluno pergunta e vê a resposta na hora, pesquisada em sites confiáveis, sem e-mail."], ["TAVILY_KEY", "Chave da busca das dúvidas, ao lado da GEMINI_KEY. São 1.000 buscas grátis por mês."], ["Preciso de ajuda", "A mesma busca, dentro de cada pergunta, com desenho e passos quando houver."], ["Quero me aprofundar", "Botão em cada lição da 5ª em diante. Abre mais conteúdo e um desafio."], ["Teste inicial", "Quatro perguntas por etapa. Indica a série para começar, sem valer nota."], ["Conta armada", "Mostra a conta um passo por vez. A pessoa pode escolher os números."], ["Ícone no celular", "Ensina a colocar o site na tela inicial, como um aplicativo."], ["Meta da semana", "São 220 exercícios por semana. A meta do dia se ajusta sozinha."], ["Revisar perguntas", "Guarda as perguntas erradas. Quando acerta, a pergunta sai da lista."], ["Treinar contas", "Escolha o assunto de matemática. As contas mudam toda vez."], ["Questões de vestibular", "Questões reais do ENEM e da FUVEST, com solução explicada."], ["Simulado", "Do fundamental ou do médio, com todas as matérias. A correção aparece no final."], ["Redação", "Ensina em oito passos, ajuda a escrever e dá nota até 1.000."], ["GEMINI_KEY", "Chave da correção. Fica em Configurações do projeto, Propriedades do script."], ["REDAÇÕES", "Guarda só as notas. São três correções por aluno a cada dia."], ["NOMES", "Nomes livres no Registro.br. Execute de novo para consultar os que faltam."], ["Situação", "Na KEY, BLOQUEADO impede a entrada. ATIVO libera a conta."], ["Acessibilidade", "Letra, contraste, noturno, daltônico, dislexia, botões maiores, voz e Libras."]];
+const LOG_NOVO = [["25/12/2026", "23:04", "0027-0010", "Pedido", "Pedido: senhas embaralhadas e Esqueci a senha"], ["25/12/2026", "23:04", "0027-0010", "Site", "Esqueci a senha manda senha nova por e-mail"], ["25/12/2026", "23:04", "0027-0010", "Planilha", "Senhas da KEY embaralhadas entre ##"], ["25/12/2026", "23:04", "0027-0010", "Planilha", "KEY ganhou a coluna E-mail"], ["25/12/2026", "22:45", "0026-0009", "Pedido", "Pedido: cidade obrigatória nos sites de estudo"], ["25/12/2026", "22:45", "0026-0009", "Site", "Criar conta agora pede a cidade"], ["25/12/2026", "22:45", "0026-0009", "Planilha", "KEY ganhou a coluna Cidade"], ["24/12/2026", "22:41", "0025-0008", "Site", "Conta nova começa na 1ª série, não na 5ª"], ["24/12/2026", "18:50", "0024-0008", "Pedido", "Pedido: 47 lições em cada série, como no médio"], ["24/12/2026", "18:50", "0024-0008", "Criado", "Criadas 182 lições da 1ª à 8ª série"], ["24/12/2026", "18:45", "0023-0008", "Pedido", "Pedido: trocar a Wikipédia por fontes mais confiáveis"], ["24/12/2026", "18:45", "0023-0008", "Site", "Wikipédia retirada da resposta das dúvidas"], ["24/12/2026", "18:45", "0023-0008", "Planilha", "Dúvida pesquisada em 29 sites confiáveis"], ["24/12/2026", "18:05", "0022-0007", "Pedido", "Pedido: 1ª à 4ª série, aprofundar lições, tirar dúvidas"], ["24/12/2026", "18:05", "0022-0007", "Criado", "Criadas 80 lições da 1ª à 4ª série"], ["24/12/2026", "18:05", "0022-0007", "Criado", "Parte aprofundada e desafio em 255 lições"], ["24/12/2026", "18:05", "0022-0007", "Site", "Tirar dúvida responde na hora, pesquisando na internet"], ["24/12/2026", "18:05", "0022-0007", "Site", "Teste inicial indica também as primeiras séries"], ["24/12/2026", "18:05", "0022-0007", "Planilha", "Dúvida de estudo não vai mais por e-mail"], ["24/12/2026", "17:25", "0021-0006", "Pedido", "Pedido: usar o domínio estudalegal.com.br"], ["24/12/2026", "17:25", "0021-0006", "Site", "Site publicado em estudalegal.com.br, com cadeado"], ["24/12/2026", "01:15", "0020-0006", "Site", "Link do rodapé agora se chama Mais sites"], ["24/12/2026", "01:00", "0019-0006", "Site", "Link HUB no rodapé leva ao Estuda e Vai"], ["23/12/2026", "22:29", "0018-0006", "Pedido", "Pedido: explicação da ajuda mais clara"], ["23/12/2026", "22:29", "0018-0006", "Site", "Ajuda com desenho, passo a passo e exemplo pronto"], ["23/12/2026", "22:12", "0017-0006", "Pedido", "Pedido da dona Márcia: ajuda com palavras difíceis"], ["23/12/2026", "22:12", "0017-0006", "Site", "Botão Preciso de ajuda explica palavras em cada pergunta"], ["23/12/2026", "22:00", "0016-0006", "Pedido", "Pedido: trocar o nome para Estuda Legal"], ["23/12/2026", "22:00", "0016-0006", "Site", "Nome Estuda Legal no site, app e link"], ["23/12/2026", "21:55", "0015-0006", "Pedido", "Pedido: logo no estilo do Nobusão"], ["23/12/2026", "21:55", "0015-0006", "Site", "Logo EL no topo, ícones e link"], ["23/12/2026", "21:50", "0014-0006", "Pedido", "Pedido: página 404, robots e sitemap"], ["23/12/2026", "21:50", "0014-0006", "Site", "Página 404 própria, robots e sitemap"], ["22/12/2026", "23:07", "0013-0006", "Pedido", "Pedido: trazer o curso Paulo Freire do Nobusão"], ["22/12/2026", "23:07", "0013-0006", "Criado", "Curso de ler e escrever com 140 lições e voz"], ["22/12/2026", "22:38", "0012-0006", "Pedido", "Pedido: visual novo no estilo lousa"], ["22/12/2026", "22:38", "0012-0006", "Site", "Visual lousa, quadros com ícones, ícone e cartão novos"], ["22/12/2026", "19:08", "0011-0006", "Site", "Corrigido campo solto na página de contato"], ["22/12/2026", "19:05", "0010-0006", "Site", "Cartão com imagem ao enviar o link"], ["22/12/2026", "18:09", "0009-0006", "Pedido", "Pedido: contato, teste inicial, contas, ícone e avisos"], ["22/12/2026", "18:09", "0009-0006", "Site", "Teste inicial indica a série de cada aluno"], ["22/12/2026", "18:09", "0009-0006", "Site", "Conta armada mostrada passo a passo"], ["22/12/2026", "18:09", "0009-0006", "Site", "Ícone na tela do celular e uso sem internet"], ["22/12/2026", "18:09", "0009-0006", "Criado", "Criadas mais 54 lições do ensino médio"], ["22/12/2026", "18:09", "0009-0006", "Planilha", "Aba CONTATO com aviso por e-mail"], ["22/12/2026", "18:09", "0009-0006", "Planilha", "Aba AVISOS aparece na página inicial do site"], ["22/12/2026", "18:09", "0009-0006", "Planilha", "Senhas da KEY ficam visíveis"], ["22/12/2026", "17:48", "0008-0005", "Pedido", "Pedido: página inicial com informações e motivos para estudar"], ["22/12/2026", "17:48", "0008-0005", "Site", "Página de apresentação com conteúdo, motivos, dúvidas e fontes"], ["22/12/2026", "17:37", "0007-0005", "Site", "Login do site ligado à planilha"], ["22/12/2026", "17:34", "0006-0005", "Pedido", "Pedido: boas-vindas com o nome da pessoa"], ["22/12/2026", "17:34", "0006-0005", "Site", "Página inicial dá boas-vindas com o nome do cadastro"], ["22/12/2026", "17:27", "0005-0005", "Pedido", "Pedido: redação ensinada com nota e aulas com login"], ["22/12/2026", "17:27", "0005-0005", "Site", "Redação passo a passo, escrita guiada e nota"], ["22/12/2026", "17:27", "0005-0005", "Site", "Aulas liberadas somente depois do login"], ["22/12/2026", "17:27", "0005-0005", "Site", "Painel para gerenciar alunos e rodapé no padrão novo"], ["22/12/2026", "17:27", "0005-0005", "Planilha", "Criadas abas REDAÇÕES e NOMES e coluna Situação"], ["22/12/2026", "17:24", "0004-0004", "Pedido", "Pedido: incluir até a conclusão do ensino médio"], ["22/12/2026", "17:24", "0004-0004", "Criado", "Criadas 87 lições do 1º ao 3º ano"], ["22/12/2026", "17:24", "0004-0004", "Criado", "Simulado do médio e mais 17 questões de vestibular"], ["22/12/2026", "17:24", "0004-0004", "Planilha", "PROGRESSO mostra fundamental, médio e matéria para reforçar"], ["22/12/2026", "17:19", "0003-0003", "Site", "Retirados LOG e crédito da página do site"], ["22/12/2026", "17:19", "0003-0003", "Pedido", "Pedido: visual bonito, acessibilidade, login e progresso"], ["22/12/2026", "17:19", "0003-0003", "Site", "Visual novo com capa de caderno e cores suaves"], ["22/12/2026", "17:19", "0003-0003", "Site", "Acessibilidade: contraste, daltônico, dislexia, voz, Libras e noturno"], ["22/12/2026", "17:19", "0003-0003", "Site", "Login, criação de conta e troca de senha"], ["22/12/2026", "17:19", "0003-0003", "Site", "Indicação da prova oficial com 90% de acertos"], ["22/12/2026", "17:19", "0003-0003", "Site", "Exercícios extras para quem precisa de mais prática"], ["22/12/2026", "17:19", "0003-0003", "Planilha", "Criadas abas KEY e PROGRESSO com senhas embaralhadas"], ["22/12/2026", "17:12", "0002-0002", "Pedido", "Pedido: curso intensivo com questões do ENEM e FUVEST"], ["22/12/2026", "17:12", "0002-0002", "Site", "Meta semanal de 220 exercícios e revisão dos erros"], ["22/12/2026", "17:12", "0002-0002", "Criado", "Criados simulado de 30 perguntas e página de redação"], ["22/12/2026", "17:12", "0002-0002", "Criado", "Criado treino de matemática com contas sempre novas"], ["22/12/2026", "17:12", "0002-0002", "Criado", "Incluídas 28 questões reais do ENEM e da FUVEST"], ["22/12/2026", "17:12", "0002-0002", "Criado", "Criada a 8ª série com 30 lições"], ["22/12/2026", "17:01", "0001-0001", "Pedido", "Pedido: site com todas as matérias da 5ª à 7ª"], ["22/12/2026", "17:01", "0001-0001", "Criado", "Criadas 84 lições em seis matérias"], ["22/12/2026", "17:01", "0001-0001", "Planilha", "Planilha criada com abas LOG e MANUAL"]];
+const MANUAL = [["Criar conta", "Pede nome, usuário, celular, cidade e senha. Toda conta nova entra como USER."], ["Trocar a senha", "Em Minha conta, a pessoa informa a senha atual e a nova."], ["Senha esquecida", "A pessoa recebe uma nova por e-mail. Sem e-mail, digite outra na KEY e avise."], ["Senha embaralhada", "Fica entre ## e ninguém lê. A digitada na KEY se embaralha no próximo login."], ["KEY", "Contas do sistema. Administradores no topo e alunos a partir da linha 21."], ["PROGRESSO", "Mostra lições, exercícios e aproveitamento de cada aluno. Não altere a coluna Dados."], ["Alunos", "ADMIN altera dados, senha e acesso. SUPREME também muda perfil e apaga contas."], ["Aproveitamento", "Porcentagem de acertos nas últimas 40 respostas de cada matéria."], ["Indicação da prova", "Aparece com 90% de acertos e quase todas as lições feitas."], ["Exercícios extras", "Aparecem quando a matéria fica abaixo de 60% de acertos."], ["CONTATO", "Mensagens do site, a mais nova no topo. Você recebe um e-mail a cada uma."], ["AVISOS", "Com SIM na coluna Mostrar, o aviso aparece no site em até 5 minutos."], ["Ler e escrever", "Curso de alfabetização do Nobusão, com 140 lições em sete níveis, figuras e voz."], ["Primeiras séries", "São 188 lições da 1ª à 4ª. Não contam para a indicação da prova."], ["Tirar dúvida", "O aluno pergunta e vê a resposta na hora, pesquisada em sites confiáveis, sem e-mail."], ["TAVILY_KEY", "Chave da busca das dúvidas, ao lado da GEMINI_KEY. São 1.000 buscas grátis por mês."], ["Preciso de ajuda", "A mesma busca, dentro de cada pergunta, com desenho e passos quando houver."], ["Quero me aprofundar", "Botão em cada lição da 5ª em diante. Abre mais conteúdo e um desafio."], ["Teste inicial", "Quatro perguntas por etapa. Indica a série para começar, sem valer nota."], ["Conta armada", "Mostra a conta um passo por vez. A pessoa pode escolher os números."], ["Ícone no celular", "Ensina a colocar o site na tela inicial, como um aplicativo."], ["Meta da semana", "São 220 exercícios por semana. A meta do dia se ajusta sozinha."], ["Revisar perguntas", "Guarda as perguntas erradas. Quando acerta, a pergunta sai da lista."], ["Treinar contas", "Escolha o assunto de matemática. As contas mudam toda vez."], ["Questões de vestibular", "Questões reais do ENEM e da FUVEST, com solução explicada."], ["Simulado", "Do fundamental ou do médio, com todas as matérias. A correção aparece no final."], ["Redação", "Ensina em oito passos, ajuda a escrever e dá nota até 1.000."], ["GEMINI_KEY", "Chave da correção. Fica em Configurações do projeto, Propriedades do script."], ["REDAÇÕES", "Guarda só as notas. São três correções por aluno a cada dia."], ["NOMES", "Nomes livres no Registro.br. Execute de novo para consultar os que faltam."], ["Situação", "Na KEY, BLOQUEADO impede a entrada. ATIVO libera a conta."], ["Acessibilidade", "Letra, contraste, noturno, daltônico, dislexia, botões maiores, voz e Libras."]];
 
 function executar() {
+  ScriptApp.requireAllScopes(ScriptApp.AuthMode.FULL); // pede as permissões que faltarem
   const ss = SpreadsheetApp.getActive();
   if (!props_().getProperty('SEGREDO')) props_().setProperty('SEGREDO', Utilities.getUuid() + Utilities.getUuid());
 
   const key = aba_(ss, 'KEY');
-  cidade_(key);
+  colunas_(key);
   if (key.getMaxRows() < LINHA_USUARIOS) key.insertRowsAfter(key.getMaxRows(), LINHA_USUARIOS - key.getMaxRows());
   [['TÉCNICA', 'SUPREME'], ['shino', 'ADMIN']].forEach(function (a, i) {
     if (!acha_(ss, a[0])) escreve_(key, 2 + i, [a[0], '', a[1], a[0], '', agora_(), '', 'ATIVO']); // a senha você digita na planilha
   });
+  const trava = LockService.getScriptLock(); trava.waitLock(20000);
+  try { fechaKey_(key); } finally { trava.releaseLock(); }
   const prog = aba_(ss, 'PROGRESSO');
   if (String(prog.getRange(1, 13).getValues()[0][0]).indexOf('Dados') === 0) { // versão 0003 tinha 13 colunas
     prog.deleteColumns(8, 4);
@@ -88,7 +91,7 @@ function doPost(e) {
   try {
     const d = JSON.parse(e.postData.contents);
     const ss = SpreadsheetApp.getActive();
-    const acoes = { criar: criar_, entrar: entrar_, abrir: abrir_, salvar: salvar_, senha: senha_, apagar: apagar_, alunos: alunos_, gerir: gerir_, redacao: redacao_, contato: contato_, duvida: duvida_, avisos: avisos_ };
+    const acoes = { criar: criar_, entrar: entrar_, abrir: abrir_, salvar: salvar_, senha: senha_, email: emailConta_, esqueci: esqueci_, apagar: apagar_, alunos: alunos_, gerir: gerir_, redacao: redacao_, contato: contato_, duvida: duvida_, avisos: avisos_ };
     if (!Object.prototype.hasOwnProperty.call(acoes, d.acao)) throw new Error('pedido desconhecido');
     if (d.acao !== 'redacao' && d.acao !== 'duvida') trava.waitLock(20000); // a correção demora e não pode travar os outros
     r = acoes[d.acao](ss, d);
@@ -106,24 +109,26 @@ function agora_() { return Utilities.formatDate(new Date(), 'America/Sao_Paulo',
 
 // ---------- contas ----------
 function criar_(ss, d) {
-  const nick = String(d.nick || '').trim(), nome = limpa_(d.nome, 60), cidade = limpa_(d.cidade, 60), cel = String(d.celular || '').replace(/\D/g, ''), senha = String(d.senha || '');
+  const nick = String(d.nick || '').trim(), nome = limpa_(d.nome, 60), cidade = limpa_(d.cidade, 60), email = email_(d.email), cel = String(d.celular || '').replace(/\D/g, ''), senha = String(d.senha || '');
   if (!/^[A-Za-z0-9_]{3,20}$/.test(nick)) return erro_('Usuário: de 3 a 20 letras ou números, sem espaço nem acento.');
   if (nome.length < 2) return erro_('Escreva seu nome.');
   if (!/^\d{10,11}$/.test(cel)) return erro_('Confira o celular: DDD e número.');
   if (cidade.length < 2) return erro_('Escreva sua cidade.');
+  if (d.email && !email) return erro_('Confira o e-mail. Exemplo: maria@gmail.com');
   if (/^\s*[=+@-]/.test(senha)) return erro_('A senha não pode começar com =, +, - ou @.');
   if (senha.length < 8 || senha.length > 60) return erro_('A senha precisa de pelo menos 8 letras ou números.');
   if (d.aceite !== true) return erro_('É preciso aceitar a Privacidade.');
   if (/^tecnica$/i.test(nick) || acha_(ss, nick)) return erro_('Esse usuário já existe. Escolha outro.');
   const sh = ss.getSheetByName('KEY');
   const c = cel.length === 11 ? '(' + cel.slice(0, 2) + ')' + cel.slice(2, 5) + '.' + cel.slice(5, 8) + '.' + cel.slice(8) : '(' + cel.slice(0, 2) + ')' + cel.slice(2);
-  cidade_(sh);
+  colunas_(sh);
   sh.insertRowBefore(LINHA_USUARIOS);
-  escreve_(sh, LINHA_USUARIOS, [nick, senha.trim(), 'USER', nome, c, agora_(), agora_(), 'ATIVO', cidade]); // o perfil é sempre USER
+  escreve_(sh, LINHA_USUARIOS, [nick, fecha_(senha.trim().toLowerCase()), 'USER', nome, c, agora_(), agora_(), 'ATIVO', cidade, email]); // o perfil é sempre USER
   return dentro_(ss, acha_(ss, nick));
 }
 
 function entrar_(ss, d) {
+  fechaKey_(ss.getSheetByName('KEY'));
   const u = confere_(ss, d.nick, d.senha);
   if (u.erro) return u;
   u.sh.getRange(u.linha, 7).setValue(agora_());
@@ -136,9 +141,54 @@ function senha_(ss, d) {
   if (nova.length < 8 || nova.length > 60) return erro_('A senha nova precisa de pelo menos 8 letras ou números.');
   const u = confere_(ss, d.nick, d.senha);
   if (u.erro) return u;
-  u.senha = nova.trim();
+  u.senha = fecha_(nova.trim().toLowerCase());
   u.sh.getRange(u.linha, 2).setValue(u.senha);
   return { ok: true, token: token_(u) };
+}
+
+/** Cadastra ou troca o e-mail que recebe a senha nova. Pede a senha, para ninguém trocar num aparelho emprestado. */
+function emailConta_(ss, d) {
+  const email = email_(d.email);
+  if (!email) return erro_('Confira o e-mail. Exemplo: maria@gmail.com');
+  const u = confere_(ss, d.nick, d.senha);
+  if (u.erro) return u;
+  colunas_(u.sh);
+  u.sh.getRange(u.linha, 10).setNumberFormat('@').setValue(email);
+  return { ok: true };
+}
+function email_(v) { const e = String(v || '').trim().toLowerCase().slice(0, 80); return /^[^\s@<>=+-][^\s@<>]*@[^\s@<>]+\.[^\s@<>]{2,}$/.test(e) ? e : ''; }
+
+/** Senha nova sorteada, sem letras que confundem (l, i, o, 0, 1). */
+function senhaSorteada_() {
+  const c = 'abcdefghjkmnpqrstuvwxyz23456789', b = Utilities.computeHmacSha256Signature(Utilities.getUuid(), segredoSenha_(), Utilities.Charset.UTF_8);
+  let s = '';
+  for (let i = 0; i < 8; i++) s += c[(b[i] & 255) % c.length];
+  return s;
+}
+/** Limite do "Esqueci a senha": 3 pedidos por conta a cada 6 horas e 30 por hora no site todo. Devolve o erro ou ''. */
+function limiteEsqueci_(nome) {
+  const c = CacheService.getScriptCache(), k = 'esq_' + String(nome).toLowerCase().slice(0, 40), g = 'esqg_' + Math.floor(Date.now() / 3600000);
+  const n = Number(c.get(k) || 0), m = Number(c.get(g) || 0);
+  if (n >= 3) return 'Muitos pedidos para esta conta. Tente de novo em 6 horas.';
+  if (m >= 30 || MailApp.getRemainingDailyQuota() < 5) return 'Muitos pedidos agora. Tente mais tarde.';
+  c.put(k, String(n + 1), 21600); c.put(g, String(m + 1), 3700);
+  return '';
+}
+/** Manda uma senha nova para o e-mail do cadastro. A resposta é sempre a mesma, para ninguém descobrir quais contas existem. */
+function esqueci_(ss, d) {
+  const nick = String(d.nick || '').trim(), email = email_(d.email);
+  if (!nick || !email) return erro_('Escreva o usuário e o e-mail do cadastro.');
+  const lim = limiteEsqueci_(nick);
+  if (lim) return erro_(lim);
+  const u = acha_(ss, nick);
+  if (u && u.perfil === 'USER' && !u.bloqueado && u.email === email) {
+    const nova = senhaSorteada_();
+    MailApp.sendEmail(email, 'Estuda Legal: sua senha nova', 'Olá, ' + u.nome + '!\n\nVocê pediu uma senha nova.\n\nUsuário: ' + u.nick + '\nSenha nova: ' + nova +
+      '\n\nEntre em https://estudalegal.com.br com ela. Depois, se quiser, troque em Minha conta.\n\nNão foi você que pediu? Sua conta continua segura: a senha nova só chegou neste e-mail.', { name: 'Estuda Legal' });
+    u.sh.getRange(u.linha, 2).setNumberFormat('@').setValue(fecha_(nova));
+    CacheService.getScriptCache().remove('erro_' + u.nick.toLowerCase().slice(0, 40));
+  }
+  return { ok: true, enviado: true };
 }
 
 function apagar_(ss, d) {
@@ -178,11 +228,11 @@ function alunos_(ss, d) {
   if (u.perfil !== 'ADMIN' && u.perfil !== 'SUPREME') return erro_('Só para administradores.');
   const prog = {};
   linhas_(ss.getSheetByName('PROGRESSO'), 9).forEach(function (l) { prog[String(l[0]).toLowerCase()] = l; });
-  cidade_(ss.getSheetByName('KEY'));
-  const lista = linhas_(ss.getSheetByName('KEY'), 9).filter(function (l) { return l[0] && l[2] === 'USER'; }).map(function (l) {
+  colunas_(ss.getSheetByName('KEY'));
+  const lista = linhas_(ss.getSheetByName('KEY'), 10).filter(function (l) { return l[0] && l[2] === 'USER'; }).map(function (l) {
     const p = prog[String(l[0]).toLowerCase()] || [];
     const pc = function (v) { return v === '' || v === undefined ? 'ainda sem dados' : v + '%'; };
-    return [l[3], l[0], p[2] || 0, p[3] || 0, pc(p[4]), pc(p[5]), p[6] || '', String(p[7] || l[6]), String(l[7] || 'ATIVO'), String(l[4]), String(l[8] || '')];
+    return [l[3], l[0], p[2] || 0, p[3] || 0, pc(p[4]), pc(p[5]), p[6] || '', String(p[7] || l[6]), String(l[7] || 'ATIVO'), String(l[4]), String(l[8] || ''), String(l[9] || '')];
   });
   return { ok: true, lista: lista };
 }
@@ -200,12 +250,14 @@ function gerir_(ss, d) {
     const nome = limpa_(d.nome, 60), cel = String(d.celular || '').replace(/[^0-9(). ]/g, '').slice(0, 20);
     if (nome.length < 2) return erro_('Escreva o nome.');
     poe(4, nome); poe(5, cel);
-    if (d.cidade !== undefined) { cidade_(a.sh); poe(9, limpa_(d.cidade, 60)); }
+    if (d.email && !email_(d.email)) return erro_('Confira o e-mail.');
+    if (d.cidade !== undefined) { colunas_(a.sh); poe(9, limpa_(d.cidade, 60)); }
+    if (d.email !== undefined) { colunas_(a.sh); poe(10, email_(d.email)); }
   } else if (d.op === 'senha') {
     const nova = String(d.nova || '');
     if (/^\s*[=+@-]/.test(nova)) return erro_('A senha não pode começar com =, +, - ou @.');
     if (nova.length < 8 || nova.length > 60) return erro_('A senha precisa de pelo menos 8 letras ou números.');
-    poe(2, nova.trim());
+    poe(2, fecha_(nova.trim().toLowerCase()));
   } else if (d.op === 'situacao') poe(8, d.valor === 'BLOQUEADO' ? 'BLOQUEADO' : 'ATIVO');
   else if (u.perfil !== 'SUPREME') return erro_('Só o SUPREME pode fazer isso.');
   else if (d.op === 'perfil') poe(3, d.valor === 'ADMIN' ? 'ADMIN' : 'USER');
@@ -379,8 +431,8 @@ function linhas_(sh, cols) { const n = sh.getLastRow(); return n < 2 ? [] : sh.g
 function acha_(ss, nick) {
   const sh = ss.getSheetByName('KEY'), alvo = String(nick || '').trim().toLowerCase();
   if (!sh || !alvo) return null;
-  const ls = linhas_(sh, 8);
-  for (let i = 0; i < ls.length; i++) if (String(ls[i][0]).trim().toLowerCase() === alvo) return { sh: sh, linha: i + 2, nick: String(ls[i][0]).trim(), senha: String(ls[i][1]), perfil: String(ls[i][2]), nome: String(ls[i][3]), bloqueado: String(ls[i][7]).trim().toUpperCase() === 'BLOQUEADO' };
+  const ls = linhas_(sh, Math.min(10, sh.getMaxColumns()));
+  for (let i = 0; i < ls.length; i++) if (String(ls[i][0]).trim().toLowerCase() === alvo) return { sh: sh, linha: i + 2, nick: String(ls[i][0]).trim(), senha: String(ls[i][1]), perfil: String(ls[i][2]), nome: String(ls[i][3]), email: String(ls[i][9] || '').trim().toLowerCase(), bloqueado: String(ls[i][7]).trim().toUpperCase() === 'BLOQUEADO' };
   return null;
 }
 
@@ -409,14 +461,25 @@ function confere_(ss, nick, senha) {
   return u;
 }
 
-/** A senha fica visível na KEY. As que a versão 0005 embaralhou voltam a ficar visíveis no próximo login. */
+/** Aceita a senha embaralhada (##), a recém-digitada na KEY e a "cod:" da versão 0005. Não diferencia maiúsculas. */
 function bate_(u, senha) {
-  if (u.senha.indexOf('cod:') !== 0) return u.senha.trim().toLowerCase() === senha.trim().toLowerCase();
+  const d = senha.trim().toLowerCase();
+  if (u.senha.indexOf('cod:') !== 0) return fechada_(u.senha) ? senhaCerta_(u.senha, d) : !!d && u.senha.trim().toLowerCase() === d;
   if (embaralha_(senha, u.senha.split(':')[1]) !== u.senha && embaralha_(senha.trim(), u.senha.split(':')[1]) !== u.senha) return false;
-  u.senha = senha.trim();
+  u.senha = fecha_(d);
   u.sh.getRange(u.linha, 2).setValue(u.senha);
   return true;
 }
+/** Embaralha as senhas legíveis da KEY. Guarda junto a marca do comprovante antigo, para ninguém precisar entrar de novo. */
+function fechaKey_(key) {
+  linhas_(key, 2).forEach(function (l, i) {
+    const s = String(l[1]);
+    if (!String(l[0]).trim() || !s.trim() || s.indexOf('cod:') === 0 || fechada_(s)) return;
+    const antigo = marca_(token_({ nick: String(l[0]).trim(), senha: s }));
+    key.getRange(i + 2, 2).setNumberFormat('@').setValue(fecha_(s.trim().toLowerCase()).slice(0, -2) + '.' + antigo + '##');
+  });
+}
+function marca_(token) { return base64_(Utilities.computeHmacSha256Signature(String(token), segredoSenha_(), Utilities.Charset.UTF_8)); }
 
 function embaralha_(senha, sal) {
   let v = sal + senha.toLowerCase();
@@ -426,16 +489,43 @@ function embaralha_(senha, sal) {
 
 /** Comprovante de entrada. Muda sozinho quando a senha muda, e assim os outros aparelhos saem da conta. */
 function token_(u) { return Utilities.base64Encode(Utilities.computeHmacSha256Signature(u.nick.toLowerCase() + '|' + u.senha, props_().getProperty('SEGREDO'), Utilities.Charset.UTF_8)); }
-function sessao_(ss, d) { const u = acha_(ss, d.nick); return u && !u.bloqueado && u.senha && d.token && token_(u) === d.token ? u : null; }
+function sessao_(ss, d) { const u = acha_(ss, d.nick); return u && !u.bloqueado && u.senha && d.token && (token_(u) === d.token || (fechada_(u.senha) && u.senha.slice(2, -2).split('.')[2] === marca_(d.token))) ? u : null; }
+
+// ================= SENHAS EMBARALHADAS =================
+/* Na planilha a senha fica assim: ##sal.código##. Ninguém consegue ler, nem quem abre a planilha.
+   Digitou uma senha nova na KEY? Ela é embaralhada no próximo login de qualquer pessoa ou ao rodar o menu Executar.
+   A propriedade SEGREDO_SENHA (Configurações do projeto) faz parte do código: se for apagada, todas as senhas param de valer. */
+function segredoSenha_() {
+  const p = PropertiesService.getScriptProperties();
+  let s = p.getProperty('SEGREDO_SENHA');
+  if (!s) { s = Utilities.getUuid() + Utilities.getUuid(); p.setProperty('SEGREDO_SENHA', s); }
+  return s;
+}
+function fechada_(v) { return /^##[0-9a-f]{12}\.[\w-]{43}(\.[\w-]{43})?##$/.test(String(v)); }
+function base64_(b) { return Utilities.base64EncodeWebSafe(b).replace(/=+$/, ''); }
+function codigoSenha_(sal, senha) { return base64_(Utilities.computeHmacSha256Signature(sal + '|' + senha, segredoSenha_(), Utilities.Charset.UTF_8)); }
+function fecha_(senha) {
+  const sal = Utilities.getUuid().replace(/-/g, '').slice(0, 12);
+  return '##' + sal + '.' + codigoSenha_(sal, String(senha)) + '##';
+}
+/** Compara a senha digitada com a da planilha (embaralhada ou recém-digitada na KEY). */
+function senhaCerta_(guardada, digitada) {
+  guardada = String(guardada || ''); digitada = String(digitada || '');
+  if (!guardada || !digitada) return false;
+  if (!fechada_(guardada)) return guardada === digitada;
+  const p = guardada.slice(2, -2).split('.');
+  return codigoSenha_(p[0], digitada) === p[1];
+}
 
 // ---------- visual das abas ----------
-/** A coluna Cidade (I) entrou na versão 0009. Cria em planilhas antigas. */
-function cidade_(key) {
-  if (key.getMaxColumns() < 9) key.insertColumnAfter(8);
-  if (String(key.getRange(1, 9).getValues()[0][0]) === 'Cidade') return;
+/** As colunas Cidade (I) e E-mail (J) entraram depois. Cria em planilhas antigas. */
+function colunas_(key) {
+  const falta = CAB.KEY.length - key.getMaxColumns();
+  if (falta > 0) key.insertColumnsAfter(key.getMaxColumns(), falta);
+  if (String(key.getRange(1, CAB.KEY.length).getValues()[0][0]) === 'E-mail') return;
   escreve_(key, 1, CAB.KEY);
   key.getRange(1, 1, 1, CAB.KEY.length).setFontSize(13).setFontWeight('bold');
-  key.setColumnWidth(9, 170);
+  key.setColumnWidth(9, 170); key.setColumnWidth(10, 220);
 }
 
 function aba_(ss, nome) {
