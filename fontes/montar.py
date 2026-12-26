@@ -40,10 +40,14 @@ for a in AJ:
             n += 1; x = re.sub(NUM, lambda k: val(k[0]), m[1]).replace('×', '*').replace('÷', '/')
             if abs(eval(x) - float(val(m[2].rstrip('.')))) > 1e-9: raise SystemExit('ERRO ajuda: '+a[0]+': '+m[0])
 print('contas conferidas:', n, 'explicações completas:', completas)
-VS, VP = '0030', '0012'
+VS, VP = '0031', '0012'
 agora = datetime.datetime.now(zoneinfo.ZoneInfo('America/Sao_Paulo'))
 def bloco(d, h, v, xs): return [(d, h, v, t, x) for t, x in xs]
 LOG = bloco(agora.strftime('%d/%m/%Y'), agora.strftime('%H:%M'), VS+'-'+VP, [
+    ('Pedido', 'Pedido: questões do Encceja no Estuda Legal'),
+    ('Site', 'Prova do Encceja: 1.994 questões, por nível e matéria'),
+    ('Site', 'Quem erra vê uma lição que pode ajudar')])
+LOG += bloco('26/12/2026', '13:41', '0030-0012', [
     ('Pedido', 'Pedido: experimentar o curso sem conta'),
     ('Site', 'Cinco perguntas para experimentar sem conta')])
 LOG += bloco('26/12/2026', '00:36', '0029-0012', [
@@ -187,6 +191,7 @@ MAN = [
     ('Meta da semana', 'São 220 exercícios por semana. A meta do dia se ajusta sozinha.'),
     ('Revisar perguntas', 'Guarda as perguntas erradas. Quando acerta, a pergunta sai da lista.'),
     ('Treinar contas', 'Escolha o assunto de matemática. As contas mudam toda vez.'),
+    ('Prova do Encceja', 'Escolha a matéria, treine 10 questões ou faça uma prova de 30.'),
     ('Questões de vestibular', 'Questões reais do ENEM e da FUVEST, com solução explicada.'),
     ('Simulado', 'Do fundamental ou do médio, com todas as matérias. A correção aparece no final.'),
     ('Redação', 'Ensina em oito passos, ajuda a escrever e dá nota até 1.000.'),
@@ -208,7 +213,11 @@ for w in (400, 700):
     b = base64.b64encode(open(glob.glob(f'/home/claude/node_modules/@fontsource/atkinson-hyperlegible/files/*-latin-{w}-normal.woff2')[0], 'rb').read()).decode()
     fonte += f'@font-face{{font-family:"Atkinson Hyperlegible";font-weight:{w};font-display:swap;src:url(data:font/woff2;base64,{b}) format("woff2")}}\n'
 h = open(B+'modelo.html', encoding='utf8').read()
-for a, b in [('/*FUNDO*/', 'var FUNDO='+json.dumps({str(l['s'])+l['m']+l['t']: l['fu'] for l in L if 'fu' in l}, ensure_ascii=False, separators=(',', ':'))+';'), ('/*AJUDA*/', 'var AJUDA='+json.dumps(AJ, ensure_ascii=False, separators=(',', ':'))+';'), ('/*FONTE*/', fonte), ('/*LICOES*/', js), ('/*VS3*/', VS[-3:]), ('/*VP3*/', VP[-3:])]: h = h.replace(a, b)
+for i, k in enumerate(['f-lin', 'f-mat', 'f-cie', 'f-hum', 'm-lin', 'm-mat', 'm-cie', 'm-hum']):
+    e = json.load(open(f'/root/sites/voltaaosestudos/encceja/{k}.json', encoding='utf8')); assert all(len(q['o']) == 4 and 0 <= q['c'] < 4 for q in e)
+    ids = {str(l['s'])+l['m']+l['t'] for l in L}; assert all(q.get('l') is None or q['l'] in ids for q in e), k
+    assert h.count(f'/*NENC{i}*/') == 1; h = h.replace(f'/*NENC{i}*/', str(len(e)))
+for a, b in [('/*FUNDO*/', 'var FUNDO='+json.dumps({str(l['s'])+l['m']+l['t']: l['fu'] for l in L if 'fu' in l}, ensure_ascii=False, separators=(',', ':'))+';'), ('/*AJUDA*/', 'var AJUDA='+json.dumps(AJ, ensure_ascii=False, separators=(',', ':'))+';'), ('/*FONTE*/', fonte), ('/*LICOES*/', js), ('/*VS*/', VS), ('/*VS3*/', VS[-3:]), ('/*VP3*/', VP[-3:])]: h = h.replace(a, b)
 open(B+'index.html', 'w', encoding='utf8').write(h)
 open(B+'demonstracao.html', 'w', encoding='utf8').write(h.replace('var DEMO=false', 'var DEMO=true'))
 g = open(B+'Codigo.modelo.gs', encoding='utf8').read()

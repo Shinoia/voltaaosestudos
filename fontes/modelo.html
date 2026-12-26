@@ -76,6 +76,8 @@ html[data-contraste] .ex,html[data-contraste] .aviso{border:2px solid #fff}
 .aviso h2{margin-top:0}
 .q{background:var(--papel);border:1px solid var(--linha);border-radius:12px;padding:18px 18px 8px;margin:0 0 16px}
 .bar{height:16px;background:var(--claro);border:1px solid var(--linha);border-radius:8px;overflow:hidden;margin:0 0 14px}.bar i{display:block;height:100%;background:var(--mel)}
+.enci{display:block;width:100%;padding:8px;margin:0 0 14px;border:1px solid var(--linha);background:#fff;color:#33413a;text-align:center;cursor:zoom-in}.enci:hover{background:#fff}.enci img{display:block;margin:0 auto 4px;max-width:100%;height:auto}.enci small{font-size:.84rem}.enc .num{font-weight:700;margin-bottom:6px}.enc button.l img{display:block;max-width:100%;height:auto;background:#fff;margin-top:6px;border-radius:4px}
+.encg{width:100vw;height:100vh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:#fff;box-sizing:border-box}.encg button{margin:8px}.encg div{height:calc(100% - 72px);overflow:auto}.encg img{display:block;margin:0 auto;width:max(100%,820px);max-width:none;height:auto}@media(min-width:900px){.encg img{width:auto;min-width:min(900px,100%);max-width:100%}}
 .ic button.l{display:flex;align-items:center}.ic .ico{margin:0 14px 0 0;flex:none}
 .ic span{flex:1}
 @media(min-width:620px){.grade{grid-template-columns:repeat(3,1fr)}html[data-fonte="2"] .grade{grid-template-columns:1fr 1fr}.duas{display:grid;grid-template-columns:1fr 1fr;grid-gap:16px}.duas .folha{margin:0}.duas{margin-bottom:18px}.ic{display:grid;grid-template-columns:1fr 1fr;grid-gap:12px}.ic button.l{margin:0}}
@@ -122,14 +124,14 @@ function jason(t){try{return JSON.parse(t)}catch(e){return null}}
 
 /* ---- conta e progresso ---- */
 var conta=jason(ler("ve-conta")),D=null,relogio=null;
-function novo(){return{feitas:{},dias:{},erros:[],st:{},sim:[],reds:[],t:0}}
+function novo(){return{enc:{},feitas:{},dias:{},erros:[],st:{},sim:[],reds:[],t:0}}
 function chave(){return"ve-d-"+(conta?conta.nick.toLowerCase():"visita")}
 function carrega(){var v=novo(),d=jason(ler(chave()))||{};for(var k in v)if(!d[k])d[k]=v[k];D=d}
 function junta(a,b){
   var v=novo(),r=novo(),k,i,n=(b.t||0)>(a.t||0)?b:a;for(k in v){if(!a[k])a[k]=v[k];if(!b[k])b[k]=v[k]}
   for(k in a.feitas)r.feitas[k]=1;for(k in b.feitas)r.feitas[k]=1;
   for(k in a.dias)r.dias[k]=a.dias[k];for(k in b.dias)r.dias[k]=Math.max(r.dias[k]||0,b.dias[k]);
-  r.erros=n.erros;for(k in a.st)r.st[k]=a.st[k];for(k in b.st)r.st[k]=b.st[k];for(k in n.st)r.st[k]=n.st[k];
+  r.enc=encJunta(a.enc,b.enc,n===b?b.enc:a.enc);r.erros=n.erros;for(k in a.st)r.st[k]=a.st[k];for(k in b.st)r.st[k]=b.st[k];for(k in n.st)r.st[k]=n.st[k];
   r.sim=a.sim.length>b.sim.length?a.sim:b.sim;r.reds=(a.reds||[]).length>(b.reds||[]).length?a.reds:b.reds||[];r.inicio=n.inicio||a.inicio||b.inicio;r.testou=a.testou||b.testou;r.t=Math.max(a.t,b.t);return r}
 function guarda(){D.t=new Date().getTime();gravar(chave(),JSON.stringify(D));if(conta){clearTimeout(relogio);relogio=setTimeout(envia,4000)}}
 function pede(o,f){
@@ -361,6 +363,7 @@ function inicio(){
   quadro("Ler e escrever","Do começo, no método Paulo Freire. "+alfaFeitas()+" de "+ALFA.l.length,alfa,IQ.abc,gr);
   quadro("Conta armada","As quatro contas, um passo por vez",function(){contas()},IC.mat,gr);
   quadro("Treinar contas","Contas novas toda vez",treinos,IQ.treino,gr);
+  quadro("Prova do Encceja",encTotal().toLocaleString("pt-BR")+" questões da prova que dá o certificado",encceja,IQ.prova,gr);
   quadro("Vestibular",VEST.length+" questões do ENEM e da FUVEST",vestibular,IQ.prova,gr);
   quadro("Simulado","Todas as matérias, como na prova",simulados,IQ.relogio,gr);
   quadro("Redação","Passo a passo e com nota",redacao,IQ.red,gr);
@@ -382,7 +385,7 @@ function prova(v){
   el("h2","Pela prova: Encceja");el("p","É uma prova do governo federal, uma vez por ano. Para o "+NN[v].toLowerCase()+", a idade mínima é "+(v?18:15)+" anos no dia da prova. São quatro provas e uma redação. A inscrição é pela internet, no site do Inep.");
   if(v)el("p","Quem tem 18 anos ou mais pode tentar direto o ensino médio, mesmo sem o certificado do fundamental. Com o ensino médio concluído, dá para usar o ENEM para entrar na faculdade.");
   el("p","Se passar só em algumas áreas, você guarda esse resultado e refaz apenas as que faltaram.");
-  el("h2","Antes de ir");el("p","Faça um simulado e escreva uma redação. Chegue com calma: você já mostrou que sabe.");bt("Fazer um simulado","p",function(){simulado(v)})
+  el("h2","Antes de ir");el("p","Faça um simulado e escreva uma redação. Chegue com calma: você já mostrou que sabe.");bt("Treinar com questões do Encceja","p",encceja);bt("Fazer um simulado","",function(){simulado(v)})
 }
 function progresso(){
   limpa("Meu progresso",progresso);bt("Voltar","",inicio);el("h1","Meu progresso");var i,p,ex=0,k,v,g,f=el("section","","folha");
@@ -784,6 +787,87 @@ var MOTIVOS=[
 ["Portas abertas","Com o certificado, dá para fazer curso técnico, concurso ou faculdade. O ENEM também não tem idade máxima."],
 ["Um sonho que ficou para trás","Muita gente parou para trabalhar ou cuidar da família. Concluir agora é por você."]];
 function link(t,u,pai){var a=el("a",t,"",pai);a.href=u;a.target="_blank";a.rel="noopener";return a}
+/* ---- Prova do Encceja: questões oficiais, por nível e matéria. Os arquivos ficam em encceja/ e só baixam quando a pessoa abre ---- */
+var ENC=[["f",0,[["lin","Linguagens","por",/*NENC0*/],["mat","Matemática","mat",/*NENC1*/],["cie","Ciências Naturais","cie",/*NENC2*/],["hum","História e Geografia","his",/*NENC3*/]]],["m",1,[["lin","Linguagens","por",/*NENC4*/],["mat","Matemática","mat",/*NENC5*/],["cie","Ciências da Natureza","cie",/*NENC6*/],["hum","Ciências Humanas","his",/*NENC7*/]]]],EQ={};
+function encTotal(){var t=0;for(var v=0;v<2;v++)for(var i=0;i<4;i++)t+=ENC[v][2][i][3];return t}
+/* placar: um algarismo por questão. 0 não fez, 1 acertou, 2 errou */
+function encConta(k,c){return(D.enc[k]||"").split(c).length-1}
+function encMarca(k,i,ok){var s=D.enc[k]||"";while(s.length<=i)s+="0";D.enc[k]=s.slice(0,i)+(ok?"1":"2")+s.slice(i+1);marca({},ok,false)}
+function encJunta(a,b,n){var r={},k,i,x,y,z;for(k in a)r[k]=a[k];for(k in b){x=r[k]||"";y=b[k];z="";for(i=0;i<Math.max(x.length,y.length);i++){var p=x.charAt(i)||"0",q=y.charAt(i)||"0";z+=p==="0"?q:q==="0"?p:n===b?q:p}r[k]=z}return r}
+function encceja(){
+  limpa("Prova do Encceja",encceja);bt("Voltar","",inicio);el("h1","Prova do Encceja");
+  el("p","São "+encTotal().toLocaleString("pt-BR")+" questões que caíram de verdade na prova que dá o certificado. Escolha a matéria do seu nível.");
+  for(var v=0;v<2;v++){el("h2",NN[v]);var g=el("div","","ic");for(var i=0;i<4;i++)(function(n,m){
+    var k=n+"-"+m[0],b=bt("","l",function(){encMateria(k)},g);desenho(IC[m[2]],b);var t=el("span",m[1],"",b),f=encConta(k,"1")+encConta(k,"2");el("small",(f?f+" de ":"")+m[3]+(f?" feitas":" questões"),"",t)})(ENC[v][0],ENC[v][2][i])}
+  bt("Como fazer a prova de verdade","",function(){prova(proxima()&&nv(proxima().s)?1:0)});
+  el("p","Fonte: provas e gabaritos oficiais do Inep, de 2002, 2007 e 2017 a 2020. Este site não tem ligação com o Inep.","dica")
+}
+function encInfo(k){var v=k.charAt(0)==="m"?1:0,i;for(i=0;i<4;i++)if(ENC[v][2][i][0]===k.slice(2))return{v:v,t:ENC[v][2][i][1],m:ENC[v][2][i][2],n:ENC[v][2][i][3]}}
+/* baixa as questões da matéria uma vez e desenha a tela, se a pessoa ainda estiver nela */
+function encAbre(k,f){
+  if(EQ[k]){f(EQ[k]);return}
+  var p=el("p","Buscando as questões…");p.setAttribute("role","status");var x=new XMLHttpRequest();x.open("GET","encceja/"+k+".json?v=/*VS*/");x.timeout=60000;
+  function ruim(){if(!p.parentNode)return;p.innerHTML="";el("span","Não deu para buscar as questões. Confira a internet.","",p);bt("Tentar de novo","p",function(){p.parentNode.removeChild(p);this.parentNode.removeChild(this);encAbre(k,f)})}
+  x.onload=function(){var d=x.status===200&&jason(x.responseText);if(!d){ruim();return}EQ[k]=d;if(p.parentNode){p.parentNode.removeChild(p);f(d)}};x.onerror=x.ontimeout=ruim;x.send()}
+function encMateria(k){
+  var o=encInfo(k);limpa(o.t,function(){encMateria(k)});bt("Voltar","",encceja);el("h1",o.t);el("p","Encceja, "+NN[o.v].toLowerCase());
+  var c=encConta(k,"1"),e=encConta(k,"2"),f=el("section","","folha");barra((c+e)+" de "+o.n+" questões feitas",c+e,o.n,f);if(c+e)el("p","Você acertou "+c+", ou "+Math.round(100*c/(c+e))+"%.","",f);
+  menu("Treinar 10 questões","A resposta aparece na hora. Se errar, uma lição ajuda",function(){encTreino(k,0)});
+  menu("Fazer uma prova","30 questões, como no dia. A correção sai no final",function(){encProva(k)});
+  if(e)menu("Refazer as que errei",e+(e>1?" questões esperando":" questão esperando")+" uma nova tentativa",function(){encTreino(k,1)})}
+/* escolhe n questões: primeiro as que a pessoa ainda não fez */
+function encSorteia(k,q,n,erradas){var s=D.enc[k]||"",a=[],b=[],i,c;for(i=0;i<q.length;i++){c=s.charAt(i)||"0";if(erradas){if(c==="2")a.push(i)}else(c==="0"?a:b).push(i)}
+  a=mistura(a).slice(0,n);return erradas?a:a.concat(mistura(b).slice(0,n-a.length))}
+/* texto da questão: parágrafos e imagens; tocar na imagem abre grande */
+function encTexto(t,pai){
+  var b=t.split(/\n\n+/),i,m,p;for(i=0;i<b.length;i++){m=/^!\[([^\]]*)\]\(([^)\s]+)\)$/.exec(b[i].trim());
+    if(m)encImg(m[2],m[1],pai);else{p=el("p","","",pai);b[i].split("\n").forEach(function(l,j){if(j)el("br","","",p);p.appendChild(document.createTextNode(l.replace(/!\[[^\]]*\]\([^)]*\)/g,"")))});(b[i].match(/\]\(([^)\s]+)\)/g)||[]).forEach(function(z){encImg(z.slice(2,-1),"",pai)})}}}
+function encImg(src,alt,pai){
+  var b=bt("","enci",function(){encGrande(im)},pai),im=el("img","","",b);im.loading="lazy";im.alt=alt||"Imagem da questão";im.src="encceja/img/"+src;b.title="Tocar para ampliar";el("small","Tocar para ampliar","",b);return b}
+function encGrande(im){
+  if(!window.HTMLDialogElement){window.open(im.src);return}
+  var d=el("dialog","","encg",document.body);d.setAttribute("aria-label","Imagem ampliada");bt("Fechar","p",function(){d.close()},d);var r=el("div","","",d),g=el("img","","",r);g.src=im.src;g.alt=im.alt;d.addEventListener("close",function(){document.body.removeChild(d)});d.showModal()}
+/* a lição que pode ajudar, aberta ali mesmo */
+function encLicao(q,pai){
+  var l=null,i;for(i=0;q.l&&i<LICOES.length;i++)if(id(LICOES[i])===q.l)l=LICOES[i];if(!l)return;
+  var cx=null,b=bt("Ver uma lição que pode ajudar: "+l.t,"ajb",function(){
+    if(cx){var a=cx.style.display==="none";cx.style.display=a?"":"none";b.setAttribute("aria-expanded",a);return}
+    b.setAttribute("aria-expanded","true");cx=el("div","","aj");pai.insertBefore(cx,b.nextSibling);el("h3",l.t,"",cx);for(var j=0;j<l.x.length;j++)el("p",l.x[j],"",cx);
+    var ex=el("div","","ex",cx);el("b","Exemplo: ","",ex);el("span",l.e,"",ex);som([l.t].concat(l.x,[l.e]).join(". "),cx,"Ouvir a lição");bt("Abrir a lição com exercícios","",function(){licao(l)},cx)},pai);b.setAttribute("aria-expanded","false")}
+var LT=["A","B","C","D"];
+function encOpcao(q,j,d){var b=bt(LT[j]+") "+(q.o[j]||""),"l",null,d);if(q.g&&q.g[j]){var im=el("img","","",b);im.loading="lazy";im.alt="Imagem da alternativa "+LT[j];im.src="encceja/img/"+q.g[j]}return b}
+function encCaixa(q,i){var d=el("div","","q enc"),h=el("p",(i+1)+".","num",d);h.id="pg"+i;d.setAttribute("role","group");d.setAttribute("aria-label","Questão "+(i+1));encTexto(q.p,d);return d}
+function encTreino(k,erradas){
+  var o=encInfo(k),t=erradas?"Refazer as que errei":"Treino do Encceja";limpa(t,function(){encTreino(k,erradas)});bt("Voltar","",function(){encMateria(k)});el("h1",erradas?t:o.t);
+  encAbre(k,function(Q){
+    var e=encSorteia(k,Q,10,erradas),r=0,c=0;if(!e.length){el("p","Nada para refazer agora. Muito bem!");return}
+    el("p",e.length+(e.length>1?" questões":" questão")+" do Encceja, "+NN[o.v].toLowerCase()+". Leia com calma.");
+    e.forEach(function(x,i){var q=Q[x],d=encCaixa(q,i),bs=[],j,m=q.l&&q.l.replace(/^\d+/,"").slice(0,3)||o.m;
+      function op(j){var b=encOpcao(q,j,d);b.onclick=function(){
+        var ok=j===q.c;for(var z=0;z<4;z++){bs[z].disabled=true;if(z===q.c)bs[z].className="l ok"}if(!ok)b.className="l no";
+        el("b",ok?"Certo!":ANIMO[i%3]+"A resposta é a letra "+LT[q.c]+".","",s);if(!ok)encLicao(q,d);d.appendChild(fo);encMarca(k,x,ok);r++;if(ok)c++;if(r===e.length)fim()};bs.push(b)}
+      for(j=0;j<4;j++)op(j);var s=el("p","","",d);s.setAttribute("role","status");ajuda(d,m,q.p.replace(/!\[([^\]]*)\]\([^)]*\)/g,"$1")+" . "+q.o.join(" . "));var fo=el("p",q.f+".","dica",d)});
+    function fim(){el("h2","Você acertou "+c+" de "+e.length);el("p",c>=e.length*.7?"Muito bem! Continue assim.":"Bom treino. Veja as lições das que errou e tente outra vez.");
+      bt("Mais 10 questões","p",function(){encTreino(k,0)});if(encConta(k,"2"))bt("Refazer as que errei","",function(){encTreino(k,1)});bt("Escolher outra matéria","",encceja)}})}
+function encProva(k){
+  var o=encInfo(k);limpa("Prova do Encceja",function(){encProva(k)});bt("Voltar","",function(){encMateria(k)});el("h1","Prova: "+o.t);
+  encAbre(k,function(Q){
+    var e=encSorteia(k,Q,30,0),esc=[];el("p","São 30 questões do "+NN[o.v].toLowerCase()+". A correção sai no final. Não tem relógio, e pode trocar a resposta antes de terminar.");
+    e.forEach(function(x,i){var q=Q[x],d=encCaixa(q,i),bs=[],j;
+      function op(j){var b=encOpcao(q,j,d);b.setAttribute("aria-pressed","false");b.onclick=function(){for(var z=0;z<4;z++){bs[z].className="l";bs[z].setAttribute("aria-pressed","false")}b.className="l sel";b.setAttribute("aria-pressed","true");esc[i]=j;av.innerHTML=""};bs.push(b)}
+      for(j=0;j<4;j++)op(j);el("p",q.f+".","dica",d)});
+    var av=el("p","","erro");av.setAttribute("role","status");
+    bt("Terminar e corrigir","p",function(){
+      var f=0,z,c=0;for(z=0;z<e.length;z++)if(esc[z]===undefined)f++;
+      if(f&&!av.innerHTML){el("span",(f>1?"Faltam "+f+" questões.":"Falta 1 questão.")+" Toque de novo para terminar assim mesmo.","",av);return}
+      for(z=0;z<e.length;z++){if(esc[z]===Q[e[z]].c)c++;if(esc[z]!==undefined)encMarca(k,e[z],esc[z]===Q[e[z]].c)}
+      encResultado(k,Q,e,esc,c)})})}
+function encResultado(k,Q,e,esc,c){
+  var o=encInfo(k);limpa("Resultado",function(){encResultado(k,Q,e,esc,c)});bt("Voltar","",function(){encMateria(k)});el("h1","Você acertou "+c+" de "+e.length);
+  el("p",o.t+", "+NN[o.v].toLowerCase()+". "+(c>=e.length*.8?"Excelente resultado!":c>=e.length*.6?"Muito bom. Reveja as que errou.":"Bom treino. Agora você sabe o que estudar primeiro."));
+  bt("Fazer outra prova","p",function(){encProva(k)});bt("Escolher outra matéria","",encceja);if(c<e.length)el("h2","Para revisar");
+  for(var i=0;i<e.length;i++){var q=Q[e[i]];if(esc[i]===q.c)continue;var d=encCaixa(q,i);el("p",esc[i]===undefined?"Ficou em branco.":"Você marcou: "+LT[esc[i]]+") "+(q.o[esc[i]]||""),"",d);var b=encOpcao(q,q.c,d);b.disabled=true;b.className="l ok";encLicao(q,d);el("p",q.f+".","dica",d)}}
+
 /* ---- experimentar sem conta: 5 perguntas que não estão nas lições; nada fica guardado ---- */
 var PROVA5=[
 ["Básica","Qual palavra está escrita do jeito certo?","Cabeça","Cabessa","Cabesa","Entre vogais, o som de S forte pode ser escrito com Ç: cabeça."],
@@ -811,7 +895,7 @@ function apresenta(){
   f=el("section","","folha",g);el("h3","Ensino fundamental, 5ª à 8ª série","",f);el("p",nivel(0).filter(function(l){return l.s>4}).length+" lições de português, matemática, ciências, história, geografia e inglês. Cada uma tem uma parte para se aprofundar.","",f);
   f=el("section","","folha",g);el("h3","Ensino médio, 1º ao 3º ano","",f);el("p",nivel(1).length+" lições de português, matemática, biologia, física, química, história, geografia, filosofia, sociologia e inglês.","",f);
   f=el("section","","folha",g);el("h3","Redação com nota","",f);el("p","Oito passos com exemplos, ajuda para montar o texto e correção com nota até 1.000.","",f);
-  f=el("section","","folha",g);el("h3","Treino para a prova","",f);el("p","Contas novas toda vez, simulados e "+VEST.length+" questões reais do ENEM e da FUVEST, com a solução explicada.","",f);
+  f=el("section","","folha",g);el("h3","Treino para a prova","",f);el("p","Contas novas toda vez, simulados, "+encTotal().toLocaleString("pt-BR")+" questões reais do Encceja e "+VEST.length+" do ENEM e da FUVEST.","",f);
   el("h2","Como funciona");
   var p=["Crie sua conta. Só pede nome, usuário, celular, cidade, e-mail e senha.","Faça lições curtas: uma explicação simples, um exemplo e quatro perguntas, corrigidas na hora.","Ficou com dúvida? Pergunte ali mesmo e veja a resposta na hora. Errou? O site explica e guarda a pergunta para revisar.","Quando você chega a 90% de acertos, ele indica a hora de tentar a prova oficial."];
   f=el("ol","","folha passos");for(i=0;i<4;i++)el("li",p[i],"",f);
