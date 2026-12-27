@@ -105,7 +105,7 @@ html[data-ler] .lendo{outline:4px solid var(--foco);outline-offset:4px}
 <a class="pular" href="#tela">Pular para o conteúdo</a>
 <header><div class="w"><b><img src="logo.svg" alt="" width="40" height="40">Estuda Legal</b><div><button id="bacess" type="button">Acessibilidade</button><button id="bconta" type="button">Entrar</button></div></div></header>
 <main class="w" id="tela" tabindex="-1" style="outline:0"></main>
-<footer><div class="w"><span id="salvo" role="status"></span><br><span>© 2026 Estuda Legal. Todos os direitos reservados.</span><br><span class="versao">Si v035 - Pla v<span id="vp">012</span></span><br><button id="sobre" type="button">Sobre o curso</button><button id="cont" type="button">Contato</button><button id="priv" type="button">Privacidade</button> <a class="hub" href="https://estudaevai.com.br/">Mais sites</a></div></footer>
+<footer><div class="w"><span id="salvo" role="status"></span><br><span>© 2026 Estuda Legal. Todos os direitos reservados.</span><br><span class="versao">Si v036 - Pla v<span id="vp">012</span></span><br><button id="sobre" type="button">Sobre o curso</button><button id="cont" type="button">Contato</button><button id="priv" type="button">Privacidade</button> <a class="hub" href="https://estudaevai.com.br/">Mais sites</a></div></footer>
 <script>
 // Cada pergunta: [pergunta, resposta certa, errada, errada, explicação]. O site embaralha as respostas.
 var LICOES = [
@@ -1743,6 +1743,7 @@ function inicio(){
   quadro("Treinar contas","Contas novas toda vez",treinos,IQ.treino,gr);
   quadro("Prova do Encceja",encTotal().toLocaleString("pt-BR")+" questões da prova que dá o certificado",encceja,IQ.prova,gr);
   quadro("Vestibular",VTOT+" questões do ENEM e da FUVEST",vestibular,IQ.prova,gr);
+  quadro("Treino para concurso",CTOT+" questões de português e matemática",concurso,IQ.prova,gr);
   quadro("Simulado","Todas as matérias, como na prova",simulados,IQ.relogio,gr);
   quadro("Redação","Passo a passo e com nota",redacao,IQ.red,gr);
   for(var s=1;s<=11;s++){if(s===1||s===5||s===9)el("h2",{1:"Primeiras séries, 1ª à 4ª",5:"Ensino fundamental, 5ª à 8ª",9:NN[1]}[s]);bserie(s)}
@@ -1855,19 +1856,22 @@ function revisar(){
   if(!qs.length){el("p","Nada para revisar agora. Muito bem!");return}
   el("p","Quando você acerta, a pergunta sai daqui.");
   rodada(qs,false,function(c){el("h2","Você acertou "+c+" de "+qs.length);bt(D.erros.length?"Revisar mais":"Página inicial","p",D.erros.length?revisar:inicio)})}
-/* 45 questões vêm no site; as outras 200 ficam em vestibular/enem.json e só baixam quando a pessoa abre */
-var VTOT=245,VJA=false;
+/* 45 questões vêm no site; as outras ficam em vestibular/enem.json e só baixam quando a pessoa abre.
+   As de concurso têm o campo f (fonte) e aparecem em "Treino para concurso". Chave da lista: "mat" = vestibular, "c-mat" = concurso */
+var VTOT=439,CTOT=86,VJA=false;
 function vestBusca(f,ruim){
   if(VJA){f();return}
-  var x=new XMLHttpRequest();x.open("GET","vestibular/enem.json?v=0035");x.timeout=60000;
+  var x=new XMLHttpRequest();x.open("GET","vestibular/enem.json?v=0036");x.timeout=60000;
   x.onload=function(){var d=x.status===200&&jason(x.responseText);if(!d){ruim();return}if(!VJA){VJA=true;VEST=VEST.concat(d)}f()};x.onerror=x.ontimeout=ruim;x.send()}
 function vestAbre(f){
   if(VJA){f();return}
   var p=el("p","Buscando as questões…");p.setAttribute("role","status");
-  vestBusca(function(){if(p.parentNode){p.parentNode.removeChild(p);f()}},function(){if(p.parentNode){p.parentNode.removeChild(p);el("p","Sem internet agora: aqui estão só as questões que já vêm no curso.","dica");f()}})}
-function vestNome(v){var n=v.id.split("-"),k=n.length>3?n[2]:"";return n[0]+" "+n[1]+(k==="belem"?" (Belém)":k==="reaplicacao"||k==="ppl"?" (2ª aplicação)":"")}
+  vestBusca(function(){if(p.parentNode){p.parentNode.removeChild(p);f()}},function(){if(p.parentNode){p.parentNode.removeChild(p);el("p","Sem internet agora: aqui estão só as questões que já vêm no curso. As outras aparecem quando a internet voltar.","dica");f()}})}
+function vestK(v){return(v.f?"c-":"")+v.m}
+function vestTit(k){return k.indexOf("c-")?NOME[k]:NOME[k.slice(2)]+" de concurso"}
+function vestNome(v){if(v.f)return v.f.split(" · ")[0];var n=v.id.split("-"),k=n.length>3?n[2]:"";return n[0]+" "+n[1]+(k==="belem"?" (Belém)":k==="reaplicacao"||k==="ppl"?" (2ª aplicação)":"")}
 function vestNum(v){return v.id.split("-").pop()}
-function vestLista(m){return VEST.filter(function(v){return v.m===m})}
+function vestLista(k){return VEST.filter(function(v){return vestK(v)===k})}
 function vestFeitas(a){return a.filter(function(v){return D.feitas["V"+v.id]}).length}
 function vestibular(){
   limpa("Vestibular",vestibular);bt("Voltar","",inicio);el("h1","Questões de vestibular");
@@ -1876,18 +1880,27 @@ function vestibular(){
     ["por","mat","cie","bio","fis","qui","his","geo","soc"].forEach(function(m){var a=vestLista(m),f=vestFeitas(a);if(!a.length)return;
       var b=bt("","l",function(){vestMateria(m)},g);if(IC[m])desenho(IC[m],b);var t=el("span",NOME[m],"",b);el("small",(f?f+" de ":"")+a.length+(f?" feitas":a.length>1?" questões":" questão"),"",t)});
     el("p","Fonte: provas e gabaritos oficiais do Inep e da FUVEST. Este site não tem ligação com eles.","dica")})}
+function concurso(){
+  limpa("Treino para concurso",concurso);bt("Voltar","",inicio);el("h1","Treino para concurso");
+  el("p","São questões que caíram em concursos de nível fundamental e médio. Leia com calma. Errar aqui é normal: a solução vem explicada.");
+  vestAbre(function(){el("h2","Escolha a matéria");var g=el("div","","ic");
+    ["c-por","c-mat"].forEach(function(k){var a=vestLista(k),f=vestFeitas(a),m=k.slice(2);if(!a.length)return;
+      var b=bt("","l",function(){vestMateria(k)},g);if(IC[m])desenho(IC[m],b);var t=el("span",NOME[m],"",b);el("small",(f?f+" de ":"")+a.length+(f?" feitas":" questões"),"",t)});
+    el("p","Fonte: provas de concursos públicos do estado de São Paulo. Este site não tem ligação com os órgãos nem com as bancas.","dica")})}
 function vestMateria(m){
-  limpa(NOME[m],function(){vestMateria(m)});bt("Voltar","",vestibular);el("h1",NOME[m]);
+  limpa(vestTit(m),function(){vestMateria(m)});bt("Voltar","",m.indexOf("c-")?vestibular:concurso);el("h1",vestTit(m));
   vestAbre(function(){var a=vestLista(m),f=vestFeitas(a),c=el("section","","folha");barra(f+" de "+a.length+" questões feitas",f,a.length,c);
     var p=vestProxima(m);if(p)bt(f?"Continuar de onde parei":"Começar","p",function(){umVest(p)});
-    for(var j=0;j<2;j++){var l=a.filter(function(v){return v.n===j});if(l.length)el("h2",j?"Um pouco mais difíceis":"Para começar");l.forEach(function(v){
-      var b=bt(vestNome(v)+", questão "+vestNum(v),"l",function(){umVest(v)});if(D.feitas["V"+v.id])el("small","feita ✔","",b)})}})}
-function vestProxima(m){for(var j=0;j<2;j++)for(var i=0;i<VEST.length;i++)if(VEST[i].m===m&&VEST[i].n===j&&!D.feitas["V"+VEST[i].id])return VEST[i];return null}
+    var vt=bt("Ver a lista de questões","",function(){vt.parentNode.removeChild(vt);var h1;
+      for(var j=0;j<2;j++){var l=a.filter(function(v){return v.n===j});if(l.length){var h=el("h2",j?"Um pouco mais difíceis":"Para começar");if(!h1){h1=h;h.tabIndex=-1}}l.forEach(function(v){
+        var b=bt(vestNome(v)+", questão "+vestNum(v),"l",function(){umVest(v)});if(D.feitas["V"+v.id])el("small","feita ✔","",b)})}
+      if(h1)h1.focus()})})}
+function vestProxima(m){for(var j=0;j<2;j++)for(var i=0;i<VEST.length;i++)if(vestK(VEST[i])===m&&VEST[i].n===j&&!D.feitas["V"+VEST[i].id])return VEST[i];return null}
 function umVest(v){
-  limpa(vestNome(v),function(){umVest(v)});bt("Voltar","",function(){vestMateria(v.m)});el("h1",vestNome(v));el("p",NOME[v.m]);
-  rodada([doVest(v)],false,function(){D.feitas["V"+v.id]=1;guarda();var p=vestProxima(v.m);
-    if(p)bt("Próxima questão","p",function(){umVest(p)});else{el("p","Você fez todas as questões de "+NOME[v.m]+". Muito bem!");bt("Escolher outra matéria","p",vestibular)}});
-  el("p","Fonte: prova oficial "+vestNome(v)+", questão "+vestNum(v)+".","dica")}
+  limpa(vestNome(v),function(){umVest(v)});bt("Voltar","",function(){vestMateria(vestK(v))});el("h1",vestNome(v));el("p",vestTit(vestK(v)));
+  rodada([doVest(v)],false,function(){D.feitas["V"+v.id]=1;guarda();var p=vestProxima(vestK(v));
+    if(p)bt("Próxima questão","p",function(){umVest(p)});else{el("p","Você fez todas as questões de "+vestTit(vestK(v))+". Muito bem!");bt("Escolher outra matéria","p",v.f?concurso:vestibular)}});
+  el("p","Fonte: prova oficial "+vestNome(v)+(v.f?", banca "+v.f.split(" · ")[1]:"")+", questão "+vestNum(v)+".","dica")}
 function simulados(){
   limpa("Simulado",simulados);bt("Voltar","",inicio);el("h1","Simulado");el("p","Escolha o nível. Pode fazer quantas vezes quiser: as perguntas mudam.");
   menu(NN[0],"30 perguntas, 5 de cada matéria",function(){simulado(0)});menu(NN[1],"36 perguntas, 4 de cada matéria",function(){simulado(1)})}
@@ -2271,7 +2284,7 @@ function encInfo(k){var v=k.charAt(0)==="m"?1:0,i;for(i=0;i<4;i++)if(ENC[v][2][i
 /* baixa as questões da matéria uma vez e desenha a tela, se a pessoa ainda estiver nela */
 function encAbre(k,f){
   if(EQ[k]){f(EQ[k]);return}
-  var p=el("p","Buscando as questões…");p.setAttribute("role","status");var x=new XMLHttpRequest();x.open("GET","encceja/"+k+".json?v=0035");x.timeout=60000;
+  var p=el("p","Buscando as questões…");p.setAttribute("role","status");var x=new XMLHttpRequest();x.open("GET","encceja/"+k+".json?v=0036");x.timeout=60000;
   function ruim(){if(!p.parentNode)return;p.innerHTML="";el("span","Não deu para buscar as questões. Confira a internet.","",p);bt("Tentar de novo","p",function(){p.parentNode.removeChild(p);this.parentNode.removeChild(this);encAbre(k,f)})}
   x.onload=function(){var d=x.status===200&&jason(x.responseText);if(!d){ruim();return}EQ[k]=d;if(p.parentNode){p.parentNode.removeChild(p);f(d)}};x.onerror=x.ontimeout=ruim;x.send()}
 function encMateria(k){
@@ -2360,7 +2373,7 @@ function apresenta(){
   f=el("section","","folha",g);el("h3","Ensino fundamental, 5ª à 8ª série","",f);el("p",nivel(0).filter(function(l){return l.s>4}).length+" lições de português, matemática, ciências, história, geografia e inglês. Cada uma tem uma parte para se aprofundar.","",f);
   f=el("section","","folha",g);el("h3","Ensino médio, 1º ao 3º ano","",f);el("p",nivel(1).length+" lições de português, matemática, biologia, física, química, história, geografia, filosofia, sociologia e inglês.","",f);
   f=el("section","","folha",g);el("h3","Redação com nota","",f);el("p","Oito passos com exemplos, ajuda para montar o texto e correção com nota até 1.000.","",f);
-  f=el("section","","folha",g);el("h3","Treino para a prova","",f);el("p","Contas novas toda vez, simulados, "+encTotal().toLocaleString("pt-BR")+" questões reais do Encceja e "+VTOT+" do ENEM e da FUVEST.","",f);
+  f=el("section","","folha",g);el("h3","Treino para a prova","",f);el("p","Contas novas toda vez, simulados, "+encTotal().toLocaleString("pt-BR")+" questões reais do Encceja, "+VTOT+" do ENEM e da FUVEST e "+CTOT+" de concurso.","",f);
   el("h2","Como funciona");
   var p=["Crie sua conta. Só pede nome, usuário, celular, cidade, e-mail e senha.","Faça lições curtas: uma explicação simples, um exemplo e quatro perguntas, corrigidas na hora.","Ficou com dúvida? Pergunte ali mesmo e veja a resposta na hora. Errou? O site explica e guarda a pergunta para revisar.","Quando você chega a 90% de acertos, ele indica a hora de tentar a prova oficial."];
   f=el("ol","","folha passos");for(i=0;i<4;i++)el("li",p[i],"",f);
