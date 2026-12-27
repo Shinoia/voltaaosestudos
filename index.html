@@ -105,7 +105,7 @@ html[data-ler] .lendo{outline:4px solid var(--foco);outline-offset:4px}
 <a class="pular" href="#tela">Pular para o conteúdo</a>
 <header><div class="w"><b><img src="logo.svg" alt="" width="40" height="40">Estuda Legal</b><div><button id="bacess" type="button">Acessibilidade</button><button id="bconta" type="button">Entrar</button></div></div></header>
 <main class="w" id="tela" tabindex="-1" style="outline:0"></main>
-<footer><div class="w"><span id="salvo" role="status"></span><br><span class="versao">Si v033 - Pla v<span id="vp">012</span></span><br><button id="sobre" type="button">Sobre o curso</button><button id="cont" type="button">Contato</button><button id="priv" type="button">Privacidade</button> <a class="hub" href="https://estudaevai.com.br/">Mais sites</a></div></footer>
+<footer><div class="w"><span id="salvo" role="status"></span><br><span class="versao">Si v034 - Pla v<span id="vp">012</span></span><br><button id="sobre" type="button">Sobre o curso</button><button id="cont" type="button">Contato</button><button id="priv" type="button">Privacidade</button> <a class="hub" href="https://estudaevai.com.br/">Mais sites</a></div></footer>
 <script>
 // Cada pergunta: [pergunta, resposta certa, errada, errada, explicação]. O site embaralha as respostas.
 var LICOES = [
@@ -2248,7 +2248,7 @@ function encInfo(k){var v=k.charAt(0)==="m"?1:0,i;for(i=0;i<4;i++)if(ENC[v][2][i
 /* baixa as questões da matéria uma vez e desenha a tela, se a pessoa ainda estiver nela */
 function encAbre(k,f){
   if(EQ[k]){f(EQ[k]);return}
-  var p=el("p","Buscando as questões…");p.setAttribute("role","status");var x=new XMLHttpRequest();x.open("GET","encceja/"+k+".json?v=0033");x.timeout=60000;
+  var p=el("p","Buscando as questões…");p.setAttribute("role","status");var x=new XMLHttpRequest();x.open("GET","encceja/"+k+".json?v=0034");x.timeout=60000;
   function ruim(){if(!p.parentNode)return;p.innerHTML="";el("span","Não deu para buscar as questões. Confira a internet.","",p);bt("Tentar de novo","p",function(){p.parentNode.removeChild(p);this.parentNode.removeChild(this);encAbre(k,f)})}
   x.onload=function(){var d=x.status===200&&jason(x.responseText);if(!d){ruim();return}EQ[k]=d;if(p.parentNode){p.parentNode.removeChild(p);f(d)}};x.onerror=x.ontimeout=ruim;x.send()}
 function encMateria(k){

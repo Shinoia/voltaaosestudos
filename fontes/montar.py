@@ -43,10 +43,12 @@ for a in AJ:
             n += 1; x = re.sub(NUM, lambda k: val(k[0]), m[1]).replace('×', '*').replace('÷', '/')
             if abs(eval(x) - float(val(m[2].rstrip('.')))) > 1e-9: raise SystemExit('ERRO ajuda: '+a[0]+': '+m[0])
 print('contas conferidas:', n, 'explicações completas:', completas)
-VS, VP = '0033', '0012'
+VS, VP = '0034', '0012'
 agora = datetime.datetime.now(zoneinfo.ZoneInfo('America/Sao_Paulo'))
 def bloco(d, h, v, xs): return [(d, h, v, t, x) for t, x in xs]
 LOG = bloco(agora.strftime('%d/%m/%Y'), agora.strftime('%H:%M'), VS+'-'+VP, [
+    ('Site', 'Página de erro: link e logo corrigidos')])
+LOG += bloco('27/12/2026', '01:30', '0033-0012', [
     ('Pedido', 'Pedido: mais lições e questões para a vida'),
     ('Criado', 'Ler e escrever: 400 lições, eram 240'),
     ('Criado', 'Textos e perguntas novos em todos os níveis'),
