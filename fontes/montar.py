@@ -43,10 +43,15 @@ for a in AJ:
             n += 1; x = re.sub(NUM, lambda k: val(k[0]), m[1]).replace('×', '*').replace('÷', '/')
             if abs(eval(x) - float(val(m[2].rstrip('.')))) > 1e-9: raise SystemExit('ERRO ajuda: '+a[0]+': '+m[0])
 print('contas conferidas:', n, 'explicações completas:', completas)
-VS, VP = '0034', '0012'
+VS, VP = '0035', '0012'
 agora = datetime.datetime.now(zoneinfo.ZoneInfo('America/Sao_Paulo'))
 def bloco(d, h, v, xs): return [(d, h, v, t, x) for t, x in xs]
 LOG = bloco(agora.strftime('%d/%m/%Y'), agora.strftime('%H:%M'), VS+'-'+VP, [
+    ('Pedido', 'Pedido: 200 questões fáceis do ENEM no curso'),
+    ('Criado', 'Mais 200 questões do ENEM com explicação simples'),
+    ('Site', 'Vestibular agora separado por matéria'),
+    ('Site', 'Aviso de direitos autorais no rodapé e no GitHub')])
+LOG += bloco('27/12/2026', '02:10', '0034-0012', [
     ('Site', 'Revisão em tela de celular, sem erro')])
 LOG += bloco('27/12/2026', '01:30', '0033-0012', [
     ('Pedido', 'Pedido: mais lições e questões para a vida'),
@@ -209,7 +214,7 @@ MAN = [
     ('Revisar perguntas', 'Guarda as perguntas erradas. Quando acerta, a pergunta sai da lista.'),
     ('Treinar contas', 'Escolha o assunto de matemática. As contas mudam toda vez.'),
     ('Prova do Encceja', 'Escolha a matéria, treine 10 questões ou faça uma prova de 30.'),
-    ('Questões de vestibular', 'Questões reais do ENEM e da FUVEST, com solução explicada.'),
+    ('Questões de vestibular', 'São 245 questões reais do ENEM e da FUVEST, por matéria, com solução explicada.'),
     ('Simulado', 'Do fundamental ou do médio, com todas as matérias. A correção aparece no final.'),
     ('Redação', 'Ensina em oito passos, ajuda a escrever e dá nota até 1.000.'),
     ('GEMINI_KEY', 'Chave da correção. Fica em Configurações do projeto, Propriedades do script.'),
@@ -235,6 +240,8 @@ for i, k in enumerate(['f-lin', 'f-mat', 'f-cie', 'f-hum', 'm-lin', 'm-mat', 'm-
     ids = {str(l['s'])+l['m']+l['t'] for l in L}; assert all(q.get('l') is None or q['l'] in ids for q in e), k
     assert h.count(f'/*NENC{i}*/') == 1; h = h.replace(f'/*NENC{i}*/', str(len(e)))
 for a, b in [('/*FUNDO*/', 'var FUNDO='+json.dumps({str(l['s'])+l['m']+l['t']: l['fu'] for l in L if 'fu' in l}, ensure_ascii=False, separators=(',', ':'))+';'), ('/*AJUDA*/', 'var AJUDA='+json.dumps(AJ, ensure_ascii=False, separators=(',', ':'))+';'), ('/*FONTE*/', fonte), ('/*LICOES*/', js), ('/*VS*/', VS), ('/*VS3*/', VS[-3:]), ('/*VP3*/', VP[-3:])]: h = h.replace(a, b)
+VN = json.load(open('/root/sites/voltaaosestudos/vestibular/enem.json', encoding='utf8')); assert len(VN) == 200 and all(len(set(q['a'])) == 5 and 0 <= q['c'] < 5 and q['e'] for q in VN)
+h = h.replace('/*VTOT*/', str(45 + len(VN)))
 open(B+'index.html', 'w', encoding='utf8').write(h)
 open(B+'demonstracao.html', 'w', encoding='utf8').write(h.replace('var DEMO=false', 'var DEMO=true'))
 g = open(B+'Codigo.modelo.gs', encoding='utf8').read()
