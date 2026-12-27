@@ -1,0 +1,19 @@
+121|Escreva o seu nome completo e o nome de quem deu esse nome a você.|Eu me chamo Maria da Silva. Quem escolheu foi minha avó.|5
+122|Conte em duas frases onde você nasceu e o que fazia quando era criança.|Nasci no sertão. Eu ajudava meu pai na roça.|6
+123|Escreva um recado para deixar na geladeira.|Mãe, fui para a escola. Volto às seis.|5
+124|Escreva um aviso ao patrão ou a um colega: hoje você vai chegar mais tarde.|Bom dia. O ônibus quebrou e chego às nove.|6
+125|Escreva cinco coisas que você precisa comprar.|óleo, arroz, sabão, café, ovo|4
+126|Escreva os passos de uma receita que você sabe de cor.|Misture os ovos e o leite. Junte o trigo. Leve ao forno.|8
+127|Escreva um começo de carta para alguém da família.|Querida irmã, estou com saudade. Aqui todos estão bem.|7
+128|Escreva um cartão de aniversário.|Feliz aniversário, Lúcia! Muita saúde e alegria.|5
+129|Escreva uma reclamação sobre a sua rua. Diga o problema e o que você pede.|A rua está sem luz há uma semana. Pedimos o conserto.|7
+130|Escreva um pedido para a escola ou a creche.|Peço uma vaga para o meu filho. Assino abaixo.|6
+131|Escreva três coisas que você sabe fazer no trabalho.|Sei cozinhar, limpar e cuidar de idosos.|5
+132|Escreva seu nome, sua cidade e sua profissão, como num formulário.|Nome: Rosa Lima. Cidade: Campinas. Profissão: costureira.|5
+133|Escreva uma pergunta que você faria antes de assinar um contrato.|Tem multa se eu sair antes do prazo?|4
+134|Escreva uma palavra importante para você e diga por quê.|Liberdade, porque agora eu leio sozinha.|5
+135|Escreva o que falta na sua rua e o que ela tem de bom.|Falta calçada. Mas os vizinhos são amigos.|6
+136|Escreva um sonho seu e o primeiro passo para chegar lá.|Quero abrir uma padaria. Primeiro vou fazer um curso.|7
+137|Escreva o começo de uma história para uma criança.|Era uma vez uma menina que falava com a chuva.|7
+138|Escreva sobre o seu dia, em duas frases.|Hoje acordei cedo. Aprendi uma palavra nova.|6
+139|Escreva o que mudou na sua vida depois que você começou a ler.|Agora leio a placa do ônibus sozinho.|5

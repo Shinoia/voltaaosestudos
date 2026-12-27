@@ -1,0 +1,95 @@
+141|O que ela compra na feira?|Banana, couve e ovo|Peixe e arroz|Roupa
+142|O que tinha acontecido com o ônibus?|Já tinha saído|Tinha quebrado|Estava vazio
+143|Quem deu água e comida?|Seu Antônio|O veterinário|Uma menina
+144|O que era posto no fim?|Cheiro-verde|Alho|Mandioca
+145|O que o irmão contou?|Que a chuva chegou|Que ia casar|Que perdeu o emprego
+146|Como ele voltou para casa?|Todo molhado|Bem seco|De táxi
+147|Quando seu Jorge levantou a mão?|Quando falaram de pão|Quando tocou o sinal|Quando choveu
+148|Quem rega a horta?|Os mais novos|A diretora|Ninguém
+149|Quem fez gol primeiro?|A rua de cima|A rua de baixo|O juiz
+150|Como o sofá entrou?|Pela janela|Pelo telhado|Desmontado
+151|Por que é perigoso ter vidros iguais?|Dá para confundir|Ocupam espaço|Custam caro
+152|Que pista ajudou a descobrir?|A música alta na casa ao lado|O sabor do bolo|A cor da porta
+153|Quem pega os peixes?|Tião|Zé|O barqueiro
+154|O que aconteceu pouco depois?|Chamaram a senha dela|O banco fechou|Ela foi embora
+155|O que o mestre mandou prender?|O cinto|O cabelo|A escada
+156|O que estava escrito atrás da foto?|"Vera, três meses"|"Feliz Natal"|O preço
+157|Quanto o técnico cobrou?|Cem reais|Dois reais|Dez reais
+158|O que dizia o papel?|Obrigado por deixar tudo limpo|Limpe de novo|Procure o síndico
+159|Como o vizinho estava no outro mês?|Já contava piada|Tinha ido embora|Não falava nada
+161|O que acontece se pagar depois do dia 10?|Tem multa|Ganha desconto|Nada
+162|Por que ela fechou as torneiras?|Para ver se o medidor parava|Para economizar gás|Para dormir
+163|Em que dia vence?|Dia 5|Dia 60|Dia 15
+164|Quanto era o salário antes do desconto?|R$ 2.000,00|R$ 1.800,00|R$ 200,00
+165|Em que dia se paga o aluguel?|Todo dia 5|Todo dia 12|No Natal
+166|Onde guardar o remédio?|Longe do sol e das crianças|Na janela|No carro
+167|Por quantos dias tomar?|7 dias|2 dias|1 mês
+168|O que quer dizer "alto em açúcar"?|Tem muito açúcar|Não tem açúcar|É caro
+169|Quanto custou cada leite?|R$ 5,00|R$ 10,00|R$ 15,00
+170|De quanto tempo é a garantia?|Um ano|Um mês|Dez anos
+171|Qual é o último ônibus do dia útil?|8h|9h|6h
+172|O que levar para a festa?|A alegria|Um presente caro|Cadeira
+173|Onde entregar o currículo?|Na Rua Dois, 50|No banco|No posto
+174|O que o síndico pede?|Guardar água antes|Pagar a conta|Lavar a caixa
+175|Em que ano Joaquim nasceu?|1965|1956|1995
+176|Quem pagou o serviço?|Paulo Dias|João Reis|O portão
+177|Quanto pesa o pacote do arroz B?|5 quilos|1 quilo|25 quilos
+178|Quanto entrou no mês?|R$ 1.500,00|R$ 1.300,00|R$ 600,00
+179|De quem é a caderneta?|De Edite|Do médico|Da vizinha
+181|Como o som voltou?|Apertando o botão para cima|Comprando outro celular|Pondo na água
+182|Para que ligaram?|Para avisar a mudança da consulta|Para vender|Para cobrar
+183|Como ele chamou o José do pão?|José Padeiro|José Primo|José do Futebol
+184|O que a irmã fez?|Ligou na hora|Riu|Não leu
+185|Qual foi o combinado?|Áudio de até um minuto|Nunca mandar áudio|Só ligar à noite
+186|Quantas fotos ficaram?|Uma|Quarenta|Nenhuma
+187|O que piscou?|As luzes do aparelho|A televisão|O poste
+188|De quem era o primeiro resultado?|De um anúncio|Da prefeitura|Do posto
+189|Quem descobriu a senha?|O filho|Um ladrão|O banco
+190|O filho tinha pedido o dinheiro?|Não, era golpe|Sim|Só a metade
+191|Para quem era o pagamento?|Para o pedreiro Luís|Para Marcela|Para Dirce
+192|O que Moacir fez primeiro?|Desligou|Deu a senha|Foi ao banco
+193|O que a menina fez?|Sorriu|Chorou|Dormiu
+194|Qual é a profissão da tia?|Enfermeira|Cozinheira|Médica
+195|A que distância estava a rua errada?|Trezentos quilômetros|Três ruas|Trinta metros
+196|Em que dia ela avisou a loja?|No terceiro|No décimo|No mesmo dia
+197|Quem ajudou Sebastião?|A sobrinha|O patrão|O banco
+198|Onde ela deixa o celular agora?|Na cozinha|Na cama|No banheiro
+199|Quantas vezes até fazer sozinho?|Três|Uma|Dez
+201|Para que serve a conta com endereço?|Para mostrar onde mora|Para pagar|Para trocar por remédio
+202|Um carro bateu e há fogo. Que número ligar?|193|180|135
+203|Onde ele descobriu a pressão alta?|No posto|Em casa|No mercado
+204|O que o exame mostrou?|Diabetes|Gripe|Nada
+205|Quem precisa de reforço?|O adulto também|Só bebê|Ninguém
+206|O que Abel joga na praça?|Dominó|Futebol|Cartas
+207|Qual foi o resultado?|Ninguém teve dengue|Todos adoeceram|A rua alagou
+208|O que a moça respondeu?|Que é lei|Que é favor|Que ia demorar
+209|Quanto custa a ligação?|É de graça|Um real|Depende da hora
+210|O que ela pediu por escrito?|O nome na lista de espera|Dinheiro|Um emprego
+211|O que a firma fez no fim?|Assinou a carteira|Fechou|Demitiu Nívea
+212|Que número tira dúvida de aposentadoria?|135|190|180
+213|Quanto queriam cobrar no caixa?|8 reais|6 reais|14 reais
+214|O que o texto mostra?|Dá para conviver com a diferença|Todos são iguais|Ninguém se fala
+215|Célio não enxerga. O que ajuda?|Deixar que ele segure no seu braço|Puxar o braço dele|Gritar
+216|O que ficou para depois?|A praça|O asfalto|A creche
+217|Quantas pessoas assinaram?|Cinquenta|Seis|Cem
+218|Quantos anos ela tinha ao voltar?|58|18|85
+219|Quanto óleo juntaram?|Duzentos litros|Três litros|Vinte litros
+221|O que ela guardava todo dia?|Uma moeda|Um grão|Um ovo
+222|Onde se usa a resposta?|Na comida|No cabelo|Na parede
+223|O que seu Nestor falou?|Três tigres tristes|O rato roeu|Pinga a pipa
+224|O que aconteceu com o peixe no outro dia?|Ficou maior na conversa|Fugiu|Virou almoço
+225|O que a cigarra dava à formiga?|Alegria no trabalho|Comida|Dinheiro
+226|O que a lebre fez no meio da corrida?|Dormiu|Comeu|Voltou
+227|O que a história ensina?|O pequeno também pode ajudar|O forte ganha sempre|Rato é bravo
+228|Como são os pés do Curupira?|Virados para trás|Muito grandes|De peixe
+229|O que acontece com quem escuta a Iara?|Esquece o caminho|Fica rico|Pega mais peixe
+230|Onde ficam as xícaras novas?|No armário|Na mesa|No lixo
+231|O que a ponte fez no poema?|Sorriu|Caiu|Fechou
+232|O que a goteira faz na panela?|Um samba|Um furo|Uma sopa
+233|Quem foi Zumbi?|Um líder de Palmares|Um rei de Portugal|Um pintor
+234|Em que ano ele nasceu?|1921|1963|1912
+235|O que havia no lugar antes?|Uma padaria|Uma escola|Um banco
+236|Os dois pensam igual?|Não, mas cada um explica o porquê|Sim|Um deles não fala
+237|Por que conto é bom para começar?|Acaba em poucas páginas|É mais caro|Não tem palavras
+238|O que ela vai fazer com a próxima linha?|Escrever também|Apagar|Vender
+239|O que ele pede sobre os erros?|Que não repare|Que corrija|Que devolva

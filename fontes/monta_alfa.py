@@ -68,7 +68,10 @@ def constroi(D):
     for x in open(D+'alfa_perg.txt',encoding='utf8').read().splitlines():
         n,r=x.split('|',1);O['l'][int(n)-1]['y']=perg(r)
     O['l'][139].update(t='Revisão do nível 7',e='🏅',d='Revise o que aprendeu no nível 7. Depois vêm textos maiores, contas, celular, direitos e histórias.')
-    L=open(D+'alfa_novo.txt',encoding='utf8').read().splitlines();j=0
+    le=lambda f:[x.split('|',1) for x in open(D+f,encoding='utf8').read().splitlines()]
+    for n,r in le('alfa_escrita.txt'):
+        p,m,k=[y.strip() for y in r.split('|')];assert len(m.split())>=int(k),n;O['l'][int(n)-1]['w']=[p,m,int(k)]
+    L=sum([open(D+f,encoding='utf8').read().splitlines() for f in('alfa_novo.txt','alfa_vida1.txt','alfa_vida2.txt','alfa_vida3.txt')],[]);j=0
     while j<len(L):
         x=L[j]
         if x.startswith('= '): assert len(O['l'])%20==0,(x,len(O['l']));O['n'].append(x[2:]);j+=1;continue
@@ -79,11 +82,25 @@ def constroi(D):
         t,e,d=[y.strip() for y in x[2:].split('|')];l=dict(t=t,e=e,d=d,i=[])
         for y in L[j+1].split(';'):
             it=item(y,e)
-            if it[0].lower() in vistos: avis.append(('repetida',len(O['l'])+1,it[0],vistos[it[0].lower()]));continue
+            if len(O['l'])+1-vistos.get(it[0].lower(),1000 if len(O['l'])<240 else -99)<(1000 if len(O['l'])<240 else 40) and it[0].lower() in vistos: avis.append(('repetida',len(O['l'])+1,it[0],vistos[it[0].lower()]));continue
             vistos[it[0].lower()]=len(O['l'])+1;l['i'].append(it)
         assert L[j+2].startswith('> '),L[j+2]
         tx,r=L[j+2][2:].split(' | ',1);q=perg(r);l['x']=[tx.strip()]+q[0];l['y']=q[1:];O['l'].append(l);j+=3
-    assert len(O['l'])==240 and len(O['n'])==12,(len(O['l']),len(O['n']))
+        while j<len(L) and L[j][:2] in('W ','F ','E ','! '):
+            c,r=L[j][0],L[j][2:].strip();j+=1
+            if c=='!': l['h']=r
+            elif c=='W': p,m,k=[y.strip() for y in r.split('|')];assert len(m.split())>=int(k),r;l['w']=[p,m,int(k)]
+            elif c=='F':
+                a=[y.strip() for y in r.split('|')];l['f']=[a[0]]+[y.rsplit('=',1) for y in a[1:]];assert all(len(z)==2 and all(z) for z in l['f'][1:]),r
+            else:
+                l['r']=[]
+                for z in r.split(','):
+                    q=json.load(open('/root/sites/voltaaosestudos/encceja/f-%s.json'%z[:3],encoding='utf8'))[int(z[3:])];assert '![' not in q['p'] and not q.get('g');l['r'].append([q['p'],q['o'],q['c'],q['f']])
+    for n,r in le('alfa_curto.txt'):
+        l=O['l'][int(n)-1];assert not l.get('x') and not l.get('p'),n;t,r=r.split('|',1);q=perg(r);l['x']=[t]+q[0];l['y']=q[1:]
+    for n,r in le('alfa_perg2.txt'):
+        l=O['l'][int(n)-1];assert l.get('x'),n;l['y']=l.get('y',[])+perg(r)
+    assert len(O['l'])==400 and len(O['n'])==20,(len(O['l']),len(O['n']))
     for i,l in enumerate(O['l']): assert (i%20==19)==bool(l.get('p')),i+1; assert l.get('p') or len(l['i'])>=6,(i+1,l['t'],len(l['i']))
     # palavras para a "ficha da descoberta": só sílabas simples (consoante + vogal)
     def limpo(s): return ''.join(c for c in unicodedata.normalize('NFD',s) if not unicodedata.combining(c) or c=='\u0327')

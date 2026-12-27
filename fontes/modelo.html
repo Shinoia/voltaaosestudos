@@ -600,7 +600,7 @@ function tipoA(x){return/^Frase/.test(x[1])?"frase":/fam[ií]lia|vogais/i.test(x
 function alfaFeitas(n){var c=0;for(var i=0;i<ALFA.l.length;i++)if((n===undefined||Math.floor(i/20)===n)&&D.feitas["A"+i])c++;return c}
 function alfa(){
   limpa("Ler e escrever",alfa);bt("Voltar","",inicio);el("h1","Aprender a ler e escrever");
-  var t="Para quem ainda não lê ou lê com dificuldade. Começa pelas vogais e vai até ler textos, contas, mensagens e escrever a própria história, com palavras do dia a dia, no método Paulo Freire.";el("p",t);som(t);
+  var t="Para quem ainda não lê ou lê com dificuldade. Começa pelas vogais e vai até ler contos, contas e contratos, escrever cartas e pedidos e treinar para o Encceja, com palavras do dia a dia, no método Paulo Freire.";el("p",t);som(t);
   var p=-1,i;for(i=0;i<ALFA.l.length;i++)if(!D.feitas["A"+i]){p=i;break}
   if(p>=0)bt((alfaFeitas()?"Continuar: ":"Começar: ")+ALFA.l[p].t,"p",function(){alfaLicao(p)});else el("p","Você terminou o curso de ler e escrever. Parabéns!");
   barra(alfaFeitas()+" de "+ALFA.l.length+" lições feitas",alfaFeitas(),ALFA.l.length);
@@ -614,9 +614,10 @@ function alfaNivel(n){
 function alfaLicao(i){
   var l=ALFA.l[i],n=Math.floor(i/20);limpa(l.t,function(){alfaLicao(i)});bt("Voltar","",function(){alfaNivel(n)});
   var f=el("section","","folha"),k,x;el("p","Lição "+(i+1)+" de "+ALFA.l.length,"dica",f);el("h1",l.t,"",f);el("p",l.d,"",f);som(l.d,f,"Ouvir a lição");
-  if(l.i.length){el("h2",l.x?(i<120?"Palavras da notícia":"Palavras do texto"):"Leia e ouça");for(k=0;k<l.i.length;k++){x=l.i[k];var c=el("div","",tipoA(x)==="frase"?"carta fr":"carta");if(x[2]){var e=el("span",x[2],"emo",c);e.setAttribute("aria-hidden","true")}var d=el("div","","",c);el("b",x[0],"",d);if(tipoA(x)==="palavra"&&/-/.test(x[1]))el("span",x[1].replace(/-/g," - "),"sil",d);som(x[0],c)}}
-  if(l.x){el("h2",i<120?"Leia a notícia":"Leia o texto");f=el("section","","folha");el("p",l.x[0],"grande",f);som(l.x[0],f,"Ouvir o texto")}
+  if(l.i.length){el("h2",l.x&&i>99?(i<120?"Palavras da notícia":"Palavras do texto"):"Leia e ouça");for(k=0;k<l.i.length;k++){x=l.i[k];var c=el("div","",tipoA(x)==="frase"?"carta fr":"carta");if(x[2]){var e=el("span",x[2],"emo",c);e.setAttribute("aria-hidden","true")}var d=el("div","","",c);el("b",x[0],"",d);if(tipoA(x)==="palavra"&&/-/.test(x[1]))el("span",x[1].replace(/-/g," - "),"sil",d);som(x[0],c)}}
+  if(l.x){el("h2",i>99&&i<120?"Leia a notícia":"Leia o texto");f=el("section","","folha");el("p",l.x[0],"grande",f);som(l.x[0],f,"Ouvir o texto")}
   if(l.g)menu("Descobrir palavras","Junte as sílabas de "+ALFA.d[l.g]+" e forme outras",function(){alfaFicha(i)});
+  if(l.h){f=el("section","","aviso");el("h2","Para fazer hoje","",f);el("p",l.h,"",f);som(l.h,f)}
   bt("Fazer os exercícios","p",function(){alfaTreino(i)})
 }
 /* sorteia respostas erradas do mesmo tipo e do mesmo nível */
@@ -627,10 +628,16 @@ function outrosA(x,i,n){var t=tipoA(x),a=[],k,j,q,b=Math.floor(i/20)*20,v={};v[x
 var SIL=/^(ch|lh|nh|[bcdfgjlmnprstvxzç])([aeiou])$/;
 function familia(z){var m=SIL.exec(z);if(!m)return null;var v=/^[cg]$/.test(m[1])?(/[ei]/.test(m[2])?["e","i"]:["a","o","u"]):m[1]==="ç"?["a","o","u"]:["a","e","i","o","u"];return v.map(function(y){return m[1]+y})}
 function faltaA(x){var s=x[1].split("-"),r=[];for(var i=0;i<s.length;i++){var f=familia(s[i]);if(f&&f.length>2)r.push(i)}return r.length?r:null}
+/* palavras da frase que podem virar espaço em branco */
+function soLetras(w){return w.replace(/[.,!?;:"()]/g,"")}
+function vagos(x){var a=x[0].split(" "),r=[];for(var i=1;i<a.length;i++)if(/^[a-zà-ú]{4,}$/.test(soLetras(a[i]))&&a[i].indexOf(soLetras(a[i]))>=0)r.push(i);return a.length>2?r:[]}
+function outrasP(x,i,c){var v={},a=[],b=Math.floor(i/20)*20,k,j;v[c]=1;x[0].split(" ").forEach(function(w){v[soLetras(w).toLowerCase()]=1});
+  for(k=b;k<b+20;k++)for(j=0;j<ALFA.l[k].i.length;j++)if(tipoA(ALFA.l[k].i[j])==="frase")ALFA.l[k].i[j][0].split(" ").forEach(function(w){w=soLetras(w);if(!v[w]&&/^[a-zà-ú]{4,}$/.test(w)){v[w]=1;a.push(w)}});
+  return mistura(a).slice(0,2)}
 function exA(x,i,k){
   var t=tipoA(x),s=x[1].split("-"),op=[];
   if(t==="som")return{t:temVoz()?"ouvir":"copiar",x:x,i:i};
-  if(t==="frase")op=x[0].split(" ").length>8?[temVoz()?"ouvir":"copiar"]:temVoz()?["ouvir","montar","montar"]:["montar"];
+  if(t==="frase")op=x[0].split(" ").length>8?[temVoz()?"ouvir":"copiar"]:temVoz()?["ouvir","montar","montar"]:["montar"],temVoz()&&vagos(x).length&&op.push("lacuna","lacuna"),temVoz()&&i>99&&x[0].split(" ").length<6&&op.push("ditado");
   else{op=x[2]?["figura"]:[];if(s.length>1){op.push("silabas","silabas");if(faltaA(x)&&(x[2]||temVoz()))op.push("falta","falta")}if(!op.length&&!temVoz())op=["copiar"];if(temVoz()){op.push("ouvir");if(i>9)op.push("escrever")}}
   return{t:op[k%op.length],x:x,i:i}}
 /* ficha da descoberta, do método Paulo Freire: as famílias da palavra e as palavras que nascem delas */
@@ -658,26 +665,30 @@ function alfaFicha(i){
 function alfaTreino(i){
   var l=ALFA.l[i],its=[],k,j,L,qs=[],b=i===ALFA.l.length-1?0:Math.floor(i/20)*20;
   if(l.p){for(k=b;k<i;k++)for(j=0;j<ALFA.l[k].i.length;j++)its.push([ALFA.l[k].i[j],k]);its=mistura(its).slice(0,15)}
-  else{for(j=0;j<l.i.length;j++)its.push([l.i[j],i]);its=mistura(its).slice(0,10)}
+  else{for(j=0;j<l.i.length;j++)its.push([l.i[j],i]);its=mistura(its).slice(0,l.x?8:10)}
   var g=R(0,5);for(k=0;k<its.length;k++)qs.push(exA(its[k][0],its[k][1],k+g));
   if(l.x){qs.push({t:"texto",i:i,p:l.x.slice(1)});for(k=0;l.y&&k<l.y.length;k++)qs.push({t:"texto",i:i,p:l.y[k]})}
+  if(l.p){for(var tx=[],k=b;k<i;k++)if(ALFA.l[k].x)tx.push(k);mistura(tx).slice(0,3).forEach(function(z){var a=ALFA.l[z];qs.push({t:"texto",i:z,p:mistura([a.x.slice(1)].concat(a.y||[]))[0]})})}
+  if(l.f)qs.push({t:"ficha",i:i});if(l.w)qs.push({t:"redigir",i:i});(l.r||[]).forEach(function(z){qs.push({t:"prova",i:i,r:z})});
   alfaPasso(i,qs,0,0)
 }
 function semAcento(t){t=t.toLowerCase().replace(/[.,!?;:]/g,"").replace(/\s+/g," ").trim();return t.normalize?t.normalize("NFD").replace(/[\u0300-\u036f]/g,""):t}
 function alfaPasso(i,qs,k,ac){
   var l=ALFA.l[i];limpa(l.t,function(){alfaLicao(i)});bt("Sair do exercício","",function(){alfaLicao(i)});
   if(k>=qs.length){alfaFim(i,ac,qs.length);return}
-  var q=qs[k],x=q.x,d,h,ped,certa,op,m=0;
+  var q=qs[k],x=q.x,inteira=q.t==="falta"||q.t==="lacuna",d,h,ped,certa,op,m=0;
   barra("Exercício "+(k+1)+" de "+qs.length,k,qs.length);d=el("div","","q");
+  if(q.t==="ficha"||q.t==="redigir"||q.t==="prova"){alfaVida(i,qs,k,ac,q,d);return}
   if(q.t==="texto"){ped=q.p[0];certa=q.p[1];op=mistura(q.p.slice(1))}
   else if(q.t==="falta"){var fs=faltaA(x),sl=x[1].split("-"),fi=fs[R(0,fs.length-1)];certa=sl[fi];ped="Qual sílaba falta?";op=mistura([certa].concat(mistura(familia(certa).filter(function(y){return y!==certa})).slice(0,2)))}
-  else{certa=x[0];ped={ouvir:"Ouça e toque no que está escrito.",figura:"Qual palavra combina com a figura?",silabas:"Toque nas sílabas, na ordem, e forme a palavra.",montar:"Toque nas palavras, na ordem, e forme a frase.",escrever:"Ouça e escreva a palavra.",copiar:"Leia em voz alta e copie."}[q.t];if(q.t==="ouvir"||q.t==="figura")op=mistura([certa].concat(outrosA(x,q.i,2)))}
+  else if(q.t==="lacuna"){var lw=x[0].split(" "),lv=vagos(x),li=lv[R(0,lv.length-1)];certa=soLetras(lw[li]);ped="Qual palavra falta?";op=mistura([certa].concat(outrasP(x,q.i,certa)))}
+  else{certa=x[0];ped={ditado:"Ouça e escreva a frase.",ouvir:"Ouça e toque no que está escrito.",figura:"Qual palavra combina com a figura?",silabas:"Toque nas sílabas, na ordem, e forme a palavra.",montar:"Toque nas palavras, na ordem, e forme a frase.",escrever:"Ouça e escreva a palavra.",copiar:"Leia em voz alta e copie."}[q.t];if(q.t==="ouvir"||q.t==="figura")op=mistura([certa].concat(outrosA(x,q.i,2)))}
   h=el("h1",ped,"pede",d);
-  if(q.t==="texto"){el("p",l.x[0],"grande",d);som(l.x[0]+" "+ped,d,"Ouvir o texto e a pergunta")}
+  if(q.t==="texto"){var xt=ALFA.l[q.i].x[0];el("p",xt,"grande",d);som(xt+" "+ped,d,"Ouvir o texto e a pergunta")}
   else{if(q.t!=="ouvir"&&q.t!=="copiar"&&x[2]){var e=el("p",x[2],"emo so",d);e.setAttribute("aria-hidden","true")}
-    if(q.t==="figura"){som(ped,d,"Ouvir a pergunta")}else if(q.t==="copiar")el("p",certa,"grande",d);else{if(q.t==="falta")el("p",sl.map(function(y,z){return z===fi?"___":y}).join(" - "),"grande",d);som(q.t==="falta"?x[0]:certa,d,q.t==="montar"?"Ouvir a frase":"Ouvir a palavra")}}
+    if(q.t==="figura"){som(ped,d,"Ouvir a pergunta")}else if(q.t==="copiar")el("p",certa,"grande",d);else{if(q.t==="lacuna")el("p",lw.map(function(y,z){return z===li?y.replace(certa,"_____"):y}).join(" "),"grande",d);if(q.t==="falta")el("p",sl.map(function(y,z){return z===fi?"___":y}).join(" - "),"grande",d);som(q.t==="falta"||q.t==="lacuna"?x[0]:certa,d,/montar|lacuna|ditado/.test(q.t)?"Ouvir a frase":"Ouvir a palavra")}}
   var r=el("p","","",d);r.setAttribute("role","status");
-  function fecha(ok){r.innerHTML="";el("b",ok?"Certo! ":"Quase. O certo é: ","",r);if(!ok)el("span",q.t==="falta"?x[0]:certa,"grande",r);else if(q.t==="falta")el("span",x[0],"grande",r);marca({},ok,false);var fl=q.t==="falta"?x[0]:certa;if(q.t!=="texto")diga(ok?"Certo! "+fl:"Quase. O certo é: "+fl);
+  function fecha(ok){r.innerHTML="";el("b",ok?"Certo! ":"Quase. O certo é: ","",r);if(!ok)el("span",inteira?x[0]:certa,"grande",r);else if(inteira)el("span",x[0],"grande",r);marca({},ok,false);var fl=inteira?x[0]:certa;if(q.t!=="texto")diga(ok?"Certo! "+fl:"Quase. O certo é: "+fl);
     var p=bt(k+1<qs.length?"Próximo":"Ver resultado","p",function(){alfaPasso(i,qs,k+1,ac+(ok?1:0))},d);p.focus()}
   if(op){var bs=[];for(var z=0;z<op.length;z++)bs.push(bt(op[z],"l grande",function(){var v=this.firstChild.nodeValue;for(var y=0;y<bs.length;y++){bs[y].disabled=true;if(bs[y].firstChild.nodeValue===certa)bs[y].className="l grande ok"}if(v!==certa)this.className="l grande no";fecha(v===certa)},d))}
   else if(q.t==="silabas"||q.t==="montar"){
@@ -688,9 +699,34 @@ function alfaPasso(i,qs,k,ac){
     or.forEach(function(o){bt(ps[o],"grande",function(){this.disabled=true;us.push(this);pinta();if(us.length===ps.length){ap.disabled=true;fecha(semAcento(txt())===semAcento(certa))}},g)});
     var ap=bt("Apagar a última","",function(){var b=us.pop();if(b){b.disabled=false;pinta()}},d)}
   else if(q.t==="copiar")bt("Já copiei","p",function(){this.disabled=true;fecha(true)},d);
-  else{var lb=el("label","Escreva aqui","",d);lb.htmlFor="txt";var c=el("input","","",d);c.type="text";c.id="txt";c.setAttribute("autocomplete","off");c.setAttribute("autocapitalize","none");c.setAttribute("spellcheck","false");el("br","","",d);
+  else{/* escrever e ditado */var lb=el("label","Escreva aqui","",d);lb.htmlFor="txt";var c=el("input","","",d);c.type="text";c.id="txt";c.setAttribute("autocomplete","off");c.setAttribute("autocapitalize","none");c.setAttribute("spellcheck","false");el("br","","",d);
     var v=bt("Conferir","p",function(){if(!c.value.trim())return;v.disabled=c.disabled=true;fecha(semAcento(c.value)===semAcento(certa))},d);c.onkeydown=function(ev){if(ev.keyCode===13)v.click()}}
-  d.appendChild(r);if(q.t!=="texto"&&q.t!=="copiar")setTimeout(function(){diga(q.t==="figura"?ped:ped+" "+(q.t==="falta"?x[0]:certa))},350)
+  d.appendChild(r);if(q.t!=="texto"&&q.t!=="copiar")setTimeout(function(){diga(q.t==="figura"?ped:ped+" "+(inteira?x[0]:certa))},350)
+}
+/* escrever para a vida: preencher ficha, texto livre e questão do Encceja */
+function limpaF(t){return semAcento(String(t)).replace(/[^a-z0-9]/g,"")}
+function fichaOk(v,c){var a=limpaF(v),b=limpaF(c);if(!a)return false;if(a===b)return true;if(/^\d/.test(b))return a.replace(/\D/g,"")===b.replace(/\D/g,"");return a.length>3&&b.length>a.length&&b.slice(-a.length)===a}
+function alfaVida(i,qs,k,ac,q,d){
+  var l=ALFA.l[i],r=el("p","");r.setAttribute("role","status");
+  function segue(ok){d.appendChild(r);var p=bt(k+1<qs.length?"Próximo":"Ver resultado","p",function(){alfaPasso(i,qs,k+1,ac+(ok?1:0))},d);p.focus()}
+  if(q.t==="ficha"){
+    el("h1","Preencha a ficha","pede",d);el("p",l.f[0],"grande",d);som(l.f[0],d);var cs=l.f.slice(1).map(function(z,j){var b=el("label",z[0],"",d),c;b.htmlFor="fv"+j;c=el("input","","",d);c.type="text";c.id="fv"+j;c.setAttribute("autocomplete","off");c.setAttribute("spellcheck","false");return c});
+    var v=bt("Conferir","p",function(){var n=0,f=l.f.slice(1);if(cs.some(function(c){return!c.value.trim()})){r.innerHTML="";el("b","Preencha todos os campos.","",r);d.appendChild(r);return}
+      v.disabled=true;cs.forEach(function(c,j){var ok=fichaOk(c.value,f[j][1]);if(ok)n++;c.disabled=true;var s=el("p",ok?"Certo!":"O certo é: "+f[j][1],"dica");d.insertBefore(s,c.nextSibling)});
+      r.innerHTML="";el("b",n===cs.length?"Ficha completa. Muito bem!":"Você acertou "+n+" de "+cs.length+". Leia o texto e compare.","",r);marca({},n===cs.length,false);segue(n>=cs.length/2)},d);v.style.marginTop="14px"}
+  else if(q.t==="redigir"){
+    el("h1","Agora escreva você","pede",d);el("p",l.w[0],"grande",d);som(l.w[0],d);var lb=el("label","Seu texto","",d);lb.htmlFor="txt";var t=el("textarea","","",d);t.id="txt";t.rows=5;t.maxLength=1000;
+    el("p","Este texto é só seu: não fica guardado nem é enviado.","dica",d);
+    var c=bt("Conferir","p",function(){var x=t.value.trim(),n=x?x.split(/\s+/).length:0,dz=[];r.innerHTML="";d.appendChild(r);
+      if(n<l.w[2]){el("b","Escreva mais um pouco. Você tem "+n+(n===1?" palavra.":" palavras."),"",r);t.focus();return}
+      if(/^[A-ZÀ-Ú]/.test(l.w[1])&&!/^["—-]?\s*[A-ZÀ-Ú0-9]/.test(x))dz.push("Comece com letra maiúscula.");if(/[.!?]$/.test(l.w[1])&&!/[.!?]"?$/.test(x))dz.push("Termine com ponto.");
+      c.disabled=t.disabled=true;el("b",dz.length?"Você escreveu! Dica: "+dz.join(" "):"Você escreveu! Leia em voz alta para ouvir como ficou.","",r);marca({},true,false);
+      var f=el("section","","folha",d);el("h2","Um exemplo","",f);el("p",l.w[1],"grande",f);som(l.w[1],f,"Ouvir o exemplo");el("p","O seu não precisa ser igual.","dica",f);segue(true)},d)}
+  else{
+    el("h1","Questão do Encceja","pede",d);encTexto(q.r[0],d);som(q.r[0]+". "+q.r[1].map(function(z,j){return LT[j]+": "+z}).join(". "),d,"Ouvir a questão");
+    var bs=q.r[1].map(function(z,j){return bt(LT[j]+") "+z,"l",function(){var ok=j===q.r[2];bs.forEach(function(b,y){b.disabled=true;if(y===q.r[2])b.className="l ok"});if(!ok)this.className="l no";el("b",ok?"Certo! Você acertou uma questão da prova de verdade.":"Quase. A certa é a letra "+LT[q.r[2]]+".","",r);marca({},ok,false);segue(ok)},d)});
+    el("small",q.r[3],"",d)}
+  d.appendChild(r)
 }
 function alfaFim(i,ac,n){
   var l=ALFA.l[i],ok=ac>=Math.ceil(n*(l.p?.7:.6)),ja=D.feitas["A"+i],t;
@@ -698,7 +734,7 @@ function alfaFim(i,ac,n){
   t=ok?(l.p?"Você passou na revisão. ":"Lição feita. ")+"Muito bem!":"Você está aprendendo. Vamos ver a lição mais uma vez, com calma.";
   el("h1","Você acertou "+ac+" de "+n);el("p",t);diga("Você acertou "+ac+" de "+n+". "+t);
   if(ok&&i+1<ALFA.l.length)bt("Próxima lição: "+ALFA.l[i+1].t,"p",function(){alfaLicao(i+1)});
-  if(ok&&i+1===ALFA.l.length){el("p","Você sabe ler e escrever. Agora pode seguir para a 1ª série.");bt("Ir para a 1ª série","p",function(){if(!D.inicio){D.inicio=1;guarda()}serie(1)})}
+  if(ok&&i+1===ALFA.l.length){el("p","Você sabe ler e escrever. Agora pode seguir para a 1ª série.");bt("Ir para a 1ª série","p",function(){if(!D.inicio){D.inicio=1;guarda()}serie(1)});bt("Ver a Prova do Encceja","",encceja)}
   bt("Fazer de novo",ok?"":"p",function(){alfaTreino(i)});if(!ok&&!l.p)bt("Ver a lição","",function(){alfaLicao(i)});bt("Todas as lições","",function(){alfaNivel(Math.floor(i/20))})
 }
 /* ---- conta armada, passo a passo ---- */
@@ -920,7 +956,7 @@ function apresenta(){
   for(i=0;i<MOTIVOS.length;i++){f=el("section","","folha",g);el("h3",MOTIVOS[i][0],"",f);el("p",MOTIVOS[i][1],"",f)}
   f=el("section","","aviso");el("h2","Você não está só","",f);el("p","No Brasil, mais de 4 em cada 10 pessoas com 25 anos ou mais não concluíram o ensino médio, segundo o IBGE (2025). Voltar a estudar não é motivo de vergonha.","",f);
   el("h2","O que você vai estudar");g=el("div","","duas");
-  f=el("section","","folha",g);el("h3","Ler e escrever, desde o começo","",f);el("p",ALFA.l.length+" lições no método Paulo Freire, com famílias de sílabas, figuras, textos e voz. Para quem ainda não lê ou lê com dificuldade.","",f);
+  f=el("section","","folha",g);el("h3","Ler e escrever, desde o começo","",f);el("p",ALFA.l.length+" lições no método Paulo Freire, com sílabas, figuras, voz, textos e escrita para a vida: trabalho, dinheiro, saúde e direitos. Para quem ainda não lê ou lê com dificuldade.","",f);
   f=el("section","","folha",g);el("h3","Primeiras séries, 1ª à 4ª","",f);el("p",nivel(0).filter(function(l){return l.s<5}).length+" lições de base: contar, somar, tabuada, ler textos curtos, saúde, dinheiro e documentos.","",f);
   f=el("section","","folha",g);el("h3","Ensino fundamental, 5ª à 8ª série","",f);el("p",nivel(0).filter(function(l){return l.s>4}).length+" lições de português, matemática, ciências, história, geografia e inglês. Cada uma tem uma parte para se aprofundar.","",f);
   f=el("section","","folha",g);el("h3","Ensino médio, 1º ao 3º ano","",f);el("p",nivel(1).length+" lições de português, matemática, biologia, física, química, história, geografia, filosofia, sociologia e inglês.","",f);

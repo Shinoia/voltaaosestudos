@@ -1,0 +1,76 @@
+21|O irmão de João faz pão. A mãe faz feijão. No balcão tem limão e mamão.|Quem faz pão?|O irmão de João|A mãe|O limão|O que a mãe faz?|Feijão|Pão|Sabão
+22|O vento bate na ponte. A manga cai no campo. Bento pega a manga.|Onde a manga cai?|No campo|Na ponte|No pote|Quem pega a manga?|Bento|O vento|A bomba
+23|A galinha fez o ninho. No ninho tem um pintinho. O vizinho dá milho.|Quem fez o ninho?|A galinha|O vizinho|A minhoca|O que o vizinho dá?|Milho|Dinheiro|Linha
+24|A filha de Júlia olha a abelha. A abelha pousa na folha do milho.|Quem olha a abelha?|A filha de Júlia|O coelho|A toalha|Onde a abelha pousa?|Na folha|No espelho|Na orelha
+25|Chove muito. Chico pega o chapéu e a chave. Em casa, toma chá com bolacha.|O que Chico pega?|O chapéu e a chave|O machado|O chuveiro|O que ele toma em casa?|Chá|Suco|Leite
+26|O carro parou no barro. O cachorro correu atrás do pássaro. O pássaro voou.|Onde o carro parou?|No barro|Na torre|Na garrafa|O que o pássaro fez?|Voou|Correu|Dormiu
+27|Graça leva a maçã na cabeça. O palhaço faz a moça rir. O laço dela caiu no poço.|O que Graça leva?|A maçã|O açude|O braço|Onde caiu o laço?|No poço|Na praça|No roçado
+28|Cida tem cebola e gelo na geladeira. No sábado ela vai ao cinema na cidade.|O que tem na geladeira?|Cebola e gelo|Girafa|Relógio|Aonde Cida vai?|Ao cinema|À feira|À gemada
+29|Quitéria quer queijo. O açougue fica na esquina. O queijo pequeno é mais barato.|O que Quitéria quer?|Queijo|Quiabo|Um foguete|Onde fica o açougue?|Na esquina|Na fogueira|No leque
+30|Pedro abre o livro. A zebra do livro tem preto e branco. A cobra é verde.|O que Pedro abre?|O livro|O prato|O trem|Que cor é a cobra?|Verde|Preta|Branca
+31|Clara tem uma bicicleta. Ela leva flor e fruta na cesta. A placa diz: PARE.|O que Clara tem?|Uma bicicleta|Um planeta|Uma cabra|O que a placa diz?|Pare|Siga|Flor
+32|O sol está forte. Valter vai ao mar pescar. Volta com arroz e peixe para o almoço.|Como está o sol?|Forte|Fraco|Frio|Aonde Valter vai?|Ao mar|Ao barbeiro|Ao anel
+33|No sábado, vovó pega o ônibus. Ela leva café para o vovô. Ele está no médico.|Quando a vovó pega o ônibus?|No sábado|Na terça|No Natal|O que ela leva?|Café|Bambu|Um tênis
+34|Tenho dois filhos e quatro netos. No almoço são seis pratos na mesa.|Quantos filhos?|Dois|Quatro|Seis|Quantos pratos?|Seis|Um|Três
+35|O queijo custa dez reais. Paguei com vinte. Recebi dez de troco.|Quanto custa o queijo?|Dez reais|Vinte reais|Sete reais|Quanto foi o troco?|Dez reais|Cem reais|Nove reais
+36|Na segunda eu trabalho. Na sexta eu lavo roupa. No domingo eu descanso.|Quando eu lavo roupa?|Na sexta|Na segunda|No domingo|O que faço no domingo?|Descanso|Trabalho|Lavo roupa
+37|Meu marido se chama José. A sogra mora com a gente. Minha sobrinha vem no domingo.|Quem mora com a gente?|A sogra|O genro|A madrinha|Quando vem a sobrinha?|No domingo|Na segunda|Hoje
+38|Meu nome é Rosa. Tenho sessenta anos. Sou casada e moro na Rua do Sol.|Quantos anos Rosa tem?|Sessenta|Seis|Cem|Onde Rosa mora?|Na Rua do Sol|Na praia|No sítio
+39|Bom dia! Eu quero um café, por favor. Obrigado. Até amanhã!|O que a pessoa quer?|Um café|Um pão|Um remédio|Como ela se despede?|Até amanhã|Bom dia|Por favor
+41|A panela está no fogão. Mexo o feijão com a colher. A torneira está pingando.|O que está pingando?|A torneira|A panela|A colher|O que mexo com a colher?|O feijão|O garfo|A peneira
+42|Hoje tem frango com macarrão. Vovô prefere cuscuz com carne. Ninguém quer salada.|O que tem hoje?|Frango com macarrão|Polenta|Sopa|O que vovô prefere?|Cuscuz com carne|Salada|Linguiça
+43|A melancia está na barraca do seu Nilo. O mamão está maduro. O abacaxi custa cinco reais.|Quanto custa o abacaxi?|Cinco reais|Dez reais|Um real|Como está o mamão?|Maduro|Verde|Podre
+44|Minha casa tem dois quartos, sala e banheiro. No quintal tem um pé de limão.|Quantos quartos?|Dois|Um|Cinco|Onde está o pé de limão?|No quintal|Na sala|No telhado
+45|Passo a vassoura primeiro. Depois passo o pano com água e sabão. O balde é azul.|O que passo primeiro?|A vassoura|O pano|O rodo|Que cor é o balde?|Azul|Verde|Preto
+46|Está frio. Visto calça, meia e casaco. A camisa ficou no varal e molhou.|O que visto?|Calça, meia e casaco|Bermuda|Só a camisa|O que molhou?|A camisa|O sapato|O cinto
+47|Caí e machuquei o joelho. As costas também doem. A perna está boa.|O que machuquei?|O joelho|O dente|O cabelo|O que está bom?|A perna|O joelho|As costas
+48|A consulta é às nove. A enfermeira mede a pressão. A médica pede um exame.|Quem mede a pressão?|A enfermeira|A médica|O motorista|A que horas é a consulta?|Às nove|Às dez|Às duas
+49|Tome um comprimido depois do almoço. Não tome em jejum. Compre na farmácia.|Quando tomar?|Depois do almoço|Em jejum|De madrugada|Quantos comprimidos?|Um|Três|Dez
+50|Meu filho teve febre e tosse. Era gripe. Ficou em repouso e tomou muita água.|Qual era a doença?|Gripe|Catapora|Alergia|O que ele tomou?|Muita água|Café|Vinho
+51|Minha tia tem dois gêmeos. Meu primo casou. O compadre foi o padrinho.|Quem tem gêmeos?|Minha tia|Meu primo|A bisavó|Quem casou?|Meu primo|O compadre|O neto
+52|A vaca dá leite. O cavalo puxa a carroça. O porco dorme na lama.|Quem puxa a carroça?|O cavalo|O porco|A vaca|Onde o porco dorme?|Na lama|No galinheiro|Na cama
+53|Ponho a semente na terra. Molho todo dia. Em três meses faço a colheita.|O que faço todo dia?|Molho|Colho|Durmo|Quando é a colheita?|Em três meses|Amanhã|Em dez anos
+54|A nuvem está escura. Vi um relâmpago. O trovão assustou o cachorro.|Como está a nuvem?|Escura|Branca|Rosa|Quem se assustou?|O cachorro|O gato|A vaca
+55|De manhã vou à feira. De tarde faço o jantar. De noite estudo.|Quando estudo?|De noite|De manhã|De tarde|O que faço de manhã?|Vou à feira|Estudo|Faço o jantar
+56|Nasci em março. Minha mãe nasceu em junho. O Natal é em dezembro.|Quando minha mãe nasceu?|Em junho|Em março|Em abril|O que tem em dezembro?|O Natal|O carnaval|A Páscoa
+57|A bandeira do Brasil é verde, amarela, azul e branca. Minha camisa é vermelha.|Que cor a bandeira não tem?|Vermelho|Verde|Azul|Que cor é a camisa?|Vermelha|Marrom|Cinza
+58|Ontem fiquei triste. Hoje falei com minha irmã e fiquei feliz. A raiva passou.|Como fiquei ontem?|Triste|Feliz|Com sono|Com quem falei?|Com minha irmã|Com o patrão|Com o médico
+59|Ana, saí para comprar gás. Volto logo. A comida está no forno. Pai.|Quem escreveu o bilhete?|O pai|Ana|A mãe|Onde está a comida?|No forno|Na mesa|No gás
+61|O ônibus 20 passa às sete. A passagem custa cinco reais. O ponto é na praça.|Que horas passa o ônibus?|Às sete|Às cinco|Às vinte|Onde é o ponto?|Na praça|Na escola|No posto
+62|A placa diz: FECHADO. Embaixo está escrito: abre às oito. Volto mais tarde.|O que a placa diz?|Fechado|Aberto|Silêncio|Quando abre?|Às oito|Às seis|Amanhã
+63|Moro na Avenida Brasil, número 15. O bairro é Centro. O portão é branco.|Qual é o número?|15|50|5|Que cor é o portão?|Branco|Preto|Verde
+64|Leve a identidade e o comprovante de endereço. O cartório tira a cópia.|O que levar?|Identidade e comprovante|Só a foto|O passaporte|Quem tira a cópia?|O cartório|O banco|A escola
+65|FICHA. Nome: Lia Souza. Nascimento: 2 de maio. Profissão: costureira.|Qual é a profissão de Lia?|Costureira|Médica|Pintora|Quando ela nasceu?|2 de maio|5 de março|10 de maio
+66|Treinei minha assinatura no rascunho. Hoje assinei com caneta azul. Ficou bonita.|Onde treinei?|No rascunho|Na parede|No espelho|Que cor é a caneta?|Azul|Preta|Vermelha
+67|O leite está em promoção: leve três. O preço é quatro reais cada. Confira o troco.|O que está em promoção?|O leite|O pão|A sacola|Quanto custa cada um?|Quatro reais|Três reais|Dez reais
+68|Validade: maio. Peso: 500 gramas. Ingredientes: milho e sal.|Quando vence?|Em maio|Em junho|Em 500 dias|O que tem dentro?|Milho e sal|Arroz|Açúcar
+69|Fui à lotérica pagar o boleto. O saldo era cem reais. Não contei a senha a ninguém.|O que paguei?|O boleto|O cartão|A senha|Qual era o saldo?|Cem reais|Dez reais|Mil reais
+70|Tenho uma nota de vinte e uma de dez. São trinta reais. Guardo dez na lata.|Quanto tenho?|Trinta reais|Vinte reais|Dez reais|Quanto guardo?|Dez reais|Trinta reais|Nada
+71|A bateria do celular acabou. O carregador está na tomada. Perdi uma ligação.|O que acabou?|A bateria|A câmera|A mensagem|O que perdi?|Uma ligação|O celular|O carregador
+72|Oi, tia! Cheguei bem. A viagem foi boa. Amanhã eu ligo. Beijo, Caio.|Quem mandou a mensagem?|Caio|A tia|O tio|Quando Caio vai ligar?|Amanhã|Hoje|No domingo
+73|A reunião da escola é na terça. A professora vai mostrar o caderno. A merenda é às dez.|Quando é a reunião?|Na terça|Na sexta|Às dez|O que a professora vai mostrar?|O caderno|A merenda|A bola
+74|A prefeitura abre às oito. Pegue a senha e espere no guichê 3. Guarde o protocolo.|Qual é o guichê?|3|8|1|O que guardar?|O protocolo|O balcão|A fila
+75|Todo cidadão tem direito à saúde e à escola. Também tem o dever de respeitar a lei.|A que temos direito?|Saúde e escola|Um carro|Uma casa na praia|Qual é o dever?|Respeitar a lei|Dormir cedo|Pagar em dobro
+76|Levei o título e votei cedo. A urna mostrou a foto. Apertei CONFIRMA.|O que levei?|O título|A urna|Uma flor|O que apertei?|Confirma|Corrige|Branco
+77|Vou de metrô até a rodoviária. De lá, pego o ônibus da estrada. Meu tio foi de avião.|Como o tio foi?|De avião|De metrô|De canoa|Aonde vou de metrô?|À rodoviária|Ao navio|À praia
+78|Vire à direita. Ande um quarteirão. A farmácia fica perto da igreja.|Para que lado virar?|Direita|Esquerda|Atrás|O que fica perto da igreja?|A farmácia|O banco|A escola
+79|— Tudo bem, Zeca? — Tudo. E a família? — Todos bem. Vamos tomar um café?|O que convidam para tomar?|Um café|Um suco|Um remédio|Como está a família?|Todos bem|Doente|Viajando
+81|Paulo achou emprego. É ajudante de pedreiro. O salário sai no dia cinco.|O que Paulo faz?|Ajudante de pedreiro|Motorista|Padeiro|Quando sai o salário?|No dia cinco|No Natal|Todo dia
+82|Tirei férias em julho. Meu registro tem dois anos. Guardo todos os contracheques.|Quando tirei férias?|Em julho|Em janeiro|Em maio|Há quanto tempo tenho registro?|Dois anos|Dez anos|Um mês
+83|A costureira fez o vestido. O encanador arrumou o cano. O padeiro acorda de madrugada.|Quem arrumou o cano?|O encanador|O padeiro|O pintor|Quem acorda de madrugada?|O padeiro|A costureira|O encanador
+84|O martelo bate o prego. A trena mede a tábua. O serrote corta.|O que mede a tábua?|A trena|O prego|A lixa|O que o serrote faz?|Corta|Mede|Pinta
+85|A parede está pronta. Falta a telha. O cimento acabou e a areia chega amanhã.|O que falta?|A telha|A parede|A porta|Quando chega a areia?|Amanhã|Hoje|Nunca
+86|Vendi dez bolos. Três clientes pediram fiado. O lucro foi de trinta reais.|Quantos bolos vendi?|Dez|Três|Trinta|De quanto foi o lucro?|Trinta reais|Dez reais|Três reais
+87|Comprei pão por cinco e leite por seis. O total deu onze reais.|Qual foi o total?|Onze reais|Seis reais|Cinco reais|Quanto custou o leite?|Seis reais|Onze reais|Um real
+88|Anoto tudo na caderneta. Segunda: vendi 20 reais. Terça: vendi 30 reais.|Quanto vendi na terça?|30 reais|20 reais|50 reais|Onde anoto?|Na caderneta|Na parede|Na mão
+89|A cama custa 300 reais. À vista tem desconto e sai por 270. A parcela tem juros.|Quanto custa à vista?|270 reais|300 reais|30 reais|O que a parcela tem?|Juros|Desconto|Brinde
+90|O rádio veio com defeito. Levei a nota e pedi a troca. A garantia é de um ano.|O que veio com defeito?|O rádio|A nota|A cama|De quanto tempo é a garantia?|Um ano|Um dia|Dez anos
+91|A conta de luz vence dia dez. O gás acabou ontem. A água está paga.|O que acabou?|O gás|A luz|A água|Quando vence a luz?|Dia dez|Dia dois|Ontem
+92|A entrevista é na quarta, às nove. Leve o currículo. A vaga é de cozinheira.|Que vaga é?|De cozinheira|De pintora|De vendedora|O que levar?|O currículo|A panela|O uniforme
+93|Trabalho no turno da noite. Entro às dez. Minha folga é na segunda.|Quando é a folga?|Na segunda|No sábado|Todo dia|A que horas entro?|Às dez|Às seis|Ao meio-dia
+94|Use capacete e bota na obra. Tire a escada do caminho. O extintor fica na porta.|O que usar?|Capacete e bota|Chinelo|Chapéu de palha|Onde fica o extintor?|Na porta|Na escada|No telhado
+95|O muro da creche caiu. Vinte vizinhos fizeram um mutirão. Em dois dias, ficou pronto.|O que caiu?|O muro|A árvore|A ponte|Quanto tempo levou?|Dois dias|Vinte dias|Um ano
+96|A moto custa cinco mil reais. Tenho dois mil guardados. Faltam três mil.|Quanto falta?|Três mil|Dois mil|Cinco mil|Quanto tenho?|Dois mil|Três mil|Mil
+97|Ligaram pedindo a minha senha. Era golpe. Desliguei e avisei a família.|O que pediram?|A senha|Um pão|O endereço|O que fiz?|Desliguei e avisei|Dei a senha|Paguei
+98|Levo marmita e economizo dez reais por dia. Em cinco dias, são cinquenta reais.|Quanto economizo por dia?|Dez reais|Cinco reais|Cinquenta reais|O que eu levo?|Marmita|Dinheiro|Um cofre
+99|Vendo salgado por encomenda. O freguês pede na quinta. Eu entrego no sábado.|O que vendo?|Salgado|Roupa|Flores|Quando entrego?|No sábado|Na quinta|No domingo

@@ -43,10 +43,16 @@ for a in AJ:
             n += 1; x = re.sub(NUM, lambda k: val(k[0]), m[1]).replace('×', '*').replace('÷', '/')
             if abs(eval(x) - float(val(m[2].rstrip('.')))) > 1e-9: raise SystemExit('ERRO ajuda: '+a[0]+': '+m[0])
 print('contas conferidas:', n, 'explicações completas:', completas)
-VS, VP = '0032', '0012'
+VS, VP = '0033', '0012'
 agora = datetime.datetime.now(zoneinfo.ZoneInfo('America/Sao_Paulo'))
 def bloco(d, h, v, xs): return [(d, h, v, t, x) for t, x in xs]
 LOG = bloco(agora.strftime('%d/%m/%Y'), agora.strftime('%H:%M'), VS+'-'+VP, [
+    ('Pedido', 'Pedido: mais lições e questões para a vida'),
+    ('Criado', 'Ler e escrever: 400 lições, eram 240'),
+    ('Criado', 'Textos e perguntas novos em todos os níveis'),
+    ('Site', 'Exercícios novos: ficha, texto livre, ditado e lacuna'),
+    ('Site', 'Questões do Encceja dentro do curso')])
+LOG += bloco('27/12/2026', '01:03', '0032-0012', [
     ('Pedido', 'Pedido: aumentar o curso Paulo Freire'),
     ('Criado', 'Ler e escrever: 240 lições, eram 140'),
     ('Site', 'Descobrir palavras juntando famílias de sílabas')])
@@ -186,7 +192,8 @@ MAN = [
     ('Exercícios extras', 'Aparecem quando a matéria fica abaixo de 60% de acertos.'),
     ('CONTATO', 'Mensagens do site, a mais nova no topo. O aviso chega em contato@estudaevai.com.br.'),
     ('AVISOS', 'Com SIM na coluna Mostrar, o aviso aparece no site em até 5 minutos.'),
-    ('Ler e escrever', 'Curso no método Paulo Freire, com 240 lições em doze níveis, figuras, textos e voz.'),
+    ('Ler e escrever', 'Curso no método Paulo Freire, com 400 lições em vinte níveis, textos e voz.'),
+    ('Escrever no curso', 'Fichas, bilhetes e cartas com exemplo. O texto do aluno não fica guardado.'),
     ('Descobrir palavras', 'Dentro da lição: junte as sílabas da palavra e forme outras.'),
     ('Primeiras séries', 'São 188 lições da 1ª à 4ª. Não contam para a indicação da prova.'),
     ('Tirar dúvida', 'O aluno pergunta e vê a resposta na hora, pesquisada em sites confiáveis, sem e-mail.'),
