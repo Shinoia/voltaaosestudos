@@ -47,7 +47,7 @@ VS, VP = '0034', '0012'
 agora = datetime.datetime.now(zoneinfo.ZoneInfo('America/Sao_Paulo'))
 def bloco(d, h, v, xs): return [(d, h, v, t, x) for t, x in xs]
 LOG = bloco(agora.strftime('%d/%m/%Y'), agora.strftime('%H:%M'), VS+'-'+VP, [
-    ('Site', 'Página de erro: link e logo corrigidos')])
+    ('Site', 'Revisão em tela de celular, sem erro')])
 LOG += bloco('27/12/2026', '01:30', '0033-0012', [
     ('Pedido', 'Pedido: mais lições e questões para a vida'),
     ('Criado', 'Ler e escrever: 400 lições, eram 240'),
