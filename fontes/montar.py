@@ -2,7 +2,10 @@ import json, re, subprocess, datetime, zoneinfo, base64, glob
 B = '/home/claude/site/'
 from ajuda import ler_ajuda, junta
 AJ = ler_ajuda(B+'ajuda.txt'); completas = junta(B+'ajuda2.txt', AJ)
-js = ''.join(open(B+f, encoding='utf8').read() for f in ['licoes.js', 'licoes2.js', 'licoes3.js', 'licoes4.js', 'licoes5.js', 'licoes6.js', 'alfa.js', 'vest.js'])
+js = ''.join(open(B+f, encoding='utf8').read() for f in ['licoes.js', 'licoes2.js', 'licoes3.js', 'licoes4.js', 'licoes5.js', 'licoes6.js', 'vest.js'])
+import monta_alfa
+REP = monta_alfa.constroi(B); print('ler e escrever:', len(monta_alfa.O['l']), 'lições,', sum(len(l['i']) for l in monta_alfa.O['l']), 'palavras e frases, repetidas fora:', len(REP))
+js += '\nvar ALFA=' + json.dumps(monta_alfa.O, ensure_ascii=False, separators=(',', ':')) + ';'
 def ler(f):
     r, a = [], None
     for x in open(B+f, encoding='utf8').read().splitlines():
@@ -40,10 +43,14 @@ for a in AJ:
             n += 1; x = re.sub(NUM, lambda k: val(k[0]), m[1]).replace('×', '*').replace('÷', '/')
             if abs(eval(x) - float(val(m[2].rstrip('.')))) > 1e-9: raise SystemExit('ERRO ajuda: '+a[0]+': '+m[0])
 print('contas conferidas:', n, 'explicações completas:', completas)
-VS, VP = '0031', '0012'
+VS, VP = '0032', '0012'
 agora = datetime.datetime.now(zoneinfo.ZoneInfo('America/Sao_Paulo'))
 def bloco(d, h, v, xs): return [(d, h, v, t, x) for t, x in xs]
 LOG = bloco(agora.strftime('%d/%m/%Y'), agora.strftime('%H:%M'), VS+'-'+VP, [
+    ('Pedido', 'Pedido: aumentar o curso Paulo Freire'),
+    ('Criado', 'Ler e escrever: 240 lições, eram 140'),
+    ('Site', 'Descobrir palavras juntando famílias de sílabas')])
+LOG += bloco('26/12/2026', '19:42', '0031-0012', [
     ('Pedido', 'Pedido: questões do Encceja no Estuda Legal'),
     ('Site', 'Prova do Encceja: 1.994 questões, por nível e matéria'),
     ('Site', 'Quem erra vê uma lição que pode ajudar')])
@@ -179,7 +186,8 @@ MAN = [
     ('Exercícios extras', 'Aparecem quando a matéria fica abaixo de 60% de acertos.'),
     ('CONTATO', 'Mensagens do site, a mais nova no topo. O aviso chega em contato@estudaevai.com.br.'),
     ('AVISOS', 'Com SIM na coluna Mostrar, o aviso aparece no site em até 5 minutos.'),
-    ('Ler e escrever', 'Curso de alfabetização do Nobusão, com 140 lições em sete níveis, figuras e voz.'),
+    ('Ler e escrever', 'Curso no método Paulo Freire, com 240 lições em doze níveis, figuras, textos e voz.'),
+    ('Descobrir palavras', 'Dentro da lição: junte as sílabas da palavra e forme outras.'),
     ('Primeiras séries', 'São 188 lições da 1ª à 4ª. Não contam para a indicação da prova.'),
     ('Tirar dúvida', 'O aluno pergunta e vê a resposta na hora, pesquisada em sites confiáveis, sem e-mail.'),
     ('TAVILY_KEY', 'Chave da busca das dúvidas, ao lado da GEMINI_KEY. São 1.000 buscas grátis por mês.'),

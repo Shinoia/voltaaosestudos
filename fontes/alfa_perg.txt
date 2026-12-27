@@ -1,0 +1,19 @@
+101| Quando a creche abre? | Na segunda-feira | No sábado | No mês que vem | Como estão as mães? | Contentes | Tristes | Com raiva
+102| Quem fez o alerta? | A Defesa Civil | A escola | O jornal da igreja | Quando vai chover forte? | Esta noite | Amanhã cedo | No domingo
+103| O que aconteceu com o feijão? | Subiu de preço | Ficou de graça | Sumiu da feira | Onde o tomate está em promoção? | Na feira | Na farmácia | No posto
+104| Onde é feito o cadastro? | No posto do trabalhador | Na igreja | Na escola | O que vai abrir na cidade? | Uma fábrica | Um hospital | Um cinema
+105| Quando começa a campanha? | No sábado | Na segunda | No Natal | Quanto custa a vacina? | Nada, é de graça | Dez reais | Um quilo de alimento
+106| Quem ganhou o jogo? | O time da cidade | O time de fora | Ninguém, empatou | Onde a torcida fez festa? | Na praça | Na praia | No estádio
+107| O que está em obra? | A avenida principal | A praça | A escola | A viagem vai ficar como? | Mais demorada | Mais rápida | Mais barata
+108| Em que horário são as aulas? | À noite | De manhã | Ao meio-dia | Para quem são as turmas? | Para adultos | Para bebês | Para professores
+109| O que é falso na mensagem? | O prêmio | O nome da polícia | O dia da semana | O que não se deve passar? | Os dados pessoais | O bom-dia | A receita do bolo
+110| Quem fez o mutirão? | Os moradores | Os turistas | Os alunos | Como está a praça agora? | Mais bonita | Mais suja | Fechada
+111| Em que dia é a eleição? | No domingo | Na quarta | No sábado | A votação começa a que horas? | Às oito da manhã | Ao meio-dia | Às seis da tarde
+112| O que atingiu o lugar? | Um terremoto | Uma enchente | Um incêndio | Quem mandou ajuda? | Vários países | Uma pessoa só | Um time de futebol
+113| O que a planta ajuda a curar? | Feridas | Gripe | Dor de dente | De onde são os cientistas? | Do Brasil | Do Japão | Da Itália
+114| Quando é a festa? | No sábado | No domingo | Na sexta | Onde é a festa? | Na escola | Na praia | No clube
+115| Onde o ladrão foi preso? | No centro | Na praia | Na roça | Alguém se machucou? | Não, ninguém | Sim, a dona | Sim, dois policiais
+116| Que horas as lojas abrem? | Às nove | Às seis | Às onze | Que dia especial é esse? | Feriado | Dia de eleição | Segunda comum
+117| Quando a tarifa sobe? | No mês que vem | Hoje | No ano que vem | Quanto vai custar a passagem? | Cinco e cinquenta | Cinco | Seis e cinquenta
+118| Até que dia recebem as doações? | Até o dia trinta | Até o dia dez | Até amanhã | Para que servem os agasalhos? | Para o inverno | Para a praia | Para o Carnaval
+119| Boato espalha como? | Rápido | Devagar | Nunca espalha | O que mais se deve conferir? | Se outros jornais falaram | Se a foto é bonita | Se é curta

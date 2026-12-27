@@ -1,0 +1,133 @@
+1| ei; ia; ou; uau 😲; eia
+2| teto 🏠; loja 🏬; tela 🖥️; tatu; jiló
+3| ave 🐦; vila 🏘️; viola 🎸; olá 👋; leve 🪶
+4| lama; lima; mola; amo ❤️; motivo; mapa 🗺️
+5| pote 🫙; tapete; piano 🎹; menino 👦; pena 🪶
+6| bola ⚽; bebê 👶; bule 🫖; tubo; lobo 🐺
+7| boca 👄; suco 🧃; coco 🥥; macaco 🐒; sino 🔔; sopa 🍲
+8| cadeado 🔒; bode 🐐; dominó; dívida 💸; cueca 🩲
+9| foca 🦭; sofá 🛋️; fubá 🌽; bife 🥩; fila
+10| goiaba; gaveta 🗄️; bigode; gota 💧; gado 🐄
+11| robô 🤖; remo; rosa 🌹; rolo; rato no mato.; raio ⚡
+12| coroa 👑; touro 🐂; barata 🪳; cadeira 🪑; madeira 🪵; farofa
+13| azeitona 🫒; azulejo; zebu; vazio; beleza
+14| ameixa; faxina 🧹; bexiga 🎈; coxa 🍗; xale 🧣
+15| hino 🎵; humano; herói 🦸; hálito; harmonia
+16| céu ☁️; saia 👗; couve 🥬; tesoura ✂️; papai 👨; coisa
+17| O pato nada no lago. 🦆; A moeda caiu na rua. 🪙; O bebê toma leite. 👶; A roupa é nova. 👕; O macaco come banana. 🐒; Eu vi a lua. 🌙
+18| Paulo; Rita; João; Luzia; Severino; Meu nome é Paulo. 📛; A Rita é minha amiga. 👭
+19| PUXE; EMPURRE; CUIDADO ⚠️; ESCADA; LOTADO; DEVAGAR 🐢
+21| balão 🎈; coração ❤️; violão 🎸; irmão 👦; O pão saiu do forno. 🍞
+22| lâmpada 💡; tampa; pente; tinta 🎨; sombra; samba 💃
+23| dinheiro 💵; farinheiro; linha 🧵; cozinha 🍳; unha 💅; minhoca 🪱
+24| folha 🍃; abelha 🐝; orelha 👂; coelho 🐇; toalha; espelho 🪞
+25| chapéu 👒; bicho; chuveiro 🚿; cheiro 👃; mochila 🎒; machado 🪓
+26| cachorra 🐕; garrafa 🍾; barro; torre 🗼; passeio; pessoa 🧍
+27| braçada; açude; bagaço; roçado; caroço; palhaço 🤡; O açaí é do Pará. 🫐
+28| cenoura 🥕; cinema 🎬; gelatina 🍮; relógio ⏰; página 📄; gemada
+29| leque; moqueca; esquina; foguete 🚀; açougue 🔪; mangueira; quiabo; máquina ⚙️
+30| primavera 🌸; cobra 🐍; zebra 🦓; pedra 🪨; dragão 🐉; trator 🚜; estrela ⭐
+31| bloco; planeta 🪐; chiclete; globo 🌐; floresta 🌳; clima; bicicletaria
+32| barbeiro 💈; anel 💍; nariz 👃; papelão 📦; luar; tambor 🥁; anzol 🎣
+33| café da manhã. ☕; avô 👴; bambu 🎋; maracujá; chulé; três cafés. ☕; tênis 👟
+34| Eu tenho dois irmãos. 👬; Quero três pães. 🥖; O quarto número é o quatro. 4️⃣; São seis ovos. 🥚; Tenho uma filha só. 👧
+35| vinte; trinta; quarenta; cinquenta; onze; doze horas. 🕛; Faltam sete dias. 📅
+36| semana 📅; feriadão; Hoje é quinta. 📅; Domingo eu descanso. 😌; Trabalho até sexta. 💼
+37| padrinho; sogra; cunhado; sobrinha; genro; Minha avó mora comigo. 👵; Somos uma família grande. 👨‍👩‍👧‍👦
+38| cidade natal. 🏙️; solteiro; casado 💍; Nasci no mês de junho. 🎂; Sou mãe de três filhos. 👩‍👧‍👦; Trabalho como pedreiro. 👷
+39| Vou dormir cedo hoje. 😴; A panela está no fogo. 🍲; Choveu a noite toda. 🌧️; Eu gosto de ler. 📖; Meu vizinho é gente boa. 🤝
+41| geladeira cheia. 🧊; prateleira; frigideira 🍳; peneira; tempero 🧂; Lave a louça depois. 🧽; O feijão está no fogo. 🫘
+42| salsicha 🌭; mandioca; polenta; ensopado; linguiça; Coma verdura todo dia. 🥗; A sopa está sem sal. 🍲
+43| mamão; alface 🥬; pimentão 🫑; barraca ⛺; balança ⚖️; uma dúzia de bananas. 🍌; O tomate está maduro. 🍅
+44| cortina; tapume; varanda; corredor; lençol 🛏️; travesseiro; Feche a janela, por favor. 🪟; A casa tem dois quartos. 🏠
+45| esponja 🧽; detergente 🧴; rodo; lixeira 🗑️; poeira; desinfetante; Lave as mãos com sabão. 🧼; Hoje é dia de faxina. 🧹
+46| bermuda 🩳; blusa 👚; cinto; casaco 🧥; gravata 👔; bolso; Passe a camisa do uniforme. 👔; O sapato está apertado. 👞
+47| cabelo 💇; ombro; joelho; pescoço; umbigo; dedo do pé. 🦶; Estou com dor nas costas. 🤕; Escove os dentes. 🪥
+48| médica 👩‍⚕️; exame 🧪; pressão 🩺; curativo 🩹; injeção 💉; fila de espera. ⏳; Trouxe o cartão do posto. 🪪; Vou medir a pressão. 🩺
+49| xarope; pomada; dosagem; cápsula 💊; genérico; Guarde longe das crianças. 👶; Tome depois da comida. 🍽️; Leia a bula antes. 📄
+50| resfriado 🤧; catapora; diabete; alergia; repouso 🛌; Lave bem as mãos. 🧼; Cubra a boca ao tossir. 🤧; Se piorar, volte ao posto. 🏥
+51| sogro; padrasto; enteada; bisavó; gêmeos 👯; compadre; Minha prima vai casar. 👰; O caçula tem seis anos. 👦
+52| ovelha 🐑; cabrito 🐐; borboleta 🦋; formiga 🐜; tartaruga 🐢; galinheiro; O gato dorme no sofá. 🐈; A vaca dá leite. 🐄
+53| adubo; enchente no campo. 🌾; raiz; milharal 🌽; mandiocal; irrigação; A terra está seca. 🏜️; Plantei feijão em março. 🌱
+54| neblina 🌫️; trovão ⛈️; garoa; seca; granizo; arco-íris. 🌈; Leve o guarda-chuva. ☂️; O sol está muito forte. ☀️
+55| madrugada 🌃; É meio-dia em ponto. 🕛; almoço 🍽️; jantar; hora; Acordo antes do sol. 🌅; Descanso depois do almoço. 😌; O ônibus sai às seis. 🚌
+56| junho; julho; agosto; setembro; outubro; novembro; Em dezembro tem Natal. 🎄; Fevereiro é o mês mais curto. 📅
+57| marrom 🟤; cinza; laranja madura. 🍊; dourado; roxo escuro. 🟣; O céu está azul. 🔵; A bandeira é verde e amarela. 🇧🇷; Pinte a parede de branco. 🎨
+58| alegria 😄; raiva 😡; ciúme; coragem 💪; preguiça 🦥; calma; vergonha 😳; Estou orgulhoso de você. 😊; Chorar também faz bem. 😢
+59| Deixei o almoço pronto. 🍽️; Ligue para sua tia. 📞; Apague a luz ao sair. 💡; Dei comida para o cachorro. 🐕; Beijo, mamãe. 💋
+61| assento 💺; catraca; bilheteria; parada; lotação; Vou descer no próximo ponto. 🚏; O ônibus está atrasado. ⏰; Dê o lugar para a senhora. 👵
+62| CAIXA; BANHEIROS 🚻; NÃO PISE NA GRAMA 🌱; PISO MOLHADO ⚠️; SAÍDA DE EMERGÊNCIA 🚪; USE A ESCADA 🪜; HORÁRIO DE ALMOÇO 🍽️; VENDE-SE ESTA CASA 🏠
+63| travessa; quadra; lote; condomínio 🏢; portão; vizinhança; O portão é azul. 🚪; Fica perto da padaria. 🥖; Meu CEP está na conta de luz. 📬
+64| cartório; fotografia 📷; validade do documento. 📅; cópia; passaporte 🛂; Perdi minha identidade. 🪪; Tire uma cópia da certidão. 📄; Guarde os documentos juntos. 📁
+65| naturalidade; profissão; sexo; assinale; Preencha com letra legível. ✍️; Coloque a data de hoje. 📅; Não deixe espaço em branco. 📋; Confira antes de entregar. ✅
+66| rubrica; rascunho; lápis apontado. ✏️; cursiva; caligrafia; Assine na linha de baixo. ✍️; Treino meu nome todo dia. 📝; Minha letra está melhorando. 😊
+67| caixa rápido. 🛒; padaria 🥖; corredor do leite. 🥛; etiqueta 🏷️; prateleira de baixo. 🛒; Confira o preço no caixa. 💵; Falta um real no troco. 🪙; Leve sua sacola de casa. 🛍️
+68| embalagem 📦; gordura; açúcar em excesso. 🍬; conservante; glúten; Contém leite e soja. 🥛; Guarde na geladeira. 🧊; Este produto está vencido. ⚠️
+69| cartão 💳; extrato; agência 🏦; depósito; caixa eletrônico. 🏧; saque; Não empreste seu cartão. 💳; O dinheiro caiu na conta. 💰
+70| moeda de um real. 🪙; carteira cheia. 👛; quantia; empréstimo; pagar à vista. 💵; Quanto falta para completar? 🧮; Dividi a conta com meu irmão. 🧾; Troquei uma nota de cem. 💵
+71| carregador 🔌; contato; câmera 📷; volume 🔊; tomada 🔌; tela quebrada. 📱; Carregue o celular à noite. 🔋; Desligue antes de dormir. 📴
+72| áudio 🎤; grupo da família. 👨‍👩‍👧; foto borrada. 📷; Já estou no ônibus. 🚌; Compra pão, por favor. 🍞; Que horas você chega? 🕖; Te amo, minha filha. ❤️; Não consigo ouvir o áudio. 🔇
+73| mochila nova. 🎒; merenda 🥪; diretora; boletim 📄; lição de casa. 📚; recreio; Meu filho passou de ano. 🎉; Assinei o bilhete da escola. ✍️
+74| guichê; funcionária; requerimento; imposto; balcão; alvará; Volte com a cópia do documento. 📄; O atendimento é até as quatro. 🕓
+75| igualdade ⚖️; respeito 🤝; justiça ⚖️; aposentadoria 👵; benefício; Ninguém pode me humilhar. ✋; Peço que me trate com respeito. 🤝; O idoso tem prioridade na fila. 👴
+76| partido; mandato; governador; presidente; democracia 🗳️; Meu voto não está à venda. 🚫; Cada voto vale o mesmo. 🗳️; Leve o documento com foto. 🪪
+77| trem lotado. 🚆; canoa 🛶; ambulância 🚑; táxi 🚕; rodoviária; navio 🚢; O metrô é mais rápido. 🚇; A estrada está em obra. 🚧
+78| atravessar 🚶; quarteirão; retorno ↩️; perto; longe; Fica depois da igreja. ⛪; É a segunda rua à esquerda. ⬅️; Pode repetir, por favor? 🙋; Ande dois quarteirões. 🚶
+79| Quanto tempo não te vejo! 🤗; Como está sua família? 👨‍👩‍👧; Fique à vontade. ☕; Desculpe o atraso. 🙏; Posso ajudar em algo? 🙋; Boa viagem! 🧳; De nada, disponha. 😊
+81| vaga de emprego. 💼; ajudante; diarista 🧹; chefe; colega; contratado; Comecei no emprego novo. 😊; Recebo no quinto dia útil. 💵
+82| holerite; demissão; benefícios; jornada; contracheque; Guarde todos os recibos. 📄; O décimo terceiro sai em dezembro. 💰; A empresa deve assinar a carteira. 📘
+83| padeiro 👨‍🍳; motorista de ônibus. 🚌; eletricista 💡; encanador 🔧; agricultor 👨‍🌾; cabeleireira 💇; pescador 🎣; jardineiro; Minha filha é professora. 👩‍🏫
+84| parafuso 🔩; chave de fenda. 🪛; furadeira; escada de madeira. 🪜; lixa; enxadão; carrinho de mão. 🛒; Guarde as ferramentas no lugar. 🧰; O prego entortou. 🔨
+85| tijolo furado. 🧱; massa; laje; reboco; andaime; concreto; Misture a areia com o cimento. 🪣; O pedreiro levantou a parede. 🧱; Falta colocar as telhas. 🏠
+86| barraquinha; mercadoria; estoque 📦; troco certo. 🪙; vitrine; freguesia; O cliente quer desconto. 🏷️; Vendi tudo antes do meio-dia. 🎉; Dou garantia do meu serviço. ✅
+87| dividir ➗; metade; dobro; resultado; calculadora 🧮; igual; Dez menos três é igual a sete. 🧮; Metade de vinte é dez. ➗; Confira a conta de novo. 🧾
+88| caderneta 📒; coluna; entrada de dinheiro. 💰; saída de dinheiro. 💸; dívida antiga. 📒; Recebi cem reais do Carlos. 💵; Paguei a luz ontem. 💡; Falta receber da dona Rosa. 📒
+89| prestação; carnê; oferta 🏷️; entrada; crediário; Paguei a última parcela. 🎉; Quanto fica à vista? 💵; Parcelado sai mais caro. 💳
+90| nota fiscal. 🧾; comprovação; assinatura do dono. ✍️; defeito; troca; O recibo tem valor e data. 🧾; Sem a nota não dá para trocar. 🧾; Tire foto do recibo. 📷
+91| fatura; medidor; vazamento 💧; botijão; atraso no pagamento. ⏰; internet; A conta de água veio alta. 💧; Pago o aluguel no dia cinco. 🏠; Desligue o que não está usando. 💡
+92| candidata; contratante; agência de emprego. 🏢; uniforme 👔; indicação; Deixei meu currículo na loja. 📄; Tenho experiência na cozinha. 👩‍🍳; Cheguei cedo na entrevista. ⏰
+93| escala; intervalo; expediente; hora extra. ⏰; madrugadão; Troquei a folga com a colega. 📅; Bato o ponto na entrada. ⏱️; Trabalho sábado sim, sábado não. 🗓️
+94| luvas 🧤; óculos de proteção. 🥽; extintor 🧯; risco; proteção; queimadura; Não suba sem cinto de segurança. 🦺; Avise o chefe se houver perigo. ⚠️; A máquina está desligada. ⚙️
+95| amizade 🤝; cooperativa; sindicato; assembleia; vaquinha; ajuda mútua. 🤲; Cada um traz um prato. 🍲; Juntos conseguimos o posto. 🏥; A reunião é na casa da Vera. 🏠
+96| trezentos; oitocentos; novecentos; bilhão; milhares; A moto custa nove mil reais. 🏍️; A cidade tem cem mil pessoas. 🏙️; Economizei mil e duzentos reais. 💰
+97| golpista; suspeito; bandido; roubaram meu número. 📱; clonado; O banco não pede senha por telefone. 🏦; Na dúvida, desligue a ligação. 📵; Peça ajuda a alguém de confiança. 🤝
+98| poupança 🐖; orçamento; gastadeira; reserva; pechinchar; Anoto tudo o que gasto. 📒; Comparo o preço antes de comprar. 🏷️; Juntei para comprar a geladeira. 🧊
+99| propaganda 📣; divulgação; entrega 🛵; cardápio 📋; sócio; embalagens novas. 📦; Entrego no bairro todo. 🛵; Cobro metade adiantado. 💵; Meu negócio está crescendo. 📈
+101| revista 📰; leitor; capa; televisão 📺; A notícia saiu no jornal. 📰; Leio o jornal no ônibus. 🚌
+102| abrigo; bombeiro 👨‍🚒; deslizamento; telhado quebrado. 🏠; A rua ficou cheia de água. 🌊; Suba para um lugar alto. ⬆️
+103| caro; queda; pesquisa de preço. 🏷️; consumidor; Compro onde está mais barato. 🛒; O preço mudou outra vez. 📈
+104| empresa 🏢; indústria 🏭; operário; inscrição; A fila começou de madrugada. 🌃; Leve a carteira de trabalho. 📘
+105| proteção da vacina. 💉; adulto; caderneta de vacina. 📒; enfermeiro; A dose de reforço é importante. 💉; Vacina salva vidas. ❤️
+106| goleiro 🧤; campeonato 🏆; juiz; empate; O jogo foi na televisão. 📺; Meu time ganhou o título. 🏆
+107| engarrafamento 🚗; pedestre 🚶; faixa; buzinar; Atravesse na faixa. 🚸; Quem bebe não dirige. 🚫
+108| turma da noite. 🌙; diploma 🎓; formatura 🎓; caneta azul. 🖊️; Voltei a estudar este ano. 📚; Nunca é tarde para aprender. ⏳
+109| vítima; delegacia; ocorrência; suspeita; Bloqueie o número estranho. 📵; Faça o boletim na delegacia. 👮
+110| rio limpo. 🏞️; poluição 🏭; fumaça 💨; sujeira; Não jogue lixo na rua. 🚯; Plante uma árvore no quintal. 🌳
+111| eleitor; promessa; deputado; campanha limpa. 📣; Escolha com calma seu candidato. 🤔; Pesquise antes de votar. 🔎
+112| planeta azul. 🌍; guerra; terremoto; refugiado; O mundo precisa de paz. 🕊️; Cada país tem sua língua. 🗣️
+113| cientista 👩‍🔬; descoberta 🔎; laboratório 🧪; foguete no céu. 🚀; A lua gira em volta da Terra. 🌙; A pesquisa ajuda a curar. 💊
+114| sanfona 🪗; fogueira acesa. 🔥; canjica; bandeirinha; A dança começa às oito. 💃; Levei um prato de pamonha. 🌽
+115| guarda; câmera de segurança. 📹; viatura 🚓; assalto; Tranque bem a porta. 🔒; Anote a placa do carro. 📝
+116| vendedor; liquidação; estacionamento 🅿️; sacolão; A loja fecha mais cedo hoje. 🕕; O centro fica cheio no sábado. 🛍️
+117| passageiro; protesto; aumento da passagem. 🚌; integração; O ônibus da linha dez mudou. 🚌; Os motoristas voltaram ao trabalho. 🚌
+118| cobertor; cesta básica. 🧺; igreja ⛪; solidariedade 🤝; Doe o que você não usa mais. 📦; Um prato de comida muda o dia. 🍲
+119| mentiroso; compartilhar; origem; título da notícia. 📰; Nem tudo na internet é verdade. 🌐; Pergunte: quem escreveu isso? 🤔
+121| nome da mãe. 👩; iniciais; batizado; Meu apelido é Zeca. 😊; Escrevo meu nome sem olhar. ✍️; Meu sobrenome veio do meu avô. 👴; Assino com o nome completo. ✍️
+122| lembrança 💭; juventude; viagem 🧳; destino; Meu primeiro emprego foi na feira. 🍅; Casei com vinte e dois anos. 💍; Nunca esqueci a minha terra. 🌵; Criei quatro filhos sozinha. 👩‍👧‍👦
+123| ímã 🧲; aviso na porta. 🚪; tarefa; Fui à padaria e já volto. 🥖; O gás vai chegar às dez. 🔥; Tire a carne do congelador. 🥩; Sua irmã ligou hoje cedo. 📞
+124| compromisso; motivo do atraso. ⏰; atestado; Não vou poder ir hoje. 😔; Estou com febre. 🤒; Levo o atestado amanhã. 📄; Obrigada pela compreensão. 🙏
+125| papel higiênico. 🧻; fósforo; margarina; creme dental. 🪥; café em pó. ☕; meio quilo de queijo. 🧀; Uma caixa de leite. 🥛; Seis ovos e um pacote de sal. 🥚; Sabão em pó, se estiver barato. 🧺
+126| colherada 🥄; fermento; forma untada. 🍰; canela; Bata os ovos com o açúcar. 🥚; Junte a farinha aos poucos. 🌾; Espere esfriar para cortar. 🔪; Rende doze pedaços. 🍰
+127| envelope ✉️; selo; destinatário; notícias daqui. 📰; Querida irmã, tudo bem? ✉️; Aqui todos estão com saúde. 😊; O menino já está andando. 👶; Escreva quando puder. ✍️
+128| felicidade 😄; vela do bolo. 🎂; convite; surpresa 🎁; Você merece tudo de bom. 🌟; Que Deus abençoe seu caminho. 🙏; A festa é sábado às três. 🎉; Com carinho, sua amiga Lúcia. 💌
+129| buraco 🕳️; esgoto; iluminação 💡; providência; O caminhão do lixo não passou. 🗑️; O buraco da rua está enorme. 🕳️; Já reclamei duas vezes. 📞; Aguardo uma resposta. ⏳
+130| creche do bairro. 🏫; responsável; transferência; Meu filho tem sete anos. 👦; Moramos perto da escola. 🏠; Prefiro o período da manhã. 🌅; Agradeço a sua atenção. 🙏; Segue a cópia da certidão. 📄
+131| habilidade; cursos feitos. 📚; disponibilidade; telefone de contato. 📞; Trabalhei cinco anos numa padaria. 🥖; Tenho carteira de motorista. 🚗; Sou pontual e caprichoso. ⏰; Posso trabalhar aos sábados. 📅
+132| campo em branco. 📋; opcional; estado civil. 💍; nacionalidade; Escreva o nome sem abreviar. ✍️; Use caneta azul ou preta. 🖊️; Assine e coloque a data. 📅; Peça outra folha se errar. 📄
+133| locatário; testemunha; vigência; reajuste; Pergunte o que você não entendeu. 🙋; Não assine folha em branco. 🚫; O contrato vale por um ano. 📅; Veja o valor da multa. 💵
+134| consciência; transformar; opressão; autonomia; Todo mundo tem algo a ensinar. 🧑‍🏫; Aprendemos uns com os outros. 🤝; Minha palavra tem valor. 💬; Perguntar é começar a saber. ❓
+135| praça escura. 🌃; ponto de encontro. 🧑‍🤝‍🧑; quadra de esporte. ⚽; Os vizinhos se ajudam. 🤝; A feira é na quinta. 🍅; Falta uma lombada na esquina. 🚧; Gosto de morar aqui. 🏡
+136| caminhada; persistência; realização; Sonho em ler um livro inteiro. 📖; Vou tirar minha carteira. 🚗; Quero conhecer o mar. 🌊; Um passo de cada vez. 👣; Meu sonho cabe no papel. 📝
+137| personagem; princesa 👸; dragão bonzinho. 🐉; O lobo soprou a casa de palha. 🐺; A menina tinha um chapéu vermelho. 👧; No fim, todos fizeram as pazes. 🤝; O neto dormiu ouvindo a história. 😴; Conte de novo a do coelho! 🐇
+138| pensamento 💭; segredo 🤫; rotina; Hoje li uma placa sozinho. 🪧; Fiquei feliz com a visita. 😊; Choveu, e eu fiz bolinho. 🌧️; Senti saudade do meu pai. 💭; Dormi pouco esta noite. 😴
+139| vitória 🏆; esforço 💪; exemplo; Li a carta da minha filha. 💌; Escrevi meu nome sem ajuda. ✍️; Agora leio a bula do remédio. 💊; Vou ensinar quem ainda não sabe. 🧑‍🏫; Não paro mais de ler. 📚
