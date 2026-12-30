@@ -247,10 +247,32 @@ function apagar_(ss, d) {
   const u = confere_(ss, d.nick, d.senha);
   if (u.erro) return u;
   if (u.perfil !== 'USER') return erro_('Conta de administrador não pode ser apagada pelo site.');
-  const p = progresso_(ss, u.nick);
-  if (p) ss.getSheetByName('PROGRESSO').deleteRow(p.linha);
-  u.sh.deleteRow(u.linha);
+  apagaConta_(ss, u);
   return { ok: true };
+}
+
+/** Apaga cadastro, progresso, notas de redação e mensagens. */
+function apagaConta_(ss, u) {
+  const eu = u.nick.toLowerCase();
+  tiraLinhas_(ss.getSheetByName('PROGRESSO'), function (l) { return l[0].toLowerCase() === eu; });
+  tiraLinhas_(ss.getSheetByName('REDAÇÕES'), function (l) { return l[1].toLowerCase() === eu; });
+  tiraLinhas_(ss.getSheetByName('CONTATO'), function (l) { return l[5].toLowerCase() === eu || (!!u.email && l[2].toLowerCase() === u.email); });
+  if (u.linha < LINHA_USUARIOS) u.sh.getRange(u.linha, 1, 1, u.sh.getLastColumn()).clearContent(); // não desloca as linhas de cima
+  else u.sh.deleteRow(u.linha);
+}
+
+/** Apaga as linhas de uma aba em que o teste dá certo, de baixo para cima. */
+function tiraLinhas_(sh, teste) {
+  const n = sh ? sh.getLastRow() : 0;
+  if (n < 2) return 0;
+  const v = sh.getRange(2, 1, n - 1, sh.getLastColumn()).getDisplayValues();
+  let q = 0;
+  for (let i = v.length - 1; i >= 0; i--) {
+    if (!teste(v[i].map(function (x) { return String(x).trim(); }))) continue;
+    try { sh.deleteRow(i + 2); } catch (e) { sh.getRange(i + 2, 1, 1, sh.getLastColumn()).clearContent(); } // a última linha solta não pode ser apagada
+    q++;
+  }
+  return q;
 }
 
 // ---------- progresso: cada pessoa só lê e grava o seu ----------
@@ -314,9 +336,7 @@ function gerir_(ss, d) {
   else if (u.perfil !== 'SUPREME') return erro_('Só o SUPREME pode fazer isso.');
   else if (d.op === 'perfil') poe(3, d.valor === 'ADMIN' ? 'ADMIN' : 'USER');
   else if (d.op === 'apagar') {
-    const p = progresso_(ss, a.nick);
-    if (p) ss.getSheetByName('PROGRESSO').deleteRow(p.linha);
-    a.sh.deleteRow(a.linha);
+    apagaConta_(ss, a);
   } else return erro_('Pedido desconhecido.');
   return { ok: true };
 }

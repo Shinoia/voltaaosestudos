@@ -105,7 +105,7 @@ html[data-ler] .lendo{outline:4px solid var(--foco);outline-offset:4px}
 <a class="pular" href="#tela">Pular para o conteúdo</a>
 <header><div class="w"><b><img src="logo.svg" alt="" width="40" height="40">Estuda Legal</b><div><button id="bacess" type="button">Acessibilidade</button><button id="bconta" type="button">Entrar</button></div></div></header>
 <main class="w" id="tela" tabindex="-1" style="outline:0"></main>
-<footer><div class="w"><span id="salvo" role="status"></span><br><span>© 2026 Estuda Legal. Todos os direitos reservados.</span><br><span class="versao">Si v037 - Pla v<span id="vp">012</span></span><br><button id="sobre" type="button">Sobre o curso</button><button id="cont" type="button">Contato</button><button id="priv" type="button">Privacidade</button> <a class="hub" href="https://estudaevai.com.br/">Mais sites</a></div></footer>
+<footer><div class="w"><span id="salvo" role="status"></span><br><span>© 2026 Estuda Legal. Todos os direitos reservados.</span><br><span class="versao">Si v038 - Pla v<span id="vp">013</span></span><br><button id="sobre" type="button">Sobre o curso</button><button id="cont" type="button">Contato</button><button id="priv" type="button">Privacidade</button> <a class="hub" href="https://estudaevai.com.br/">Mais sites</a></div></footer>
 <script>
 // Cada pergunta: [pergunta, resposta certa, errada, errada, explicação]. O site embaralha as respostas.
 var LICOES = [
@@ -1861,7 +1861,7 @@ function revisar(){
 var VTOT=439,CTOT=86,VJA=false;
 function vestBusca(f,ruim){
   if(VJA){f();return}
-  var x=new XMLHttpRequest();x.open("GET","vestibular/enem.json?v=0037");x.timeout=60000;
+  var x=new XMLHttpRequest();x.open("GET","vestibular/enem.json?v=0038");x.timeout=60000;
   x.onload=function(){var d=x.status===200&&jason(x.responseText);if(!d){ruim();return}if(!VJA){VJA=true;VEST=VEST.concat(d)}f()};x.onerror=x.ontimeout=ruim;x.send()}
 function vestAbre(f){
   if(VJA){f();return}
@@ -2284,7 +2284,7 @@ function encInfo(k){var v=k.charAt(0)==="m"?1:0,i;for(i=0;i<4;i++)if(ENC[v][2][i
 /* baixa as questões da matéria uma vez e desenha a tela, se a pessoa ainda estiver nela */
 function encAbre(k,f){
   if(EQ[k]){f(EQ[k]);return}
-  var p=el("p","Buscando as questões…");p.setAttribute("role","status");var x=new XMLHttpRequest();x.open("GET","encceja/"+k+".json?v=0037");x.timeout=60000;
+  var p=el("p","Buscando as questões…");p.setAttribute("role","status");var x=new XMLHttpRequest();x.open("GET","encceja/"+k+".json?v=0038");x.timeout=60000;
   function ruim(){if(!p.parentNode)return;p.innerHTML="";el("span","Não deu para buscar as questões. Confira a internet.","",p);bt("Tentar de novo","p",function(){p.parentNode.removeChild(p);this.parentNode.removeChild(this);encAbre(k,f)})}
   x.onload=function(){var d=x.status===200&&jason(x.responseText);if(!d){ruim();return}EQ[k]=d;if(p.parentNode){p.parentNode.removeChild(p);f(d)}};x.onerror=x.ontimeout=ruim;x.send()}
 function encMateria(k){
@@ -2431,7 +2431,7 @@ function minha(){
     return{p:{acao:"senha",nick:conta.nick,senha:a.value,nova:s.value},f:function(r){conta.token=r.token;gravar("ve-conta",JSON.stringify(conta));a.value=s.value=z.value="";el("p","Senha trocada.").setAttribute("role","status")}}});
   el("h2","E-mail para recuperar a senha");el("p","Se você esquecer a senha, mandamos uma nova para este e-mail.");var em=campo("Seu e-mail","email","email","email"),es=campo("Senha atual","se","password","current-password");
   acao("Salvar e-mail",function(){if(!/@.+\./.test(em.value))return"Confira o e-mail. Exemplo: maria@gmail.com";if(!es.value)return"Escreva sua senha atual.";return{p:{acao:"email",nick:conta.nick,senha:es.value,email:em.value.trim()},f:function(){es.value="";el("p","E-mail salvo.").setAttribute("role","status")}}});
-  if(conta.perfil==="USER"){el("h2","Apagar a conta");el("p","Apaga seu cadastro e seu progresso para sempre. Escreva sua senha para confirmar.");var q=campo("Senha","sap","password","current-password");
+  if(conta.perfil==="USER"){el("h2","Apagar a conta");el("p","Apaga seu cadastro, seu progresso, as notas de redação e suas mensagens para sempre. Escreva sua senha para confirmar.");var q=campo("Senha","sap","password","current-password");
     acao("Apagar minha conta",function(){return q.value?{p:{acao:"apagar",nick:conta.nick,senha:q.value},f:function(){tira(chave());conta=null;tira("ve-conta");carrega();topo();entrar("Conta apagada.")}}:"Escreva sua senha."})}}
 function alunos(){
   limpa("Alunos",alunos);bt("Voltar","",inicio);el("h1","Alunos");var w=el("p","Carregando...");

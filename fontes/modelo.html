@@ -1055,7 +1055,7 @@ function minha(){
     return{p:{acao:"senha",nick:conta.nick,senha:a.value,nova:s.value},f:function(r){conta.token=r.token;gravar("ve-conta",JSON.stringify(conta));a.value=s.value=z.value="";el("p","Senha trocada.").setAttribute("role","status")}}});
   el("h2","E-mail para recuperar a senha");el("p","Se você esquecer a senha, mandamos uma nova para este e-mail.");var em=campo("Seu e-mail","email","email","email"),es=campo("Senha atual","se","password","current-password");
   acao("Salvar e-mail",function(){if(!/@.+\./.test(em.value))return"Confira o e-mail. Exemplo: maria@gmail.com";if(!es.value)return"Escreva sua senha atual.";return{p:{acao:"email",nick:conta.nick,senha:es.value,email:em.value.trim()},f:function(){es.value="";el("p","E-mail salvo.").setAttribute("role","status")}}});
-  if(conta.perfil==="USER"){el("h2","Apagar a conta");el("p","Apaga seu cadastro e seu progresso para sempre. Escreva sua senha para confirmar.");var q=campo("Senha","sap","password","current-password");
+  if(conta.perfil==="USER"){el("h2","Apagar a conta");el("p","Apaga seu cadastro, seu progresso, as notas de redação e suas mensagens para sempre. Escreva sua senha para confirmar.");var q=campo("Senha","sap","password","current-password");
     acao("Apagar minha conta",function(){return q.value?{p:{acao:"apagar",nick:conta.nick,senha:q.value},f:function(){tira(chave());conta=null;tira("ve-conta");carrega();topo();entrar("Conta apagada.")}}:"Escreva sua senha."})}}
 function alunos(){
   limpa("Alunos",alunos);bt("Voltar","",inicio);el("h1","Alunos");var w=el("p","Carregando...");
