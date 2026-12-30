@@ -6,4 +6,4 @@ Curso de ler e escrever no método Paulo Freire (400 lições em 20 níveis: `fo
 - `apps-script/Codigo.gs`: login, progresso e correção da redação, para colar no Apps Script da planilha.
 - `fontes/`: partes usadas para montar o site (`montar.py`) e os testes.
 
-Versão 0040-0013.
+Versão 0041-0013.

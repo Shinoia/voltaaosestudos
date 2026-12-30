@@ -105,7 +105,7 @@ html[data-ler] .lendo{outline:4px solid var(--foco);outline-offset:4px}
 <a class="pular" href="#tela">Pular para o conteúdo</a>
 <header><div class="w"><b><img src="logo.svg" alt="" width="40" height="40">Estuda Legal</b><div><button id="bacess" type="button">Acessibilidade</button><button id="bconta" type="button">Entrar</button></div></div></header>
 <main class="w" id="tela" tabindex="-1" style="outline:0"></main>
-<footer><div class="w"><span id="salvo" role="status"></span><br><span>© 2026 Estuda Legal. Todos os direitos reservados.</span><br><span class="versao">Si v040 - Pla v<span id="vp">013</span></span><br><button id="sobre" type="button">Sobre o curso</button><button id="cont" type="button">Contato</button><button id="priv" type="button">Privacidade</button> <a class="hub" href="https://estudaevai.com.br/">Mais sites</a></div></footer>
+<footer><div class="w"><span id="salvo" role="status"></span><br><span>© 2026 Estuda Legal. Todos os direitos reservados.</span><br><span class="versao">Si v041 - Pla v<span id="vp">013</span></span><br><button id="sobre" type="button">Sobre o curso</button><button id="cont" type="button">Contato</button><button id="priv" type="button">Privacidade</button> <a class="hub" href="https://estudaevai.com.br/">Mais sites</a></div></footer>
 <script>
 // Cada pergunta: [pergunta, resposta certa, errada, errada, explicação]. O site embaralha as respostas.
 var LICOES = [
@@ -1863,7 +1863,7 @@ function revisar(){
 var VTOT=439,CTOT=86,VJA=false;
 function vestBusca(f,ruim){
   if(VJA){f();return}
-  var x=new XMLHttpRequest();x.open("GET","vestibular/enem.json?v=0040");x.timeout=60000;
+  var x=new XMLHttpRequest();x.open("GET","vestibular/enem.json?v=0041");x.timeout=60000;
   x.onload=function(){var d=x.status===200&&jason(x.responseText);if(!d){ruim();return}if(!VJA){VJA=true;VEST=VEST.concat(d)}f()};x.onerror=x.ontimeout=ruim;x.send()}
 function vestAbre(f){
   if(VJA){f();return}
@@ -1910,7 +1910,7 @@ function leiAbre(f){
   var p=el("p","Buscando os textos…"),x=new XMLHttpRequest();p.setAttribute("role","status");
   function fora(){if(p.parentNode){p.parentNode.removeChild(p);return true}}
   function ruim(){if(fora()){el("p","Sem internet agora. Os textos aparecem quando a internet voltar.");bt("Tentar de novo","p",leiInicio)}}
-  x.open("GET","leitura/textos.json?v=0040");x.timeout=60000;x.onload=function(){var d=x.status===200&&jason(x.responseText);if(!d){ruim();return}LEI=d;if(fora())f()};x.onerror=x.ontimeout=ruim;x.send()}
+  x.open("GET","leitura/textos.json?v=0041");x.timeout=60000;x.onload=function(){var d=x.status===200&&jason(x.responseText);if(!d){ruim();return}LEI=d;if(fora())f()};x.onerror=x.ontimeout=ruim;x.send()}
 function leiFeitas(n){var c=0,i;for(i=0;i<100;i++)if((n===undefined||Math.floor(i/10)===n)&&D.feitas["L"+i])c++;return c}
 function leiProximo(i){for(var k=0;k<100;k++)if(!D.feitas["L"+(i+k)%100])return(i+k)%100;return-1}
 function leiInicio(){
@@ -1942,7 +1942,7 @@ function matAbre(f){
   var p=el("p","Buscando os problemas…"),x=new XMLHttpRequest();p.setAttribute("role","status");
   function fora(){if(p.parentNode){p.parentNode.removeChild(p);return true}}
   function ruim(){if(fora()){el("p","Sem internet agora. Os problemas aparecem quando a internet voltar.");bt("Tentar de novo","p",matInicio)}}
-  x.open("GET","matematica/problemas.json?v=0040");x.timeout=60000;x.onload=function(){var d=x.status===200&&jason(x.responseText);if(!d){ruim();return}MAT=d;if(fora())f()};x.onerror=x.ontimeout=ruim;x.send()}
+  x.open("GET","matematica/problemas.json?v=0041");x.timeout=60000;x.onload=function(){var d=x.status===200&&jason(x.responseText);if(!d){ruim();return}MAT=d;if(fora())f()};x.onerror=x.ontimeout=ruim;x.send()}
 function matFeitas(n){var c=0,i;for(i=0;i<20;i++)if((n===undefined||Math.floor(i/2)===n)&&D.feitas["P"+i])c++;return c}
 function matProxima(i){for(var k=0;k<20;k++)if(!D.feitas["P"+(i+k)%20])return(i+k)%20;return-1}
 function matNome(i){return"Nível "+(Math.floor(i/2)+1)+", parte "+(i%2+1)}
@@ -2347,7 +2347,7 @@ function encInfo(k){var v=k.charAt(0)==="m"?1:0,i;for(i=0;i<4;i++)if(ENC[v][2][i
 /* baixa as questões da matéria uma vez e desenha a tela, se a pessoa ainda estiver nela */
 function encAbre(k,f){
   if(EQ[k]){f(EQ[k]);return}
-  var p=el("p","Buscando as questões…");p.setAttribute("role","status");var x=new XMLHttpRequest();x.open("GET","encceja/"+k+".json?v=0040");x.timeout=60000;
+  var p=el("p","Buscando as questões…");p.setAttribute("role","status");var x=new XMLHttpRequest();x.open("GET","encceja/"+k+".json?v=0041");x.timeout=60000;
   function ruim(){if(!p.parentNode)return;p.innerHTML="";el("span","Não deu para buscar as questões. Confira a internet.","",p);bt("Tentar de novo","p",function(){p.parentNode.removeChild(p);this.parentNode.removeChild(this);encAbre(k,f)})}
   x.onload=function(){var d=x.status===200&&jason(x.responseText);if(!d){ruim();return}EQ[k]=d;if(p.parentNode){p.parentNode.removeChild(p);f(d)}};x.onerror=x.ontimeout=ruim;x.send()}
 function encMateria(k){
