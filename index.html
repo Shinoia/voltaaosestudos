@@ -105,7 +105,7 @@ html[data-ler] .lendo{outline:4px solid var(--foco);outline-offset:4px}
 <a class="pular" href="#tela">Pular para o conteúdo</a>
 <header><div class="w"><b><img src="logo.svg" alt="" width="40" height="40">Estuda Legal</b><div><button id="bacess" type="button">Acessibilidade</button><button id="bconta" type="button">Entrar</button></div></div></header>
 <main class="w" id="tela" tabindex="-1" style="outline:0"></main>
-<footer><div class="w"><span id="salvo" role="status"></span><br><span>© 2026 Estuda Legal. Todos os direitos reservados.</span><br><span class="versao">Si v039 - Pla v<span id="vp">013</span></span><br><button id="sobre" type="button">Sobre o curso</button><button id="cont" type="button">Contato</button><button id="priv" type="button">Privacidade</button> <a class="hub" href="https://estudaevai.com.br/">Mais sites</a></div></footer>
+<footer><div class="w"><span id="salvo" role="status"></span><br><span>© 2026 Estuda Legal. Todos os direitos reservados.</span><br><span class="versao">Si v040 - Pla v<span id="vp">013</span></span><br><button id="sobre" type="button">Sobre o curso</button><button id="cont" type="button">Contato</button><button id="priv" type="button">Privacidade</button> <a class="hub" href="https://estudaevai.com.br/">Mais sites</a></div></footer>
 <script>
 // Cada pergunta: [pergunta, resposta certa, errada, errada, explicação]. O site embaralha as respostas.
 var LICOES = [
@@ -1698,7 +1698,7 @@ function figura(k,pai){var d=DES[k];if(!d)return;var s=el("div","","fig",pai);s.
 function id(l){return l.s+l.m+l.t}
 function el(tag,txt,cls,pai){var e=document.createElement(tag);if(txt)e.appendChild(document.createTextNode(txt));if(cls)e.className=cls;(pai||tela).appendChild(e);return e}
 function bt(txt,cls,f,pai){var b=el("button",txt,cls,pai);b.type="button";b.onclick=f;return b}
-var IQ={ler:'<path d="M24 13c-4-4-10-5-17-5v28c7 0 13 1 17 5 4-4 10-5 17-5V8c-7 0-13 1-17 5zM24 13v28M13 16c3 0 5 1 7 2M13 24c3 0 5 1 7 2"/>',duv:'<path d="M8 10h32v23H22l-9 7v-7H8zM20 18a4.500 4.500 0 1 1 5 4.500V25M25 29v.1"/>',prog:'<path d="M8 40h32M13 34V24M22 34V12M31 34V19"/>',treino:'<path d="m10 38 4-12L32 8l8 8-18 18zM27 13l8 8"/>',prova:'<path d="M11 6h20l7 7v29H11zM17 21h15M17 28h15M17 35h9"/>',relogio:'<path d="M41 25a17 17 0 1 1-34 0 17 17 0 0 1 34 0M24 15v10l7 5"/>',abc:'<path d="M24 13c-5-4-11-5-17-4v27c6-1 12 0 17 4 5-4 11-5 17-4V9c-6-1-12 0-17 4zM24 13v27"/>',red:'<path d="M8 41h32M12 31 32 8l7 7-20 20-9 2z"/>',rever:'<path d="M39 24a15 15 0 1 1-5-11M35 5v9h-9"/>'};
+var IQ={conta:'<path d="M11 6h26v36H11zM17 12h14v7H17zM18 26v.1M24 26v.1M30 26v.1M18 34v.1M24 34v.1M30 34v.1"/>',ler:'<path d="M24 13c-4-4-10-5-17-5v28c7 0 13 1 17 5 4-4 10-5 17-5V8c-7 0-13 1-17 5zM24 13v28M13 16c3 0 5 1 7 2M13 24c3 0 5 1 7 2"/>',duv:'<path d="M8 10h32v23H22l-9 7v-7H8zM20 18a4.500 4.500 0 1 1 5 4.500V25M25 29v.1"/>',prog:'<path d="M8 40h32M13 34V24M22 34V12M31 34V19"/>',treino:'<path d="m10 38 4-12L32 8l8 8-18 18zM27 13l8 8"/>',prova:'<path d="M11 6h20l7 7v29H11zM17 21h15M17 28h15M17 35h9"/>',relogio:'<path d="M41 25a17 17 0 1 1-34 0 17 17 0 0 1 34 0M24 15v10l7 5"/>',abc:'<path d="M24 13c-5-4-11-5-17-4v27c6-1 12 0 17 4 5-4 11-5 17-4V9c-6-1-12 0-17 4zM24 13v27"/>',red:'<path d="M8 41h32M12 31 32 8l7 7-20 20-9 2z"/>',rever:'<path d="M39 24a15 15 0 1 1-5-11M35 5v9h-9"/>'};
 function desenho(d,pai){var s=el("span","","ico",pai);s.setAttribute("aria-hidden","true");s.innerHTML='<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">'+d+"</svg>"}
 function quadro(t,sub,f,d,pai){var b=bt("","l",f,pai);desenho(d,b);el("span",t,"",b);el("small",sub,"",b)}
 function menu(t,sub,f,pai){var b=bt(t,"l",f,pai);el("small",sub,"",b);return b}
@@ -1744,6 +1744,7 @@ function inicio(){
   quadro("Prova do Encceja",encTotal().toLocaleString("pt-BR")+" questões da prova que dá o certificado",encceja,IQ.prova,gr);
   quadro("Vestibular",VTOT+" questões do ENEM e da FUVEST",vestibular,IQ.prova,gr);
   quadro("Treino para concurso",CTOT+" questões de português e matemática",concurso,IQ.prova,gr);
+  quadro("Matemática do dia a dia","200 problemas: troco, feira, conta de luz, salário",matInicio,IQ.conta,gr);
   quadro("Treino de leitura","100 textos curtos, com 3 perguntas cada",leiInicio,IQ.ler,gr);
   quadro("Simulado","Todas as matérias, como na prova",simulados,IQ.relogio,gr);
   quadro("Redação","Passo a passo e com nota",redacao,IQ.red,gr);
@@ -1862,7 +1863,7 @@ function revisar(){
 var VTOT=439,CTOT=86,VJA=false;
 function vestBusca(f,ruim){
   if(VJA){f();return}
-  var x=new XMLHttpRequest();x.open("GET","vestibular/enem.json?v=0039");x.timeout=60000;
+  var x=new XMLHttpRequest();x.open("GET","vestibular/enem.json?v=0040");x.timeout=60000;
   x.onload=function(){var d=x.status===200&&jason(x.responseText);if(!d){ruim();return}if(!VJA){VJA=true;VEST=VEST.concat(d)}f()};x.onerror=x.ontimeout=ruim;x.send()}
 function vestAbre(f){
   if(VJA){f();return}
@@ -1909,7 +1910,7 @@ function leiAbre(f){
   var p=el("p","Buscando os textos…"),x=new XMLHttpRequest();p.setAttribute("role","status");
   function fora(){if(p.parentNode){p.parentNode.removeChild(p);return true}}
   function ruim(){if(fora()){el("p","Sem internet agora. Os textos aparecem quando a internet voltar.");bt("Tentar de novo","p",leiInicio)}}
-  x.open("GET","leitura/textos.json?v=0039");x.timeout=60000;x.onload=function(){var d=x.status===200&&jason(x.responseText);if(!d){ruim();return}LEI=d;if(fora())f()};x.onerror=x.ontimeout=ruim;x.send()}
+  x.open("GET","leitura/textos.json?v=0040");x.timeout=60000;x.onload=function(){var d=x.status===200&&jason(x.responseText);if(!d){ruim();return}LEI=d;if(fora())f()};x.onerror=x.ontimeout=ruim;x.send()}
 function leiFeitas(n){var c=0,i;for(i=0;i<100;i++)if((n===undefined||Math.floor(i/10)===n)&&D.feitas["L"+i])c++;return c}
 function leiProximo(i){for(var k=0;k<100;k++)if(!D.feitas["L"+(i+k)%100])return(i+k)%100;return-1}
 function leiInicio(){
@@ -1934,6 +1935,35 @@ function umTexto(i){
       el("p",c===t.q.length?"Leitura perfeita!":c?"Bom trabalho. Releia o texto nas partes que faltaram.":"Tudo bem. Leia o texto de novo, devagar, e tente outra vez.");
       if(c<t.q.length)bt("Reler este texto","",function(){umTexto(i)});var p=leiProximo(i+1);
       if(p>=0)bt("Próximo texto: "+LEI[p].t,"p",function(){umTexto(p)});else bt("Ver os níveis","p",leiInicio)})})}
+/* ---- matemática do dia a dia: 200 problemas em matematica/problemas.json, 10 níveis de 20, em partes de 10 ---- */
+var MAT=null,MATN=["Troco, feira e contas de mais e de menos","Troco com centavos, parcelas e contas divididas","Área, frações e contas maiores","Porcentagem, desconto e médias","Aumento, juros simples e proporção","Descontos seguidos, volume e chances","Juros sobre juros e gráficos de contas","Funções, sequências e porcentagem","Trigonometria, volume e chances","Revisão do ensino médio e finanças"];
+function matAbre(f){
+  if(MAT){f();return}
+  var p=el("p","Buscando os problemas…"),x=new XMLHttpRequest();p.setAttribute("role","status");
+  function fora(){if(p.parentNode){p.parentNode.removeChild(p);return true}}
+  function ruim(){if(fora()){el("p","Sem internet agora. Os problemas aparecem quando a internet voltar.");bt("Tentar de novo","p",matInicio)}}
+  x.open("GET","matematica/problemas.json?v=0040");x.timeout=60000;x.onload=function(){var d=x.status===200&&jason(x.responseText);if(!d){ruim();return}MAT=d;if(fora())f()};x.onerror=x.ontimeout=ruim;x.send()}
+function matFeitas(n){var c=0,i;for(i=0;i<20;i++)if((n===undefined||Math.floor(i/2)===n)&&D.feitas["P"+i])c++;return c}
+function matProxima(i){for(var k=0;k<20;k++)if(!D.feitas["P"+(i+k)%20])return(i+k)%20;return-1}
+function matNome(i){return"Nível "+(Math.floor(i/2)+1)+", parte "+(i%2+1)}
+function matInicio(){
+  limpa("Matemática do dia a dia",matInicio);bt("Voltar","",inicio);el("h1","Matemática do dia a dia");
+  el("p","Problemas da vida real: troco, mercado, remédio, aluguel, desconto. Começa fácil e vai subindo. Pode usar papel e lápis. Depois de cada resposta, o site mostra a conta e o erro mais comum.");
+  matAbre(function(){var f=matFeitas(),p=matProxima(0),c=el("section","","folha"),n;barra(f*10+" de 200 problemas feitos",f,20,c);
+    if(p>=0)bt((f?"Continuar: ":"Começar: ")+matNome(p).toLowerCase(),"p",function(){matParte(p)});else el("p","Você fez todos os problemas. Muito bem! Pode refazer quando quiser.");
+    el("h2","Níveis");for(n=0;n<10;n++)(function(n){menu("Nível "+(n+1)+(n?n===9?", o mais difícil":"":", para começar"),MATN[n]+". "+matFeitas(n)*10+" de 20 feitos",function(){matNivel(n)})})(n);
+    el("p","Os preços, contas e salários são inventados, só para treinar.","dica")})}
+function matNivel(n){
+  limpa("Matemática, nível "+(n+1),function(){matNivel(n)});bt("Voltar","",matInicio);el("h1","Matemática, nível "+(n+1));el("p",MATN[n]+".");
+  for(var i=n*2;i<n*2+2;i++)(function(i){menu("Parte "+(i%2+1),"10 problemas"+(D.feitas["P"+i]?", feita ✔":""),function(){matParte(i)})})(i)}
+function matParte(i){
+  limpa("Matemática do dia a dia",function(){matParte(i)});bt("Voltar","",function(){matNivel(Math.floor(i/2))});el("h1",matNome(i));
+  matAbre(function(){for(var k=i*10,qs=[];k<i*10+10;k++){var t=MAT[k];qs.push({h:"mat",p:t[0],o:mistura(t.slice(1,5)),c:t[1],e:t[5]})}
+    el("p","São 10 problemas. Faça a conta com calma antes de tocar na resposta.");
+    rodada(qs,false,function(c){D.feitas["P"+i]=1;guarda();el("h2","Você acertou "+c+" de 10");
+      el("p",c===10?"Tudo certo! Muito bem.":c>=6?"Bom trabalho. Olhe de novo a conta das que errou.":"Tudo bem. Leia as contas com calma e tente outra vez, hoje ou amanhã.");
+      if(c<10)bt("Refazer esta parte","",function(){matParte(i)});var p=matProxima(i+1);
+      if(p>=0)bt("Próxima: "+matNome(p).toLowerCase(),"p",function(){matParte(p)});else bt("Ver os níveis","p",matInicio)})})}
 function simulados(){
   limpa("Simulado",simulados);bt("Voltar","",inicio);el("h1","Simulado");el("p","Escolha o nível. Pode fazer quantas vezes quiser: as perguntas mudam.");
   menu(NN[0],"30 perguntas, 5 de cada matéria",function(){simulado(0)});menu(NN[1],"36 perguntas, 4 de cada matéria",function(){simulado(1)})}
@@ -2317,7 +2347,7 @@ function encInfo(k){var v=k.charAt(0)==="m"?1:0,i;for(i=0;i<4;i++)if(ENC[v][2][i
 /* baixa as questões da matéria uma vez e desenha a tela, se a pessoa ainda estiver nela */
 function encAbre(k,f){
   if(EQ[k]){f(EQ[k]);return}
-  var p=el("p","Buscando as questões…");p.setAttribute("role","status");var x=new XMLHttpRequest();x.open("GET","encceja/"+k+".json?v=0039");x.timeout=60000;
+  var p=el("p","Buscando as questões…");p.setAttribute("role","status");var x=new XMLHttpRequest();x.open("GET","encceja/"+k+".json?v=0040");x.timeout=60000;
   function ruim(){if(!p.parentNode)return;p.innerHTML="";el("span","Não deu para buscar as questões. Confira a internet.","",p);bt("Tentar de novo","p",function(){p.parentNode.removeChild(p);this.parentNode.removeChild(this);encAbre(k,f)})}
   x.onload=function(){var d=x.status===200&&jason(x.responseText);if(!d){ruim();return}EQ[k]=d;if(p.parentNode){p.parentNode.removeChild(p);f(d)}};x.onerror=x.ontimeout=ruim;x.send()}
 function encMateria(k){
@@ -2407,6 +2437,7 @@ function apresenta(){
   f=el("section","","folha",g);el("h3","Ensino médio, 1º ao 3º ano","",f);el("p",nivel(1).length+" lições de português, matemática, biologia, física, química, história, geografia, filosofia, sociologia e inglês.","",f);
   f=el("section","","folha",g);el("h3","Redação com nota","",f);el("p","Oito passos com exemplos, ajuda para montar o texto e correção com nota até 1.000.","",f);
   f=el("section","","folha",g);el("h3","Treino para a prova","",f);el("p","Contas novas toda vez, simulados, "+encTotal().toLocaleString("pt-BR")+" questões reais do Encceja, "+VTOT+" do ENEM e da FUVEST e "+CTOT+" de concurso.","",f);
+  f=el("section","","folha",g);el("h3","Matemática do dia a dia","",f);el("p","São 200 problemas de troco, feira, conta de luz, desconto e salário, em 10 níveis. Cada um mostra a conta passo a passo.","",f);
   f=el("section","","folha",g);el("h3","Treino de leitura","",f);el("p","São 100 textos curtos da vida real: bilhete, aviso, receita, carta e notícia. Cada um tem três perguntas e pode ser ouvido em voz alta.","",f);
   el("h2","Como funciona");
   var p=["Crie sua conta. Só pede nome, usuário, celular, cidade, e-mail e senha.","Faça lições curtas: uma explicação simples, um exemplo e quatro perguntas, corrigidas na hora.","Ficou com dúvida? Pergunte ali mesmo e veja a resposta na hora. Errou? O site explica e guarda a pergunta para revisar.","Quando você chega a 90% de acertos, ele indica a hora de tentar a prova oficial."];
