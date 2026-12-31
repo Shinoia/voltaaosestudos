@@ -43,10 +43,13 @@ for a in AJ:
             n += 1; x = re.sub(NUM, lambda k: val(k[0]), m[1]).replace('×', '*').replace('÷', '/')
             if abs(eval(x) - float(val(m[2].rstrip('.')))) > 1e-9: raise SystemExit('ERRO ajuda: '+a[0]+': '+m[0])
 print('contas conferidas:', n, 'explicações completas:', completas)
-VS, VP = '0041', '0013'
+VS, VP = '0042', '0013'
 agora = datetime.datetime.now(zoneinfo.ZoneInfo('America/Sao_Paulo'))
 def bloco(d, h, v, xs): return [(d, h, v, t, x) for t, x in xs]
 LOG = bloco(agora.strftime('%d/%m/%Y'), agora.strftime('%H:%M'), VS+'-'+VP, [
+    ('Criado', 'Português do dia a dia: 200 frases em dez níveis'),
+    ('Criado', 'Ciências do dia a dia: 200 perguntas em dez níveis')])
+LOG += bloco('30/12/2026', '15:18', '0041-0013', [
     ('Site', 'Matemática: 46 problemas com texto mais claro'),
     ('Site', 'Leitura: 20 textos com palavras difíceis explicadas')])
 LOG += bloco('30/12/2026', '12:57', '0040-0013', [
@@ -232,6 +235,8 @@ MAN = [
     ('Questões de vestibular', 'São 439 questões reais do ENEM e da FUVEST, por matéria, com solução explicada.'),
     ('Matemática do dia a dia', 'São 200 problemas em 10 níveis, com a conta passo a passo e o erro comum.'),
     ('Treino de leitura', 'São 100 textos em 10 níveis, com 3 perguntas cada. Dá para ouvir o texto.'),
+    ('Português do dia a dia', 'São 200 frases em 10 níveis: escolha a palavra que completa. Tem explicação.'),
+    ('Ciências do dia a dia', 'São 200 perguntas em 10 níveis sobre saúde, água, energia e natureza.'),
     ('Treino para concurso', 'São 86 questões de português e matemática, de nível fundamental e médio, com solução explicada.'),
     ('Simulado', 'Do fundamental ou do médio, com todas as matérias. A correção aparece no final.'),
     ('Redação', 'Ensina em oito passos, ajuda a escrever e dá nota até 1.000.'),

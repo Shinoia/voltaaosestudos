@@ -105,7 +105,7 @@ html[data-ler] .lendo{outline:4px solid var(--foco);outline-offset:4px}
 <a class="pular" href="#tela">Pular para o conteúdo</a>
 <header><div class="w"><b><img src="logo.svg" alt="" width="40" height="40">Estuda Legal</b><div><button id="bacess" type="button">Acessibilidade</button><button id="bconta" type="button">Entrar</button></div></div></header>
 <main class="w" id="tela" tabindex="-1" style="outline:0"></main>
-<footer><div class="w"><span id="salvo" role="status"></span><br><span>© 2026 Estuda Legal. Todos os direitos reservados.</span><br><span class="versao">Si v041 - Pla v<span id="vp">013</span></span><br><button id="sobre" type="button">Sobre o curso</button><button id="cont" type="button">Contato</button><button id="priv" type="button">Privacidade</button> <a class="hub" href="https://estudaevai.com.br/">Mais sites</a></div></footer>
+<footer><div class="w"><span id="salvo" role="status"></span><br><span>© 2026 Estuda Legal. Todos os direitos reservados.</span><br><span class="versao">Si v042 - Pla v<span id="vp">013</span></span><br><button id="sobre" type="button">Sobre o curso</button><button id="cont" type="button">Contato</button><button id="priv" type="button">Privacidade</button> <a class="hub" href="https://estudaevai.com.br/">Mais sites</a></div></footer>
 <script>
 // Cada pergunta: [pergunta, resposta certa, errada, errada, explicação]. O site embaralha as respostas.
 var LICOES = [
@@ -1746,6 +1746,8 @@ function inicio(){
   quadro("Treino para concurso",CTOT+" questões de português e matemática",concurso,IQ.prova,gr);
   quadro("Matemática do dia a dia","200 problemas: troco, feira, conta de luz, salário",matInicio,IQ.conta,gr);
   quadro("Treino de leitura","100 textos curtos, com 3 perguntas cada",leiInicio,IQ.ler,gr);
+  quadro("Português do dia a dia","200 frases: bilhete, recado, placa, mensagem",function(){diaInicio("T")},IC.por,gr);
+  quadro("Ciências do dia a dia","200 perguntas: corpo, comida, água, lixo, energia",function(){diaInicio("C")},IC.cie,gr);
   quadro("Simulado","Todas as matérias, como na prova",simulados,IQ.relogio,gr);
   quadro("Redação","Passo a passo e com nota",redacao,IQ.red,gr);
   for(var s=1;s<=11;s++){if(s===1||s===5||s===9)el("h2",{1:"Primeiras séries, 1ª à 4ª",5:"Ensino fundamental, 5ª à 8ª",9:NN[1]}[s]);bserie(s)}
@@ -1863,7 +1865,7 @@ function revisar(){
 var VTOT=439,CTOT=86,VJA=false;
 function vestBusca(f,ruim){
   if(VJA){f();return}
-  var x=new XMLHttpRequest();x.open("GET","vestibular/enem.json?v=0041");x.timeout=60000;
+  var x=new XMLHttpRequest();x.open("GET","vestibular/enem.json?v=0042");x.timeout=60000;
   x.onload=function(){var d=x.status===200&&jason(x.responseText);if(!d){ruim();return}if(!VJA){VJA=true;VEST=VEST.concat(d)}f()};x.onerror=x.ontimeout=ruim;x.send()}
 function vestAbre(f){
   if(VJA){f();return}
@@ -1910,7 +1912,7 @@ function leiAbre(f){
   var p=el("p","Buscando os textos…"),x=new XMLHttpRequest();p.setAttribute("role","status");
   function fora(){if(p.parentNode){p.parentNode.removeChild(p);return true}}
   function ruim(){if(fora()){el("p","Sem internet agora. Os textos aparecem quando a internet voltar.");bt("Tentar de novo","p",leiInicio)}}
-  x.open("GET","leitura/textos.json?v=0041");x.timeout=60000;x.onload=function(){var d=x.status===200&&jason(x.responseText);if(!d){ruim();return}LEI=d;if(fora())f()};x.onerror=x.ontimeout=ruim;x.send()}
+  x.open("GET","leitura/textos.json?v=0042");x.timeout=60000;x.onload=function(){var d=x.status===200&&jason(x.responseText);if(!d){ruim();return}LEI=d;if(fora())f()};x.onerror=x.ontimeout=ruim;x.send()}
 function leiFeitas(n){var c=0,i;for(i=0;i<100;i++)if((n===undefined||Math.floor(i/10)===n)&&D.feitas["L"+i])c++;return c}
 function leiProximo(i){for(var k=0;k<100;k++)if(!D.feitas["L"+(i+k)%100])return(i+k)%100;return-1}
 function leiInicio(){
@@ -1942,7 +1944,7 @@ function matAbre(f){
   var p=el("p","Buscando os problemas…"),x=new XMLHttpRequest();p.setAttribute("role","status");
   function fora(){if(p.parentNode){p.parentNode.removeChild(p);return true}}
   function ruim(){if(fora()){el("p","Sem internet agora. Os problemas aparecem quando a internet voltar.");bt("Tentar de novo","p",matInicio)}}
-  x.open("GET","matematica/problemas.json?v=0041");x.timeout=60000;x.onload=function(){var d=x.status===200&&jason(x.responseText);if(!d){ruim();return}MAT=d;if(fora())f()};x.onerror=x.ontimeout=ruim;x.send()}
+  x.open("GET","matematica/problemas.json?v=0042");x.timeout=60000;x.onload=function(){var d=x.status===200&&jason(x.responseText);if(!d){ruim();return}MAT=d;if(fora())f()};x.onerror=x.ontimeout=ruim;x.send()}
 function matFeitas(n){var c=0,i;for(i=0;i<20;i++)if((n===undefined||Math.floor(i/2)===n)&&D.feitas["P"+i])c++;return c}
 function matProxima(i){for(var k=0;k<20;k++)if(!D.feitas["P"+(i+k)%20])return(i+k)%20;return-1}
 function matNome(i){return"Nível "+(Math.floor(i/2)+1)+", parte "+(i%2+1)}
@@ -1964,6 +1966,37 @@ function matParte(i){
       el("p",c===10?"Tudo certo! Muito bem.":c>=6?"Bom trabalho. Olhe de novo a conta das que errou.":"Tudo bem. Leia as contas com calma e tente outra vez, hoje ou amanhã.");
       if(c<10)bt("Refazer esta parte","",function(){matParte(i)});var p=matProxima(i+1);
       if(p>=0)bt("Próxima: "+matNome(p).toLowerCase(),"p",function(){matParte(p)});else bt("Ver os níveis","p",matInicio)})})}
+/* ---- português e ciências do dia a dia: 200 perguntas cada, em portugues/frases.json e ciencias/perguntas.json, 10 níveis de 20, em partes de 10 ---- */
+var DIA={
+  T:{t:"Português do dia a dia",c:"Português",h:"por",a:"portugues/frases.json",u:"frases",o:"Frases da vida real: bilhete, recado, placa, mensagem. Escolha a opção que completa cada uma. Começa fácil e vai subindo. Depois de cada resposta, o site explica.",i:"São 10 frases. Leia cada uma inteira antes de tocar na resposta.",
+    n:["Palavras do dia a dia","Mas ou mais, há ou a, por que ou porque","O verbo combina com a pessoa","Ontem, hoje e amanhã","No, na, ao, de, para","Palavras parecidas","Crase, porquês e senão","Verbos que confundem","Mensagens para trabalho, escola e banco","Expressões que confundem"],f:"Na conversa, cada um fala do seu jeito, e tudo bem. Aqui você treina a forma usada em provas, trabalho e documentos."},
+  C:{t:"Ciências do dia a dia",c:"Ciências",h:"cie",a:"ciencias/perguntas.json",u:"perguntas",o:"Perguntas sobre a vida real: corpo, comida, água, lixo, energia, tempo, plantas, bichos e doenças. Começa fácil e vai subindo. Depois de cada resposta, o site explica.",i:"São 10 perguntas. Leia com calma antes de tocar na resposta.",
+    n:["Primeiros cuidados com o corpo e a casa","Compras, limpeza e contas de casa","Saúde, energia e bichos perigosos","Movimento, rótulos e doenças","Hábitos, clima e plantas","Água, energia e prevenção","Colesterol, abelhas e compostagem","Diabetes, água e reciclagem","Coração, chuva e solo","Revisão: saúde e natureza"],f:"Fontes: Ministério da Saúde, Agência Nacional de Águas, Embrapa e órgãos públicos dos estados. Estas perguntas não substituem o médico."}};
+function diaAbre(k,f){
+  var A=DIA[k];if(A.d){f();return}
+  var p=el("p","Buscando as "+A.u+"…"),x=new XMLHttpRequest();p.setAttribute("role","status");
+  function fora(){if(p.parentNode){p.parentNode.removeChild(p);return true}}
+  function ruim(){if(fora()){el("p","Sem internet agora. As "+A.u+" aparecem quando a internet voltar.");bt("Tentar de novo","p",function(){diaInicio(k)})}}
+  x.open("GET",A.a+"?v=0042");x.timeout=60000;x.onload=function(){var d=x.status===200&&jason(x.responseText);if(!d){ruim();return}A.d=d;if(fora())f()};x.onerror=x.ontimeout=ruim;x.send()}
+function diaFeitas(k,n){var c=0,i;for(i=0;i<20;i++)if((n===undefined||Math.floor(i/2)===n)&&D.feitas[k+i])c++;return c}
+function diaProxima(k,i){for(var j=0;j<20;j++)if(!D.feitas[k+(i+j)%20])return(i+j)%20;return-1}
+function diaInicio(k){
+  var A=DIA[k];limpa(A.t,function(){diaInicio(k)});bt("Voltar","",inicio);el("h1",A.t);el("p",A.o);
+  diaAbre(k,function(){var f=diaFeitas(k),p=diaProxima(k,0),c=el("section","","folha"),n;barra(f*10+" de 200 "+A.u+" feitas",f,20,c);
+    if(p>=0)bt((f?"Continuar: ":"Começar: ")+matNome(p).toLowerCase(),"p",function(){diaParte(k,p)});else el("p","Você fez todas as "+A.u+". Muito bem! Pode refazer quando quiser.");
+    el("h2","Níveis");for(n=0;n<10;n++)(function(n){menu("Nível "+(n+1)+(n?n===9?", o mais difícil":"":", para começar"),A.n[n]+". "+diaFeitas(k,n)*10+" de 20 feitas",function(){diaNivel(k,n)})})(n);
+    el("p",A.f,"dica")})}
+function diaNivel(k,n){
+  var A=DIA[k];limpa(A.c+", nível "+(n+1),function(){diaNivel(k,n)});bt("Voltar","",function(){diaInicio(k)});el("h1",A.c+", nível "+(n+1));el("p",A.n[n]+".");
+  for(var i=n*2;i<n*2+2;i++)(function(i){menu("Parte "+(i%2+1),"10 "+A.u+(D.feitas[k+i]?", feita ✔":""),function(){diaParte(k,i)})})(i)}
+function diaParte(k,i){
+  var A=DIA[k];limpa(A.t,function(){diaParte(k,i)});bt("Voltar","",function(){diaNivel(k,Math.floor(i/2))});el("h1",matNome(i));
+  diaAbre(k,function(){for(var j=i*10,qs=[];j<i*10+10;j++){var t=A.d[j];qs.push({h:A.h,p:t[0],o:mistura(t.slice(1,5)),c:t[1],e:t[5]})}
+    el("p",A.i);
+    rodada(qs,false,function(c){D.feitas[k+i]=1;guarda();el("h2","Você acertou "+c+" de 10");
+      el("p",c===10?"Tudo certo! Muito bem.":c>=6?"Bom trabalho. Olhe de novo a explicação das que errou.":"Tudo bem. Leia as explicações com calma e tente outra vez, hoje ou amanhã.");
+      if(c<10)bt("Refazer esta parte","",function(){diaParte(k,i)});var p=diaProxima(k,i+1);
+      if(p>=0)bt("Próxima: "+matNome(p).toLowerCase(),"p",function(){diaParte(k,p)});else bt("Ver os níveis","p",function(){diaInicio(k)})})})}
 function simulados(){
   limpa("Simulado",simulados);bt("Voltar","",inicio);el("h1","Simulado");el("p","Escolha o nível. Pode fazer quantas vezes quiser: as perguntas mudam.");
   menu(NN[0],"30 perguntas, 5 de cada matéria",function(){simulado(0)});menu(NN[1],"36 perguntas, 4 de cada matéria",function(){simulado(1)})}
@@ -2347,7 +2380,7 @@ function encInfo(k){var v=k.charAt(0)==="m"?1:0,i;for(i=0;i<4;i++)if(ENC[v][2][i
 /* baixa as questões da matéria uma vez e desenha a tela, se a pessoa ainda estiver nela */
 function encAbre(k,f){
   if(EQ[k]){f(EQ[k]);return}
-  var p=el("p","Buscando as questões…");p.setAttribute("role","status");var x=new XMLHttpRequest();x.open("GET","encceja/"+k+".json?v=0041");x.timeout=60000;
+  var p=el("p","Buscando as questões…");p.setAttribute("role","status");var x=new XMLHttpRequest();x.open("GET","encceja/"+k+".json?v=0042");x.timeout=60000;
   function ruim(){if(!p.parentNode)return;p.innerHTML="";el("span","Não deu para buscar as questões. Confira a internet.","",p);bt("Tentar de novo","p",function(){p.parentNode.removeChild(p);this.parentNode.removeChild(this);encAbre(k,f)})}
   x.onload=function(){var d=x.status===200&&jason(x.responseText);if(!d){ruim();return}EQ[k]=d;if(p.parentNode){p.parentNode.removeChild(p);f(d)}};x.onerror=x.ontimeout=ruim;x.send()}
 function encMateria(k){
